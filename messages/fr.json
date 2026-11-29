@@ -17,6 +17,7 @@
     "descPricing": "Tarifs transparents CORE829 : projets au périmètre défini, retainers mensuels et partenariats à long terme adaptés à vos objectifs."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Services",
     "clients": "Clients",
     "method": "Méthode",
@@ -1246,6 +1247,29 @@
     "nextImage": "Image suivante",
     "showImage": "Afficher l'image {n}",
     "language": "Langue"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Votre boutique en ligne, conçue pour vendre",
+    "cta": "Découvrir le service e-commerce",
+    "cases": [
+      {
+        "t": "Design sur mesure",
+        "d": "À l'image de votre marque"
+      },
+      {
+        "t": "Catalogue et paiement",
+        "d": "On achète en quelques étapes"
+      },
+      {
+        "t": "Paiements et livraisons",
+        "d": "Connectés et prêts à l'emploi"
+      },
+      {
+        "t": "Photos et vidéos produit",
+        "d": "Réalisées dans notre studio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Serveurs sur mesure",

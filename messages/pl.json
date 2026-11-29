@@ -17,6 +17,7 @@
     "descPricing": "Przejrzyste ceny CORE829: projekty o określonym zakresie, miesięczne retainery i długoterminowe partnerstwa dopasowane do Twoich celów."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Usługi",
     "clients": "Klienci",
     "method": "Metoda",
@@ -1246,6 +1247,29 @@
     "nextImage": "Następny obraz",
     "showImage": "Pokaż obraz {n}",
     "language": "Język"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Twój sklep internetowy, zbudowany, by sprzedawać",
+    "cta": "Poznaj usługę e-commerce",
+    "cases": [
+      {
+        "t": "Projekt na miarę",
+        "d": "W stylu Twojej marki"
+      },
+      {
+        "t": "Katalog i checkout",
+        "d": "Zakup w kilku krokach"
+      },
+      {
+        "t": "Płatności i wysyłka",
+        "d": "Połączone i gotowe do użycia"
+      },
+      {
+        "t": "Zdjęcia i wideo produktów",
+        "d": "Z naszego własnego studia"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Serwery na miarę",

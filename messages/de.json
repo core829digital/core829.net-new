@@ -17,6 +17,7 @@
     "descPricing": "Transparente Preise bei CORE829: Projekte mit festem Umfang, monatliche Retainer und langfristige Partnerschaften nach Ihren Zielen."
   },
   "nav": {
+    "ecommerce": "E-Commerce",
     "services": "Leistungen",
     "clients": "Kunden",
     "method": "Methode",
@@ -1246,6 +1247,29 @@
     "nextImage": "Nächstes Bild",
     "showImage": "Bild {n} anzeigen",
     "language": "Sprache"
+  },
+  "homeEcommerce": {
+    "kicker": "E-Commerce",
+    "title": "Ihr Onlineshop, gebaut um zu verkaufen",
+    "cta": "Unseren E-Commerce-Service entdecken",
+    "cases": [
+      {
+        "t": "Individuelles Design",
+        "d": "Im Look Ihrer Marke"
+      },
+      {
+        "t": "Katalog und Checkout",
+        "d": "Kaufen in wenigen Schritten"
+      },
+      {
+        "t": "Zahlung und Versand",
+        "d": "Angebunden und startklar"
+      },
+      {
+        "t": "Produktfotos und -videos",
+        "d": "Aus unserem eigenen Studio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Individuelle Server",

@@ -17,6 +17,7 @@
     "descPricing": "Transparante prijzen bij CORE829: projecten met vaste scope, maandelijkse retainers en langetermijnpartnerschappen rond jouw doelen."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Diensten",
     "clients": "Klanten",
     "method": "Methode",
@@ -1246,6 +1247,29 @@
     "nextImage": "Volgende afbeelding",
     "showImage": "Afbeelding {n} tonen",
     "language": "Taal"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Jouw webshop, gebouwd om te verkopen",
+    "cta": "Ontdek onze e-commerceservice",
+    "cases": [
+      {
+        "t": "Design op maat",
+        "d": "Met de uitstraling van je merk"
+      },
+      {
+        "t": "Catalogus en checkout",
+        "d": "Kopen in een paar stappen"
+      },
+      {
+        "t": "Betalingen en verzending",
+        "d": "Gekoppeld en klaar voor gebruik"
+      },
+      {
+        "t": "Productfoto's en -video",
+        "d": "Uit onze eigen studio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Servers op maat",

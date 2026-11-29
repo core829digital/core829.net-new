@@ -19,6 +19,7 @@
     "serverDescription": "Server AI e server GPU su misura per il tuo carico di lavoro: training, inferenza, rendering, storage. Progettiamo la build e la gestiamo dall'inizio alla fine."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Servizi",
     "clients": "Clienti",
     "method": "Metodo",
@@ -1438,6 +1439,29 @@
     ],
     "ctaTitle": "Raccontaci quale processo vuoi migliorare",
     "ctaDesc": "Ti rispondiamo con una proposta chiara e un preventivo trasparente."
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Il tuo negozio online, costruito per vendere",
+    "cta": "Scopri il servizio e-commerce",
+    "cases": [
+      {
+        "t": "Design su misura",
+        "d": "Con la faccia del tuo brand"
+      },
+      {
+        "t": "Catalogo e checkout",
+        "d": "Si compra in pochi passaggi"
+      },
+      {
+        "t": "Pagamenti e spedizioni",
+        "d": "Collegati e pronti all'uso"
+      },
+      {
+        "t": "Foto e video prodotto",
+        "d": "Dal nostro studio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Server personalizzati",

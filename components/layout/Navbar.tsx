@@ -13,14 +13,14 @@ import { GLASS } from "@/lib/glass";
 import { tunnelNav } from "@/lib/tunnelNav";
 import { useGoToSection } from "@/lib/useGoToSection";
 import { Button } from "@/components/ui/Button";
-import { PORTAL_URL, SERVICES_META } from "@/lib/constants";
+import { ECOMMERCE_URL, PORTAL_URL, SERVICES_META } from "@/lib/constants";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SocialLinks } from "@/components/SocialIcons";
 import { bookingUrl } from "@/lib/booking";
 
 /**
  * Navbar sticky con hide-on-scroll-down / show-on-scroll-up.
- * Desktop: link "Custom Servers" a sé stante (frame nero-platino, fuori dal
+ * Desktop: link "E-commerce" (reparto con sito proprio, per primo) e "Custom Servers" a sé stanti (frame nero-platino, fuori dal
  * dropdown Servizi: è un dipartimento con brand proprio) + dropdown "Servizi"
  * per le altre pagine. Mobile: full-screen overlay con sottomenu espandibili.
  */
@@ -82,6 +82,11 @@ export default function Navbar() {
       setTimeout(() => goToSection(href), 60);
       return;
     }
+    // Link verso un altro dominio (es. reparto e-commerce): navigazione normale del browser.
+    if (/^https?:\/\//.test(href)) {
+      window.location.assign(href);
+      return;
+    }
     router.push(href);
   };
 
@@ -121,6 +126,9 @@ export default function Navbar() {
 
           {/* Navigazione desktop (≥1280) */}
           <nav className="hidden items-center xl:flex" aria-label="Main">
+            <NavLink href={ECOMMERCE_URL} marker>
+              {t("ecommerce")}
+            </NavLink>
             {!serverMeta.hidden && (
               <NavLink href={`/servizi/${serverMeta.key}`} marker>
                 {tServices(`${serverIndex}.title`)}
@@ -220,6 +228,7 @@ export default function Navbar() {
           >
             <MobileNav
               nav={[
+                { key: "ecommerce", label: t("ecommerce"), href: ECOMMERCE_URL },
                 ...(serverMeta.hidden
                   ? []
                   : [

@@ -17,6 +17,7 @@
     "descPricing": "Prețuri transparente CORE829: proiecte cu domeniu definit, retainer lunar și parteneriate pe termen lung, adaptate obiectivelor tale."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Servicii",
     "clients": "Clienți",
     "method": "Metodă",
@@ -1141,6 +1142,29 @@
     "nextImage": "Imaginea următoare",
     "showImage": "Afișează imaginea {n}",
     "language": "Limbă"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Magazinul tău online, construit să vândă",
+    "cta": "Descoperă serviciul e-commerce",
+    "cases": [
+      {
+        "t": "Design personalizat",
+        "d": "Cu identitatea brandului tău"
+      },
+      {
+        "t": "Catalog și checkout",
+        "d": "Cumpărarea durează câțiva pași"
+      },
+      {
+        "t": "Plăți și livrări",
+        "d": "Conectate și gata de folosit"
+      },
+      {
+        "t": "Foto și video de produs",
+        "d": "Realizate în studioul nostru"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Servere personalizate",

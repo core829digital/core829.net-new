@@ -11,6 +11,7 @@ import {
   MethodSlide,
   PricingSlide,
   ProblemSlide,
+  EcommerceSlide,
   ServerSlide,
   ServicesSlide,
   TrustedSlide,
@@ -26,6 +27,7 @@ export default function HomeTunnel() {
     useTranslations("trustedBy")("label"),
     useTranslations("problem")("kicker"),
     useTranslations("solution")("kicker"),
+    useTranslations("homeEcommerce")("kicker"),
     useTranslations("homeServers")("kicker"),
     useTranslations("process")("kicker"),
     useTranslations("caseStudies")("kicker"),
@@ -41,6 +43,7 @@ export default function HomeTunnel() {
       <TrustedSlide />
       <ProblemSlide />
       <ServicesSlide />
+      <EcommerceSlide />
       <ServerSlide />
       <MethodSlide />
       <CasesSlide />

@@ -288,3 +288,9 @@ export const FEATURE_ICON_MAP: Record<string, LucideIcon> = {
  * Sovrascrivibile con NEXT_PUBLIC_PORTAL_URL (es. per prove su un dominio provvisorio).
  */
 export const PORTAL_URL = process.env.NEXT_PUBLIC_PORTAL_URL ?? "https://portal.core829.net";
+
+/**
+ * Reparto e-commerce: landing dedicata su un proprio dominio (repository ecommerce.core829.net).
+ * Compare per primo nell'header, nel footer, nella home e nel modulo contatti.
+ */
+export const ECOMMERCE_URL = process.env.NEXT_PUBLIC_ECOMMERCE_URL ?? "https://ecommerce.core829.net";

@@ -17,6 +17,7 @@
     "descPricing": "Precios transparentes CORE829: proyectos de alcance definido, retainers mensuales y alianzas a largo plazo según tus objetivos."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Servicios",
     "clients": "Clientes",
     "method": "Método",
@@ -1246,6 +1247,29 @@
     "nextImage": "Imagen siguiente",
     "showImage": "Mostrar imagen {n}",
     "language": "Idioma"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Tu tienda online, creada para vender",
+    "cta": "Descubre el servicio de e-commerce",
+    "cases": [
+      {
+        "t": "Diseño a medida",
+        "d": "Con la identidad de tu marca"
+      },
+      {
+        "t": "Catálogo y checkout",
+        "d": "Se compra en pocos pasos"
+      },
+      {
+        "t": "Pagos y envíos",
+        "d": "Conectados y listos para usar"
+      },
+      {
+        "t": "Fotos y vídeo de producto",
+        "d": "Hechos en nuestro estudio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Servidores a medida",

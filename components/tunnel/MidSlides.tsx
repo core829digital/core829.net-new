@@ -10,6 +10,10 @@ import {
   Gamepad2,
   Globe,
   HardDrive,
+  PenTool,
+  ShoppingCart,
+  CreditCard,
+  Camera,
 } from "lucide-react";
 import { DepthItem, DepthSlide, radial, useGlassAttr } from "@/components/tunnel/DepthStage";
 import { DepthCount, SlideHeading, slideCard } from "@/components/tunnel/parts";
@@ -18,7 +22,7 @@ import AccordionItem from "@/components/ui/AccordionItem";
 import { Button } from "@/components/ui/Button";
 import { buttonClasses } from "@/components/ui/buttonStyles";
 import { Link } from "@/i18n/navigation";
-import { FEATURE_ICON_MAP, REAL_CLIENTS_COUNT, SERVICES_META } from "@/lib/constants";
+import { ECOMMERCE_URL, FEATURE_ICON_MAP, REAL_CLIENTS_COUNT, SERVICES_META } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { bookingUrl } from "@/lib/booking";
 
@@ -164,6 +168,69 @@ export function ServicesSlide({ index }: SlideProps) {
           </DepthItem>
         )}
       </ul>
+    </DepthSlide>
+  );
+}
+
+/* ─────────── E-commerce ─────────── */
+
+const ECOMMERCE_CASE_ICONS = [PenTool, ShoppingCart, CreditCard, Camera];
+
+/**
+ * Reparto e-commerce: stessa struttura della slide dei server (schede brevi + CTA),
+ * ma porta alla landing dedicata su un altro dominio (link <a> normale, non router).
+ */
+export function EcommerceSlide({ index }: SlideProps) {
+  const g = useGlassAttr();
+  const t = useTranslations("homeEcommerce");
+  const messages = useMessages();
+  const cases = (messages.homeEcommerce as unknown as { cases: { t: string; d: string }[] }).cases;
+
+  return (
+    <DepthSlide index={index} id="ecommerce">
+      <SlideHeading kicker={t("kicker")} title={t("title")} />
+      <ul className="grid w-full max-w-6xl grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4 2xl:max-w-7xl">
+        {cases.map((c, i) => {
+          const Icon = ECOMMERCE_CASE_ICONS[i] ?? ShoppingCart;
+          return (
+            <DepthItem
+              as="li"
+              key={i}
+              dir={radial(i, cases.length, 4)}
+              delay={i % 4}
+              rotate={(i % 2 ? 1 : -1) * 3}
+              className="min-h-0"
+            >
+              <a
+                {...g}
+                href={ECOMMERCE_URL}
+                className={cn(
+                  slideCard,
+                  "group flex h-full items-center gap-3 p-3 sm:flex-col sm:items-start sm:gap-4 sm:p-5 xl:p-7"
+                )}
+              >
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-foreground text-background transition-colors duration-300 group-hover:bg-accent sm:h-11 sm:w-11">
+                  <Icon className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden />
+                </span>
+                <span>
+                  <span className="block font-display text-[0.8rem] leading-snug tracking-tight sm:text-base xl:text-lg">
+                    {c.t}
+                  </span>
+                  <span className="mt-1 hidden text-sm leading-snug text-foreground-muted sm:block">
+                    {c.d}
+                  </span>
+                </span>
+              </a>
+            </DepthItem>
+          );
+        })}
+      </ul>
+      <DepthItem dir={[0, 1]} delay={2}>
+        <a {...g} href={ECOMMERCE_URL} className={buttonClasses("primary")}>
+          {t("cta")}
+          <ArrowRight className="h-4 w-4" aria-hidden />
+        </a>
+      </DepthItem>
     </DepthSlide>
   );
 }

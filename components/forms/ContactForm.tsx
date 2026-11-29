@@ -22,6 +22,7 @@ function mailtoFallback({ name, email, message }: { name: string; email: string;
 export default function ContactForm() {
   const t = useTranslations("contactForm");
   const tServices = useTranslations("solution.services");
+  const tNav = useTranslations("nav");
   const [status, setStatus] = useState<Status>("idle");
   const [consent, setConsent] = useState(false);
   // Copia di quanto scritto dall'utente: se l'invio fallisce si propone un'email gia' compilata, senza perdere il testo.
@@ -145,6 +146,8 @@ export default function ContactForm() {
           </label>
           <select id="service" name="service" defaultValue="" className={`mt-2 ${inputClasses}`}>
             <option value="">{t("serviceDefault")}</option>
+            {/* stesso valore inviato dalla landing ecommerce.core829.net: nel portale le richieste e-commerce si leggono allo stesso modo */}
+            <option value="E-commerce">{tNav("ecommerce")}</option>
             {VISIBLE_SERVICES_META.map((s) => (
               <option key={s.key} value={tServices(`${s.index}.title`)}>
                 {tServices(`${s.index}.title`)}

@@ -19,6 +19,7 @@
     "serverDescription": "Custom AI servers and GPU servers built to your workload: training, inference, rendering, storage. We design the build and manage it end to end."
   },
   "nav": {
+    "ecommerce": "E-commerce",
     "services": "Services",
     "clients": "Clients",
     "method": "Method",
@@ -1438,6 +1439,29 @@
     ],
     "ctaTitle": "Tell us which process you want to improve",
     "ctaDesc": "We reply with a clear proposal and a transparent quote."
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Your online store, built to sell",
+    "cta": "Discover our e-commerce service",
+    "cases": [
+      {
+        "t": "Custom design",
+        "d": "With your brand's identity"
+      },
+      {
+        "t": "Catalogue and checkout",
+        "d": "Buying takes just a few steps"
+      },
+      {
+        "t": "Payments and shipping",
+        "d": "Connected and ready to use"
+      },
+      {
+        "t": "Product photos and video",
+        "d": "Shot in our own studio"
+      }
+    ]
   },
   "homeServers": {
     "kicker": "Custom servers",

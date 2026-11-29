@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCookieConsent } from "@/components/cookies/CookieConsentContext";
 import { useGoToSection } from "@/lib/useGoToSection";
-import { SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
+import { ECOMMERCE_URL, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
 import { SocialLinks } from "@/components/SocialIcons";
 import { TrustpilotWidget } from "@/components/Trustpilot";
 import { SimpleVersionToggle } from "@/components/layout/SimpleVersionToggle";
@@ -25,6 +25,7 @@ export default function Footer() {
   const showLanding = locale === "it" || locale === "en";
   const tFounders = useTranslations("founders");
   const tServices = useTranslations("solution.services");
+  const tNav = useTranslations("nav");
   const tCaseStudies = useTranslations("caseStudies.projects");
   const tCookies = useTranslations("cookieConsent");
   const { openPreferences } = useCookieConsent();
@@ -82,6 +83,12 @@ export default function Footer() {
           <div>
             <p className="text-sm font-semibold text-foreground">{t("colServices")}</p>
             <ul className="mt-3 space-y-0">
+              {/* Reparto e-commerce: landing su dominio proprio, per primo come nell'header */}
+              <li>
+                <a href={ECOMMERCE_URL} className={linkCls}>
+                  {tNav("ecommerce")}
+                </a>
+              </li>
               {SERVICES_META.map((s, i) =>
                 s.hidden ? null : (
                   <li key={s.key}>

@@ -159,7 +159,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         </div>
 
         <div className="mt-14 flex flex-wrap gap-4">
-          <Button href={bookingUrl(locale)} variant="primary">
+          <Button href={bookingUrl(locale, slug)} variant="primary">
             {t("cta")}
           </Button>
           <Button href="/servizi" variant="secondary">

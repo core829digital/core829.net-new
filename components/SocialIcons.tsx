@@ -71,12 +71,6 @@ export const SOCIAL_LINKS = [
     href: "https://www.youtube.com/@core829digital",
     Icon: YouTubeIcon,
   },
-  {
-    key: "github",
-    label: "GitHub",
-    href: "https://github.com/core829digital",
-    Icon: GitHubIcon,
-  },
 ] as const;
 
 export function SocialLinks({

@@ -14,7 +14,9 @@
     "descContact": "Spune-ne despre proiectul tău. CORE829 răspunde cu un plan clar și o ofertă transparentă. E-mail, telefoane și sediu social.",
     "descMethod": "Cum lucrează CORE829: înțelegem nevoile reale, proiectăm cea mai simplă soluție care funcționează și o livrăm în pași scurți, verificabili.",
     "descCareers": "Lucrează cu CORE829: căutăm dezvoltatori, designeri și creativi pasionați de meserie. Trimite o candidatură spontană.",
-    "descPricing": "Prețuri transparente CORE829: proiecte cu domeniu definit, retainer lunar și parteneriate pe termen lung, adaptate obiectivelor tale."
+    "descPricing": "Prețuri transparente CORE829: proiecte cu domeniu definit, retainer lunar și parteneriate pe termen lung, adaptate obiectivelor tale.",
+    "serverTitle": "Servere AI și GPU personalizate — CORE829",
+    "serverDescription": "Servere AI și servere GPU construite pentru sarcina ta: antrenare, inferență, randare, stocare. Proiectăm configurația și o gestionăm de la un capăt la altul."
   },
   "nav": {
     "ecommerce": "E-commerce",
@@ -381,6 +383,111 @@
         "mockup": "3d"
       },
       {
+        "id": "dottor-canapa",
+        "name": "Dottor Canapa",
+        "domain": "dottorcanapa.com",
+        "sector": "Magazin online de cânepă legală și CBD",
+        "what": "Un magazin de cânepă legală trăiește din încredere și vizibilitate online. Am urmărit proiectul de la magazinul online până la comunicare: e-commerce, ședință foto de produs, grafică și tipar, social media, SEO și consultanță de marketing dedicată.",
+        "stack": "E-Commerce, SEO, AI",
+        "details": [
+          "Magazin online cu catalog pe categorii și livrare gratuită peste 39 €",
+          "Ședință foto de produs",
+          "Grafică și tipar, social media",
+          "SEO și instrumente de inteligență artificială",
+          "Proiect realizat împreună cu Andromedia Web"
+        ],
+        "tags": [
+          "E-Commerce",
+          "SEO",
+          "Marketing",
+          "AI Setup"
+        ],
+        "mockup": "dashboard"
+      },
+      {
+        "id": "sara-calligrafia",
+        "name": "Sara Calligrafia",
+        "domain": "saracalligrafia.com",
+        "sector": "Caligrafie artistică pentru nunți și evenimente",
+        "what": "O artistă caligraf are nevoie de un site care să arate delicatețea lucrărilor ei și să facă ușor contactul. Am realizat site-ul cu secțiuni despre ea, nunți, servicii, galerie și jurnal, am adaptat logo-ul și am configurat emailul profesional, cu SEO pentru a fi găsită.",
+        "stack": "Web Design, SEO",
+        "details": [
+          "Site cu pagină principală glisantă, nunți, servicii, galerie și jurnal",
+          "Logo adaptat noului site",
+          "Email profesional pe domeniul propriu",
+          "SEO pentru a fi găsită de cine caută caligrafie pentru nunți",
+          "Proiect realizat împreună cu Andromedia Web"
+        ],
+        "tags": [
+          "Web Design",
+          "SEO"
+        ],
+        "mockup": "dashboard"
+      },
+      {
+        "id": "the-office-agency",
+        "name": "The Office Agency",
+        "domain": "theofficeagency.it",
+        "sector": "Agenție care oferă soluții pentru companii",
+        "what": "O agenție care oferă soluții companiilor are nevoie de un site clar și credibil. Am dezvoltat site-ul cu despre noi, servicii, cariere și contact, ne-am ocupat de consultanța de brand, SEO și emailul profesional, cu instrumente de inteligență artificială.",
+        "stack": "Web Design, SEO, AI",
+        "details": [
+          "Site cu despre noi, servicii, cariere și contact",
+          "Consultanță de brand",
+          "Email profesional pe domeniul propriu",
+          "SEO și instrumente de inteligență artificială",
+          "Proiect realizat împreună cu Andromedia Web"
+        ],
+        "tags": [
+          "Web Design",
+          "SEO",
+          "AI Setup"
+        ],
+        "mockup": "dashboard"
+      },
+      {
+        "id": "quartoatto",
+        "name": "QuartoAtto",
+        "domain": "quartoatto.com",
+        "sector": "Brand de modă: pantaloni Made in Italy",
+        "what": "Un brand de pantaloni Made in Italy are nevoie de un magazin care să povestească brandul la fel de bine cum îl vinde. Ne-am ocupat de e-commerce, consultanța de marketing dedicată, grafică, email profesional și instrumente de inteligență artificială.",
+        "stack": "E-Commerce, Marketing, AI",
+        "details": [
+          "Magazin online cu colecții, povestea brandului și jurnal",
+          "Consultanță de marketing dedicată",
+          "Grafică și email profesional",
+          "Instrumente de inteligență artificială în sprijinul muncii",
+          "Proiect realizat împreună cu Andromedia Web"
+        ],
+        "tags": [
+          "E-Commerce",
+          "Marketing",
+          "AI Setup"
+        ],
+        "mockup": "fashion"
+      },
+      {
+        "id": "cera-una-volta",
+        "name": "C'era Una Volta",
+        "domain": "gelateriaceraunavolta.com",
+        "sector": "Gelaterie artizanală — Lucignano (AR), Italia",
+        "what": "O gelaterie artizanală are nevoie de un site care să te facă să vrei să intri. Am realizat site-ul cu produse, cărucior de înghețată, napolitane artizanale, affogato și galerie, plus social media, grafică și tipar.",
+        "stack": "Web Design, Social Media",
+        "details": [
+          "Site cu produse, cărucior de înghețată, napolitane artizanale, affogato și galerie",
+          "Pagină de cariere și contact",
+          "Gestionare social media",
+          "Grafică și tipar",
+          "Proiect realizat împreună cu Andromedia Web"
+        ],
+        "tags": [
+          "Web Design",
+          "Social Media",
+          "Marketing"
+        ],
+        "mockup": "dashboard"
+      },
+      {
         "id": "recon",
         "name": "Recon",
         "domain": "recon",
@@ -561,7 +668,9 @@
     "cookiePolicy": "Politica de cookie-uri",
     "foundersTitle": "Fondatori",
     "simpleVersion": "Versiune simplă",
-    "simpleHint": "Fără animații 3D: o pagină obișnuită, de derulat."
+    "simpleHint": "Fără animații 3D: o pagină obișnuită, de derulat.",
+    "landingSoftware": "Software personalizat",
+    "landingAi": "AI pentru companii"
   },
   "privacy": {
     "title": "Politica de confidențialitate",

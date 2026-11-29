@@ -97,6 +97,11 @@ export async function POST(request: NextRequest) {
     ? await postToPortal("/site/contact", { name, email, company, service: category.label, budget, message: fullMessage, locale })
     : false;
 
+  // Una sola email per richiesta: se il portale l'ha registrata, è il portale ad avvisare il team
+  // (email con «Rispondi» al visitatore, Telegram, inoltro al CRM). L'email diretta qui sotto resta
+  // la riserva quando il portale non risponde.
+  if (storedInPortal) return NextResponse.json({ ok: true });
+
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     // Configurazione mancante sul server (variabile d'ambiente RESEND_API_KEY non impostata su Vercel):

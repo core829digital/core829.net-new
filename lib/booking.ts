@@ -5,9 +5,14 @@
 const BASE = "https://bookings.core829.net";
 const SLUG = "intro-call";
 
-/** Pagina di prenotazione a schermo intero (link e pulsanti). */
-export function bookingUrl(locale: string): string {
-  return `${BASE}/book/${SLUG}?lang=${encodeURIComponent(locale)}`;
+/**
+ * Pagina di prenotazione a schermo intero (link e pulsanti).
+ * `service` = chiave del servizio (es. "server"): bookings.core829.net lo preseleziona nel modulo.
+ */
+export function bookingUrl(locale: string, service?: string): string {
+  const params = new URLSearchParams({ lang: locale });
+  if (service) params.set("service", service);
+  return `${BASE}/book/${SLUG}?${params.toString()}`;
 }
 
 /** Widget incorporato (iframe): colore d'accento del sito (Rosso Racing), font Inter, lingua del sito. */

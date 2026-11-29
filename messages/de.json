@@ -14,7 +14,9 @@
     "descContact": "Erzählen Sie uns von Ihrem Projekt. CORE829 antwortet mit einem klaren Plan und transparentem Angebot. E-Mail, Telefon und Firmensitz.",
     "descMethod": "So arbeitet CORE829: echten Bedarf verstehen, die einfachste funktionierende Lösung entwerfen und in kurzen, prüfbaren Schritten liefern.",
     "descCareers": "Arbeiten Sie mit CORE829: Wir suchen Entwickler, Designer und Kreative, die ihr Handwerk lieben. Senden Sie eine Initiativbewerbung.",
-    "descPricing": "Transparente Preise bei CORE829: Projekte mit festem Umfang, monatliche Retainer und langfristige Partnerschaften nach Ihren Zielen."
+    "descPricing": "Transparente Preise bei CORE829: Projekte mit festem Umfang, monatliche Retainer und langfristige Partnerschaften nach Ihren Zielen.",
+    "serverTitle": "Individuelle KI- und GPU-Server — CORE829",
+    "serverDescription": "KI-Server und GPU-Server, gebaut für Ihre Arbeitslast: Training, Inferenz, Rendering, Speicher. Wir planen den Build und betreuen ihn von Anfang bis Ende."
   },
   "nav": {
     "ecommerce": "E-Commerce",
@@ -666,7 +668,9 @@
     "cookiePolicy": "Cookie-Richtlinie",
     "foundersTitle": "Gründer",
     "simpleVersion": "Einfache Version",
-    "simpleHint": "Ohne 3D-Animationen: eine gewöhnliche, scrollbare Seite."
+    "simpleHint": "Ohne 3D-Animationen: eine gewöhnliche, scrollbare Seite.",
+    "landingSoftware": "Individuelle Software",
+    "landingAi": "KI für Unternehmen"
   },
   "privacy": {
     "title": "Datenschutzerklärung",

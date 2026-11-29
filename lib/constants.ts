@@ -299,6 +299,4 @@ export const ECOMMERCE_URL = process.env.NEXT_PUBLIC_ECOMMERCE_URL ?? "https://e
  * Reparto cybersecurity (penetration test): sito dedicato su un proprio dominio (repository cybersecurity.core829.net).
  * Compare subito dopo l'e-commerce nell'header, nel footer e nel modulo contatti.
  */
-// PROVVISORIO: finché cyber.core829.net non è nel DNS si usa l'indirizzo Vercel, così il link non è mai rotto.
-// Quando il dominio risponde, tornare a "https://cyber.core829.net".
-export const CYBER_URL = process.env.NEXT_PUBLIC_CYBER_URL ?? "https://cybersecurity-core829-net.vercel.app";
+export const CYBER_URL = process.env.NEXT_PUBLIC_CYBER_URL ?? "https://cyber.core829.net";

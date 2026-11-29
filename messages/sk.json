@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "E-commerce",
+    "cybersecurity": "Cybersecurity",
     "services": "Služby",
     "clients": "Klienti",
     "method": "Metóda",
@@ -965,5 +966,28 @@
     "desc": "Pri načítaní tejto stránky došlo k neočakávanej chybe. Skúste to znova alebo sa vráťte na hlavnú stránku.",
     "retry": "Skúsiť znova",
     "back": "Späť na hlavnú stránku"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "Váš e-shop, postavený tak, aby predával",
+    "cta": "Objavte našu službu e-commerce",
+    "cases": [
+      {
+        "t": "Dizajn na mieru",
+        "d": "S identitou vašej značky"
+      },
+      {
+        "t": "Katalóg a pokladňa",
+        "d": "Nákup trvá len pár krokov"
+      },
+      {
+        "t": "Platby a doprava",
+        "d": "Prepojené a pripravené na použitie"
+      },
+      {
+        "t": "Fotky a videá produktov",
+        "d": "Natočené v našom štúdiu"
+      }
+    ]
   }
 }

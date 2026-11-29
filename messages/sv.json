@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "E-handel",
+    "cybersecurity": "Cybersecurity",
     "services": "Tjänster",
     "clients": "Kunder",
     "method": "Metod",
@@ -965,5 +966,28 @@
     "desc": "Ett oväntat fel uppstod när sidan skulle laddas. Du kan försöka igen eller gå tillbaka till startsidan.",
     "retry": "Försök igen",
     "back": "Tillbaka till start"
+  },
+  "homeEcommerce": {
+    "kicker": "E-handel",
+    "title": "Din webbutik, byggd för att sälja",
+    "cta": "Upptäck vår e-handelstjänst",
+    "cases": [
+      {
+        "t": "Skräddarsydd design",
+        "d": "Med ditt varumärkes identitet"
+      },
+      {
+        "t": "Katalog och kassa",
+        "d": "Ett köp tar bara några steg"
+      },
+      {
+        "t": "Betalning och frakt",
+        "d": "Kopplade och redo att använda"
+      },
+      {
+        "t": "Produktfoton och video",
+        "d": "Inspelade i vår egen studio"
+      }
+    ]
   }
 }

@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "E-ticaret",
+    "cybersecurity": "Cybersecurity",
     "services": "Hizmetler",
     "clients": "Müşteriler",
     "method": "Yöntem",
@@ -965,5 +966,28 @@
     "desc": "Bu sayfa yüklenirken beklenmeyen bir hata oluştu. Tekrar deneyebilir veya ana sayfaya dönebilirsiniz.",
     "retry": "Tekrar dene",
     "back": "Ana sayfaya dön"
+  },
+  "homeEcommerce": {
+    "kicker": "E-ticaret",
+    "title": "Satmak için kurulmuş online mağazanız",
+    "cta": "E-ticaret hizmetimizi keşfedin",
+    "cases": [
+      {
+        "t": "Özel tasarım",
+        "d": "Markanızın kimliğiyle"
+      },
+      {
+        "t": "Katalog ve ödeme",
+        "d": "Satın almak birkaç adım sürer"
+      },
+      {
+        "t": "Ödemeler ve kargo",
+        "d": "Bağlı ve kullanıma hazır"
+      },
+      {
+        "t": "Ürün fotoğrafı ve videosu",
+        "d": "Kendi stüdyomuzda çekilir"
+      }
+    ]
   }
 }

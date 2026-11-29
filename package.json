@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "check:fonts": "node scripts/check-fonts.mjs"
+    "check:fonts": "node scripts/check-fonts.mjs",
+    "test:leads": "node --experimental-strip-types --test scripts/lead-category.test.mts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

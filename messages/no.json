@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "Netthandel",
+    "cybersecurity": "Cybersecurity",
     "services": "Tjenester",
     "clients": "Kunder",
     "method": "Metode",
@@ -965,5 +966,28 @@
     "desc": "Det oppstod en uventet feil under lasting av denne siden. Du kan prøve igjen eller gå tilbake til startsiden.",
     "retry": "Prøv igjen",
     "back": "Tilbake til startsiden"
+  },
+  "homeEcommerce": {
+    "kicker": "Netthandel",
+    "title": "Nettbutikken din, bygget for å selge",
+    "cta": "Se vår netthandelstjeneste",
+    "cases": [
+      {
+        "t": "Skreddersydd design",
+        "d": "Med merkevarens identitet"
+      },
+      {
+        "t": "Katalog og kasse",
+        "d": "Et kjøp tar bare noen få steg"
+      },
+      {
+        "t": "Betaling og frakt",
+        "d": "Koblet til og klart til bruk"
+      },
+      {
+        "t": "Produktbilder og video",
+        "d": "Tatt opp i vårt eget studio"
+      }
+    ]
   }
 }

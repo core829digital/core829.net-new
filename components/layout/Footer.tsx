@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCookieConsent } from "@/components/cookies/CookieConsentContext";
 import { useGoToSection } from "@/lib/useGoToSection";
-import { ECOMMERCE_URL, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
 import { SocialLinks } from "@/components/SocialIcons";
 import { TrustpilotWidget } from "@/components/Trustpilot";
 import { SimpleVersionToggle } from "@/components/layout/SimpleVersionToggle";
@@ -89,6 +89,11 @@ export default function Footer() {
                   {tNav("ecommerce")}
                 </a>
               </li>
+              <li>
+                <a href={CYBER_URL} className={linkCls}>
+                  {tNav("cybersecurity")}
+                </a>
+              </li>
               {SERVICES_META.map((s, i) =>
                 s.hidden ? null : (
                   <li key={s.key}>
@@ -161,6 +166,11 @@ export default function Footer() {
               <li>
                 <Link href="/chi-siamo" className={linkCls}>
                   {t("companyAboutFull")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/careers" className={linkCls}>
+                  {tNav("careers")}
                 </Link>
               </li>
             </ul>

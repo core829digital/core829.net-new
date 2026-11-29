@@ -294,3 +294,9 @@ export const PORTAL_URL = process.env.NEXT_PUBLIC_PORTAL_URL ?? "https://portal.
  * Compare per primo nell'header, nel footer, nella home e nel modulo contatti.
  */
 export const ECOMMERCE_URL = process.env.NEXT_PUBLIC_ECOMMERCE_URL ?? "https://ecommerce.core829.net";
+
+/**
+ * Reparto cybersecurity (penetration test): sito dedicato su un proprio dominio (repository cybersecurity.core829.net).
+ * Compare subito dopo l'e-commerce nell'header, nel footer e nel modulo contatti.
+ */
+export const CYBER_URL = process.env.NEXT_PUBLIC_CYBER_URL ?? "https://cyber.core829.net";

@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "Webáruház",
+    "cybersecurity": "Cybersecurity",
     "services": "Szolgáltatások",
     "clients": "Ügyfelek",
     "method": "Módszer",
@@ -965,5 +966,28 @@
     "desc": "Váratlan hiba történt az oldal betöltése közben. Próbálja újra, vagy térjen vissza a kezdőlapra.",
     "retry": "Újra próbálom",
     "back": "Vissza a kezdőlapra"
+  },
+  "homeEcommerce": {
+    "kicker": "Webáruház",
+    "title": "Az Ön webáruháza, eladásra tervezve",
+    "cta": "Ismerje meg webáruház-szolgáltatásunkat",
+    "cases": [
+      {
+        "t": "Egyedi dizájn",
+        "d": "Márkája arculatával"
+      },
+      {
+        "t": "Katalógus és pénztár",
+        "d": "A vásárlás csak néhány lépés"
+      },
+      {
+        "t": "Fizetés és szállítás",
+        "d": "Összekötve, használatra készen"
+      },
+      {
+        "t": "Termékfotók és videók",
+        "d": "Saját stúdiónkban készítve"
+      }
+    ]
   }
 }

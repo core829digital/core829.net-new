@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "Verkkokauppa",
+    "cybersecurity": "Cybersecurity",
     "services": "Palvelut",
     "clients": "Asiakkaat",
     "method": "Menetelmä",
@@ -965,5 +966,28 @@
     "desc": "Sivua ladattaessa tapahtui odottamaton virhe. Voit yrittää uudelleen tai palata etusivulle.",
     "retry": "Yritä uudelleen",
     "back": "Takaisin etusivulle"
+  },
+  "homeEcommerce": {
+    "kicker": "Verkkokauppa",
+    "title": "Verkkokauppasi, rakennettu myymään",
+    "cta": "Tutustu verkkokauppapalveluumme",
+    "cases": [
+      {
+        "t": "Räätälöity design",
+        "d": "Brändisi näköinen"
+      },
+      {
+        "t": "Tuotevalikoima ja kassa",
+        "d": "Ostaminen sujuu muutamalla askeleella"
+      },
+      {
+        "t": "Maksut ja toimitukset",
+        "d": "Yhdistetty ja käyttövalmis"
+      },
+      {
+        "t": "Tuotekuvat ja -videot",
+        "d": "Kuvattu omassa studiossamme"
+      }
+    ]
   }
 }

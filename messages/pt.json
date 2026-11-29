@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "E-commerce",
+    "cybersecurity": "Cybersecurity",
     "services": "Serviços",
     "clients": "Clientes",
     "method": "Método",
@@ -965,5 +966,28 @@
     "desc": "Ocorreu um erro inesperado ao carregar esta página. Pode tentar novamente ou voltar à página inicial.",
     "retry": "Tentar novamente",
     "back": "Voltar ao início"
+  },
+  "homeEcommerce": {
+    "kicker": "E-commerce",
+    "title": "A sua loja online, construída para vender",
+    "cta": "Conheça o nosso serviço de e-commerce",
+    "cases": [
+      {
+        "t": "Design personalizado",
+        "d": "Com a identidade da sua marca"
+      },
+      {
+        "t": "Catálogo e checkout",
+        "d": "Comprar leva poucos passos"
+      },
+      {
+        "t": "Pagamentos e envios",
+        "d": "Ligados e prontos a usar"
+      },
+      {
+        "t": "Fotos e vídeos de produto",
+        "d": "Gravados no nosso estúdio"
+      }
+    ]
   }
 }

@@ -13,7 +13,7 @@ import { GLASS } from "@/lib/glass";
 import { tunnelNav } from "@/lib/tunnelNav";
 import { useGoToSection } from "@/lib/useGoToSection";
 import { Button } from "@/components/ui/Button";
-import { ECOMMERCE_URL, PORTAL_URL, SERVICES_META } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, PORTAL_URL, SERVICES_META } from "@/lib/constants";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SocialLinks } from "@/components/SocialIcons";
 import { bookingUrl } from "@/lib/booking";
@@ -129,6 +129,9 @@ export default function Navbar() {
             <NavLink href={ECOMMERCE_URL} marker>
               {t("ecommerce")}
             </NavLink>
+            <NavLink href={CYBER_URL} marker>
+              {t("cybersecurity")}
+            </NavLink>
             {!serverMeta.hidden && (
               <NavLink href={`/servizi/${serverMeta.key}`} marker>
                 {tServices(`${serverIndex}.title`)}
@@ -142,7 +145,10 @@ export default function Navbar() {
             />
 
             <NavLink href="/prezzi">{t("pricing")}</NavLink>
-            <NavLink href="/careers">{t("careers")}</NavLink>
+            {/* tra 1280 e 1535px la barra non ha spazio per tutte le voci in ogni lingua: «Lavora con noi» resta nel footer e nel menu mobile */}
+            <NavLink href="/careers" wideOnly>
+              {t("careers")}
+            </NavLink>
             <NavLink href="/contatti">{t("contact")}</NavLink>
           </nav>
 
@@ -229,6 +235,7 @@ export default function Navbar() {
             <MobileNav
               nav={[
                 { key: "ecommerce", label: t("ecommerce"), href: ECOMMERCE_URL },
+                { key: "cybersecurity", label: t("cybersecurity"), href: CYBER_URL },
                 ...(serverMeta.hidden
                   ? []
                   : [
@@ -302,10 +309,13 @@ function NavLink({
   href,
   children,
   marker = false,
+  wideOnly = false,
 }: {
   href: string;
   children: React.ReactNode;
   marker?: boolean;
+  /** Visibile solo da 1536px (2xl). */
+  wideOnly?: boolean;
 }) {
   const goToSection = useGoToSection();
   const handleClick = (e: React.MouseEvent) => {
@@ -315,7 +325,7 @@ function NavLink({
     }
   };
   return (
-    <a href={href} onClick={handleClick} className={navItemCls}>
+    <a href={href} onClick={handleClick} className={wideOnly ? `${navItemCls} hidden 2xl:flex` : navItemCls}>
       {marker && (
         <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-foreground" />
       )}

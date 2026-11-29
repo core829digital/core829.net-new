@@ -3,6 +3,8 @@ import { Resend } from "resend";
 import { LEAD_EMAIL } from "@/lib/constants";
 import { getClientIp, isRateLimited } from "@/lib/rateLimit";
 import { bridgeConfigured, postToPortal } from "@/lib/portalBridge";
+import { categorizeLead, categoryNote } from "@/lib/leadCategory";
+import { locales } from "@/i18n/routing";
 
 export const runtime = "nodejs";
 
@@ -83,9 +85,16 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: "consent_required" }, { status: 400 });
   }
 
+  // Categoria di servizio: quella scelta nel modulo (chiave o nome, in qualunque lingua) oppure, se manca,
+  // quella riconosciuta dalle parole chiave del messaggio. Nel portale arriva sempre lo stesso nome per servizio.
+  const category = categorizeLead(service, message);
+  const note = categoryNote(category);
+  const fullMessage = (note ? `${note}\n\n${message}` : message).slice(0, MAX_LEN.message);
+  const locale = typeof body.locale === "string" && (locales as readonly string[]).includes(body.locale) ? body.locale : undefined;
+
   // Copia nel backoffice del portale (firmata). Non blocca mai l'invio: se il portale non risponde, resta l'email.
   const storedInPortal = bridgeConfigured()
-    ? await postToPortal("/site/contact", { name, email, company, service, budget, message, locale: typeof body.locale === "string" ? body.locale : undefined })
+    ? await postToPortal("/site/contact", { name, email, company, service: category.label, budget, message: fullMessage, locale })
     : false;
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -104,11 +113,13 @@ export async function POST(request: NextRequest) {
   const to = process.env.CONTACT_TO_EMAIL ?? LEAD_EMAIL;
 
   const fields = [
-    ["Name", name],
+    ["Nome", name],
     ["Email", email],
-    ["Company", company || "—"],
-    ["Service", service || "—"],
+    ["Azienda", company || "—"],
+    ["Servizio", category.label ? `${category.label}${category.source === "message" ? " (dal testo del messaggio)" : ""}` : "Non indicato"],
+    ["Citati anche", category.others.join(", ") || "—"],
     ["Budget", budget || "—"],
+    ["Lingua", locale ?? "—"],
   ];
 
   const html = `
@@ -120,8 +131,8 @@ export async function POST(request: NextRequest) {
         )
         .join("")}
     </table>
-    <p style="font-weight:600;margin-top:16px">Message</p>
-    <p style="white-space:pre-wrap">${escapeHtml(message)}</p>
+    <p style="font-weight:600;margin-top:16px">Messaggio</p>
+    <p style="white-space:pre-wrap">${escapeHtml(fullMessage)}</p>
   `;
 
   try {
@@ -129,7 +140,7 @@ export async function POST(request: NextRequest) {
       from,
       to,
       replyTo: email,
-      subject: `New contact form submission — ${name}`,
+      subject: `Nuova richiesta · ${category.label || "Servizio non indicato"} — ${name}`,
       html,
     });
 

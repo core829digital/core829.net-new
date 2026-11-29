@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
@@ -23,6 +23,7 @@ export default function ContactForm() {
   const t = useTranslations("contactForm");
   const tServices = useTranslations("solution.services");
   const tNav = useTranslations("nav");
+  const locale = useLocale();
   const [status, setStatus] = useState<Status>("idle");
   const [consent, setConsent] = useState(false);
   // Copia di quanto scritto dall'utente: se l'invio fallisce si propone un'email gia' compilata, senza perdere il testo.
@@ -52,6 +53,7 @@ export default function ContactForm() {
           message: data.get("message"),
           consent: data.get("consent") === "on",
           website: data.get("website"),
+          locale,
         }),
       });
 
@@ -146,10 +148,12 @@ export default function ContactForm() {
           </label>
           <select id="service" name="service" defaultValue="" className={`mt-2 ${inputClasses}`}>
             <option value="">{t("serviceDefault")}</option>
-            {/* stesso valore inviato dalla landing ecommerce.core829.net: nel portale le richieste e-commerce si leggono allo stesso modo */}
-            <option value="E-commerce">{tNav("ecommerce")}</option>
+            {/* il valore è la chiave del servizio (uguale in tutte le lingue): /api/contact la traduce nel nome
+                usato nel portale (lib/leadCategory.ts), lo stesso delle landing e-commerce e cyber */}
+            <option value="ecommerce">{tNav("ecommerce")}</option>
+            <option value="cybersecurity">{tNav("cybersecurity")}</option>
             {VISIBLE_SERVICES_META.map((s) => (
-              <option key={s.key} value={tServices(`${s.index}.title`)}>
+              <option key={s.key} value={s.key}>
                 {tServices(`${s.index}.title`)}
               </option>
             ))}

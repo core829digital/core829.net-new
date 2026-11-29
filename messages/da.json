@@ -12,6 +12,7 @@
   },
   "nav": {
     "ecommerce": "E-handel",
+    "cybersecurity": "Cybersecurity",
     "services": "Services",
     "clients": "Kunder",
     "method": "Metode",
@@ -965,5 +966,28 @@
     "desc": "Der opstod en uventet fejl under indlæsning af denne side. Du kan prøve igen eller gå tilbage til forsiden.",
     "retry": "Prøv igen",
     "back": "Tilbage til forsiden"
+  },
+  "homeEcommerce": {
+    "kicker": "E-handel",
+    "title": "Din webshop, bygget til at sælge",
+    "cta": "Oplev vores e-handelsservice",
+    "cases": [
+      {
+        "t": "Skræddersyet design",
+        "d": "Med dit brands identitet"
+      },
+      {
+        "t": "Katalog og checkout",
+        "d": "Et køb tager kun få trin"
+      },
+      {
+        "t": "Betaling og fragt",
+        "d": "Forbundet og klar til brug"
+      },
+      {
+        "t": "Produktfotos og video",
+        "d": "Optaget i vores eget studie"
+      }
+    ]
   }
 }

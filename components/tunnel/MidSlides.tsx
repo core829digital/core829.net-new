@@ -22,7 +22,7 @@ import AccordionItem from "@/components/ui/AccordionItem";
 import { Button } from "@/components/ui/Button";
 import { buttonClasses } from "@/components/ui/buttonStyles";
 import { Link } from "@/i18n/navigation";
-import { ECOMMERCE_URL, FEATURE_ICON_MAP, REAL_CLIENTS_COUNT, SERVICES_META } from "@/lib/constants";
+import { ECOMMERCE_URL, FEATURE_ICON_MAP, REAL_CLIENTS_COUNT, SERVICES_META, subsiteUrl } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { bookingUrl } from "@/lib/booking";
 
@@ -182,6 +182,7 @@ const ECOMMERCE_CASE_ICONS = [PenTool, ShoppingCart, CreditCard, Camera];
  */
 export function EcommerceSlide({ index }: SlideProps) {
   const g = useGlassAttr();
+  const ecommerceUrl = subsiteUrl(ECOMMERCE_URL, useLocale());
   const t = useTranslations("homeEcommerce");
   const messages = useMessages();
   const cases = (messages.homeEcommerce as unknown as { cases: { t: string; d: string }[] }).cases;
@@ -203,7 +204,7 @@ export function EcommerceSlide({ index }: SlideProps) {
             >
               <a
                 {...g}
-                href={ECOMMERCE_URL}
+                href={ecommerceUrl}
                 className={cn(
                   slideCard,
                   "group flex h-full items-center gap-3 p-3 sm:flex-col sm:items-start sm:gap-4 sm:p-5 xl:p-7"
@@ -226,7 +227,7 @@ export function EcommerceSlide({ index }: SlideProps) {
         })}
       </ul>
       <DepthItem dir={[0, 1]} delay={2}>
-        <a {...g} href={ECOMMERCE_URL} className={buttonClasses("primary")}>
+        <a {...g} href={ecommerceUrl} className={buttonClasses("primary")}>
           {t("cta")}
           <ArrowRight className="h-4 w-4" aria-hidden />
         </a>

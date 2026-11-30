@@ -300,3 +300,16 @@ export const ECOMMERCE_URL = process.env.NEXT_PUBLIC_ECOMMERCE_URL ?? "https://e
  * Compare subito dopo l'e-commerce nell'header, nel footer e nel modulo contatti.
  */
 export const CYBER_URL = process.env.NEXT_PUBLIC_CYBER_URL ?? "https://cyber.core829.net";
+
+/** Lingue disponibili sui siti dei reparti (ecommerce.core829.net, cyber.core829.net): italiano sulla radice, le altre con prefisso. */
+const SUBSITE_LOCALES = ["en", "ro", "de"] as const;
+
+/**
+ * Indirizzo di un sito di reparto nella lingua del visitatore: /en, /ro, /de se disponibile,
+ * italiano sulla radice, inglese per tutte le altre lingue di core829.net.
+ */
+export function subsiteUrl(base: string, locale: string): string {
+  const root = base.replace(/\/+$/, "");
+  if (locale === "it") return root;
+  return `${root}/${(SUBSITE_LOCALES as readonly string[]).includes(locale) ? locale : "en"}`;
+}

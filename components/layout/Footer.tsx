@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCookieConsent } from "@/components/cookies/CookieConsentContext";
 import { useGoToSection } from "@/lib/useGoToSection";
-import { CYBER_URL, ECOMMERCE_URL, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, subsiteUrl, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
 import { SocialLinks } from "@/components/SocialIcons";
 import { TrustpilotWidget } from "@/components/Trustpilot";
 import { SimpleVersionToggle } from "@/components/layout/SimpleVersionToggle";
@@ -85,12 +85,12 @@ export default function Footer() {
             <ul className="mt-3 space-y-0">
               {/* Reparto e-commerce: landing su dominio proprio, per primo come nell'header */}
               <li>
-                <a href={ECOMMERCE_URL} className={linkCls}>
+                <a href={subsiteUrl(ECOMMERCE_URL, locale)} className={linkCls}>
                   {tNav("ecommerce")}
                 </a>
               </li>
               <li>
-                <a href={CYBER_URL} className={linkCls}>
+                <a href={subsiteUrl(CYBER_URL, locale)} className={linkCls}>
                   {tNav("cybersecurity")}
                 </a>
               </li>

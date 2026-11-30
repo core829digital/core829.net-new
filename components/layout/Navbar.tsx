@@ -13,7 +13,7 @@ import { GLASS } from "@/lib/glass";
 import { tunnelNav } from "@/lib/tunnelNav";
 import { useGoToSection } from "@/lib/useGoToSection";
 import { Button } from "@/components/ui/Button";
-import { CYBER_URL, ECOMMERCE_URL, PORTAL_URL, SERVICES_META } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, PORTAL_URL, SERVICES_META, subsiteUrl } from "@/lib/constants";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SocialLinks } from "@/components/SocialIcons";
 import { bookingUrl } from "@/lib/booking";
@@ -126,10 +126,10 @@ export default function Navbar() {
 
           {/* Navigazione desktop (≥1280) */}
           <nav className="hidden items-center xl:flex" aria-label="Main">
-            <NavLink href={ECOMMERCE_URL} marker>
+            <NavLink href={subsiteUrl(ECOMMERCE_URL, locale)} marker>
               {t("ecommerce")}
             </NavLink>
-            <NavLink href={CYBER_URL} marker>
+            <NavLink href={subsiteUrl(CYBER_URL, locale)} marker>
               {t("cybersecurity")}
             </NavLink>
             {!serverMeta.hidden && (
@@ -234,8 +234,8 @@ export default function Navbar() {
           >
             <MobileNav
               nav={[
-                { key: "ecommerce", label: t("ecommerce"), href: ECOMMERCE_URL },
-                { key: "cybersecurity", label: t("cybersecurity"), href: CYBER_URL },
+                { key: "ecommerce", label: t("ecommerce"), href: subsiteUrl(ECOMMERCE_URL, locale) },
+                { key: "cybersecurity", label: t("cybersecurity"), href: subsiteUrl(CYBER_URL, locale) },
                 ...(serverMeta.hidden
                   ? []
                   : [

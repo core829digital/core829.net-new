@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement, useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { Children, createElement, useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 
 /**
  * Liquid glass CORE829 — struttura identica alla guida ufficiale (github.com/MuhammadaliMS/liquid-glass):
@@ -101,9 +101,6 @@ export function GlassScene({
       cancelled = true;
     };
   }, [source]);
-  return createElement(
-    "liquid-glass",
-    { ref, id, class: className, style, backdrop, colors, dim: String(dim), ...(fixedLight ? { "fixed-light": "" } : {}), ...(lazy ? { lazy: "" } : {}) },
-    children
-  );
+  // Children.toArray assegna le key: passare direttamente un array di figli a createElement farebbe chiedere le `key` a React.
+  return createElement("liquid-glass", { ref, id, class: className, style, backdrop, colors, dim: String(dim), ...(fixedLight ? { "fixed-light": "" } : {}), ...(lazy ? { lazy: "" } : {})  }, ...Children.toArray(children));
 }

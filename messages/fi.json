@@ -406,53 +406,61 @@
     "back": "Back to home"
   },
   "privacy": {
-    "title": "Tietosuojakäytäntö",
-    "updated": "Last updated: {date}",
-    "intro": "Tämä tietosuojakäytäntö selittää, miten CORE829 SRL kerää, käyttää ja suojaa henkilötietoja täysin GDPR:n (EU:n asetus 2016/679) ja henkilötietojen suojaa koskevan Romanian lain nro 190/2018 mukaisesti. Käytäntö koskee core829.net-verkkosivustoa ja kaikkia CORE829 SRL:n tarjoamia palveluita.",
+    "title": "Tietosuojaseloste",
+    "updated": "Päivitetty viimeksi: {date}",
+    "intro": "Tässä tietosuojaselosteessa kerrotaan, miten CORE829 SRL kerää, käyttää ja suojaa henkilötietoja, kun käytät verkkosivustoa core829.net, täysin yleisen tietosuoja-asetuksen (GDPR, asetus (EU) 2016/679) ja Romanian lain nro 190/2018 mukaisesti. Seloste koskee myös sivustolta linkitettyjä palveluita: varausjärjestelmää osoitteessa bookings.core829.net ja asiakasportaalia osoitteessa portal.core829.net.",
     "sections": [
       {
         "title": "1. Rekisterinpitäjä",
-        "body": "CORE829 SRL (rekisteröity osoite: Str. Mihai Eminescu, 10, Roman, Romania; kaupparekisterinumero: J2026029428009; CUI/CIF: 54616345) on tämän verkkosivuston ja sen palveluiden kautta käsiteltyjen henkilötietojen rekisterinpitäjä GDPR:n 4 artiklan 7 kohdan mukaisesti.\nVoit ottaa yhteyttä rekisterinpitäjään sähköpostitse osoitteeseen hello@core829.net tai puhelimitse numeroon +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, jonka rekisteröity toimipaikka on Str. Mihai Eminescu, 10, Roman, Romania, kaupparekisterinumero J2026029428009, CUI/CIF 54616345, on tämän verkkosivuston ja sen palveluiden kautta käsiteltävien henkilötietojen rekisterinpitäjä GDPR:n 4 artiklan 7 kohdan mukaisesti.\nRekisterinpitäjään voi ottaa yhteyttä sähköpostitse osoitteessa hello@core829.net tai puhelimitse numeroon +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Keräämämme tiedot",
-        "body": "Keräämme vain alla kuvattujen tarkoitusten kannalta välttämättömät tiedot:\n- tiedot, jotka annat vapaaehtoisesti yhteydenotto-, tarjouspyyntö- ja konsultaatiolomakkeilla: nimi, sähköpostiosoite, yritys, kiinnostava palvelu, arvioitu budjetti ja viestisi sisältö;\n- sopimussuhteen yhteydessä annetut tiedot: laskutustiedot, laskutusosoite, arvonlisäverotunnus, yhteystiedot;\n- automaattisesti kerätyt vähimmäistekniset tiedot: IP-osoite, selaimen tyyppi ja versio, laitteen tyyppi, vieraillut sivut ja aikaleimat, joita käytetään yksinomaan sivuston turvallisuuteen ja moitteettomaan toimintaan."
+        "body": "Keräämme vain ne tiedot, jotka ovat ehdottoman välttämättömiä jäljempänä kuvattuihin tarkoituksiin:\n- yhteydenotto-, tarjous- ja konsultointilomakkeet: nimi, sähköpostiosoite, yritys, kiinnostuksen kohteena oleva palvelu (mukaan lukien ”räätälöity analyysi” -vaihtoehto), suuntaa-antava budjetti, viestisi sisältö ja käyttämäsi sivun kieli;\n- uutiskirje: sähköpostiosoite, kieli, sivu tai lohko, jossa tilasit uutiskirjeen, sekä vahvistuksen päivämäärä;\n- osoitteessa bookings.core829.net tehdyt varaukset: nimi, sähköpostiosoite, valittu aika, aikavyöhyke ja mahdolliset lisäämäsi huomautukset;\n- sopimussuhde: laskutustiedot, laskutusosoite, ALV-tunnus, yhteystiedot;\n- verkkopalveluntarjoajamme automaattisesti keräämät vähäiset tekniset tiedot: IP-osoite, selaimen tyyppi ja versio, laitetyyppi, vieraillut sivut ja aikaleimat, joita käytetään vain tietoturvaan ja sivuston moitteettomaan toimintaan;\n- tilastot, vain jos hyväksyt analytiikkaevästeet: Google Analyticsin kautta kerätyt käyttötiedot ja hallintajärjestelmämme anonyymit päivittäiset sivunkatselulaskurit, jotka eivät sisällä IP-osoitetta eikä kävijän tunnistetta.\nSivuston vuorovaikutteiset suunnitteluesimerkit toimivat kokonaan selaimessasi: mittauksia ja napsautustestiä ei lähetetä meille."
       },
       {
         "title": "3. Käsittelyn tarkoitukset",
-        "body": "Henkilötietojasi käsitellään seuraaviin tarkoituksiin:\n- yhteydenotto- ja tarjouspyyntöihin vastaaminen ja sopimusta edeltävän suhteen hoitaminen;\n- pyydettyjen palveluiden (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid) tarjoaminen ja hallinnointi;\n- laskutus, kirjanpito ja lakisääteisten velvoitteiden täyttäminen;\n- verkkosivuston ja palveluiden turvallisuus ja parantaminen;\n- kaupallisten viestien lähettäminen vain, jos olet antanut nimenomaisen suostumuksesi.\nEmme koskaan myy tai vuokraa henkilötietojasi kolmansille osapuolille."
+        "body": "Henkilötietojasi käsitellään seuraaviin tarkoituksiin:\n- yhteydenotto- ja tarjouspyyntöihin vastaaminen sekä sopimusta edeltävän suhteen hoitaminen;\n- pyytämiesi palveluiden tuottaminen ja hallinnointi (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, valokuvaus ja videointi tapahtumiin);\n- uutiskirjeen lähettäminen vain niille, jotka ovat tilanneet sen ja vahvistaneet osoitteensa;\n- varausten hallinta sekä vahvistus- ja muistutussähköpostien lähettäminen;\n- laskutus, kirjanpito ja lakisääteisten velvoitteiden noudattaminen;\n- sivuston turvallisuus sekä, vain suostumuksellasi, sen mittaaminen ja parantaminen.\nEmme koskaan myy henkilötietojasi emmekä luovuta niitä kolmansille osapuolille näiden omiin tarkoituksiin."
       },
       {
-        "title": "4. Oikeusperusta",
-        "body": "Henkilötietojen käsittely perustuu seuraaviin oikeusperusteisiin:\n- suostumus, jonka annat lomakkeen lähettämisen tai viestien tilaamisen yhteydessä (GDPR:n 6 artiklan 1 kohdan a alakohta);\n- sopimuksen täytäntöönpano tai pyynnöstäsi toteutetut sopimusta edeltävät toimenpiteet (GDPR:n 6 artiklan 1 kohdan b alakohta);\n- rekisterinpitäjään kohdistuvan lakisääteisen velvoitteen noudattaminen (GDPR:n 6 artiklan 1 kohdan c alakohta), esimerkiksi kirjanpito- ja vero-velvoitteet;\n- rekisterinpitäjän oikeutettu etu vastata liiketoimintapyyntöihin ja varmistaa verkkosivuston turvallisuus (GDPR:n 6 artiklan 1 kohdan f alakohta)."
+        "title": "4. Käsittelyn oikeusperuste",
+        "body": "Käsittely perustuu seuraaviin oikeusperusteisiin:\n- suostumuksesi: kun tilaat uutiskirjeen (kaksivaiheinen vahvistus: käsittelemme osoitettasi vasta, kun olet vahvistanut sen lähettämämme linkin kautta) ja kun hyväksyt analytiikkaevästeet (GDPR:n 6 artiklan 1 kohdan a alakohta);\n- sopimuksen täytäntöönpano tai pyynnöstäsi toteutettavat sopimusta edeltävät toimenpiteet, mukaan lukien pyyntöihisi vastaaminen ja varausten hallinta (GDPR:n 6 artiklan 1 kohdan b alakohta);\n- lakisääteisen velvoitteen noudattaminen, kuten kirjanpito- ja verosäännökset (GDPR:n 6 artiklan 1 kohdan c alakohta);\n- rekisterinpitäjän oikeutettu etu vastata liiketoimintaa koskeviin pyyntöihin ja pitää sivusto turvallisena (GDPR:n 6 artiklan 1 kohdan f alakohta)."
       },
       {
-        "title": "5. Vastaanottajat ja käsittelijät",
-        "body": "Henkilötietojasi voidaan luovuttaa vain tarvittaessa ja vain vähimmäislaajuudessa:\n- hosting-, sähköposti- ja viestintäpalveluiden tarjoajille;\n- maksu- ja laskutuspalveluiden tarjoajille;\n- ammattilaisille (lakiasioiden, kirjanpidon asiantuntijoille), joita sitoo salassapitovelvollisuus;\n- toimivaltaisille viranomaisille, jos laki sitä edellyttää.\nKaikki henkilötietojen käsittelijät ovat sitoutuneet tietojenkäsittelysopimuksiin (DPA) ja voivat käsitellä tietoja vain dokumentoitujen ohjeidemme mukaisesti."
+        "title": "5. Uutiskirje",
+        "body": "Saat uutiskirjeen vain, jos syötät osoitteesi tilauslomakkeeseen ja vahvistat sen napsauttamalla lähettämämme sähköpostin painiketta. Ilman vahvistusta et ole tilaaja, eikä osoitettasi tallenneta tilaajaluetteloon.\nJokainen uutiskirje sisältää linkin, jolla tilauksen voi perua yhdellä napsautuksella; voit myös kirjoittaa osoitteeseen hello@core829.net. Tilauksen perumisen jälkeen säilytämme osoitteesi perutuksi merkittynä vain varmistaaksemme, ettemme ota sinuun yhteyttä uudelleen.\nTilaajia hallinnoidaan sähköpostipalveluntarjoajamme Resendin kautta, ja luettelon kopio säilytetään hallintajärjestelmässämme."
       },
       {
-        "title": "6. Kansainväliset siirrot",
-        "body": "Emme siirrä henkilötietojasi Euroopan talousalueen (ETA) ulkopuolelle. Jos kolmannen osapuolen palveluntarjoajat käsittelevät tietoja puolestamme, heitä sitovat asianmukaiset tietojenkäsittelysopimukset, ja ETA:n ulkopuolisten siirtojen osalta sovelletaan GDPR:n V luvun mukaisia asianmukaisia suojatoimia."
+        "title": "6. Evästeet ja analytiikka",
+        "body": "Sivusto käyttää Google Consent Modea: kunnes teet valinnan, analytiikka- ja markkinointitallennus on estetty eikä analytiikkaevästettä aseteta. Voit hyväksyä, hylätä tai mukauttaa valintasi evästebannerissa. Mittaamme käyntejä Google Analyticsin kautta ja laskemme katsotut sivut hallintajärjestelmässämme vain, jos olet antanut suostumuksesi analytiikkaan.\nJoillakin sivuilla on Trustpilotin arvostelu-widget, kolmannen osapuolen palvelu, joka voi käsitellä teknisiä tietoja, kuten IP-osoitettasi, oman tietosuojaselosteensa mukaisesti. Kunkin evästeen tiedot ovat evästekäytännössämme."
       },
       {
-        "title": "7. Tietojen säilytys",
-        "body": "Lomakkeiden kautta kerättyjä henkilötietoja säilytetään vain niin kauan kuin on tarpeen pyyntöihin vastaamiseksi ja mahdollisen sopimussuhteen hoitamiseksi, eikä missään tapauksessa lain edellyttämää pidempään.\nKirjanpito- ja verotustietoja säilytetään sovellettavan lain edellyttämän ajan. Säilytysajan päätyttyä tiedot poistetaan tai anonymisoidaan turvallisesti."
+        "title": "7. Vastaanottajat ja henkilötietojen käsittelijät",
+        "body": "Henkilötietojasi voidaan luovuttaa vain tarpeen mukaan ja mahdollisimman vähäisessä määrin seuraaville:\n- infrastruktuuri- ja ohjelmistotoimittajamme: Vercel (sivuston verkkopalvelu), Convex (hallintajärjestelmämme ja asiakasportaalin tietokanta), Resend (tapahtuma- ja uutiskirjesähköpostit), Google (analytiikka, vain suostumuksellasi) ja Trustpilot (arvostelu-widget);\n- sisäiset ilmoitus- ja asiakkuudenhallintajärjestelmämme, joita käytetään pyyntöjesi käsittelyyn;\n- maksu- ja laskutuspalveluiden tarjoajat;\n- ammatilliseen salassapitovelvollisuuteen sidotut ammatilliset neuvonantajat (oikeudelliset, kirjanpito);\n- toimivaltaiset viranomaiset, kun laki sitä vaatii.\nKaikki henkilötietojen käsittelijät on sidottu henkilötietojen käsittelyä koskevilla sopimuksilla (DPA), ja ne saavat käsitellä tietoja vain dokumentoitujen ohjeidemme mukaisesti."
       },
       {
-        "title": "8. Oikeutesi",
-        "body": "Sinulla on GDPR:n mukaan oikeus:\n- saada pääsy henkilötietoihisi (15 artikla);\n- oikaista virheelliset tiedot (16 artikla);\n- poistaa tietosi (17 artikla);\n- rajoittaa käsittelyä (18 artikla);\n- tietojen siirtämiseen järjestelmästä toiseen (20 artikla);\n- vastustaa käsittelyä (21 artikla);\n- peruuttaa suostumuksesi milloin tahansa vaikuttamatta ennen peruutusta suostumukseen perustuneen käsittelyn lainmukaisuuteen.\nVoit käyttää oikeuksiasi kirjoittamalla osoitteeseen hello@core829.net. Vastaamme 30 päivän kuluessa."
+        "title": "8. Siirrot kolmansiin maihin",
+        "body": "Jotkin palveluntarjoajistamme ovat sijoittautuneet Euroopan talousalueen ulkopuolelle tai käyttävät sen ulkopuolista infrastruktuuria, erityisesti Yhdysvalloissa. Näissä tapauksissa siirto tapahtuu vain Euroopan komission tietosuojan tason riittävyyttä koskevan päätöksen (kuten EU-US Data Privacy Framework) tai GDPR:n V luvun mukaisten vakiosopimuslausekkeiden (Standard Contractual Clauses) perusteella sekä tarvittaessa asianmukaisin lisätakein."
       },
       {
-        "title": "9. Tietoturva",
-        "body": "Toteutamme asianmukaiset tekniset ja organisatoriset toimenpiteet henkilötietojesi suojaamiseksi luvattomalta käytöltä, muuttamiselta, luovuttamiselta tai tuhoamiselta GDPR:n 32 artiklan mukaisesti. Näihin toimenpiteisiin kuuluvat suojattu viestintä (HTTPS), käyttöoikeuksien valvonta ja tietoturvakäytäntöjemme säännöllinen tarkistaminen."
+        "title": "9. Tietojen säilytys",
+        "body": "Lomakkeiden kautta lähetettyjä pyyntöjä säilytetään niin kauan kuin on tarpeen vastaamiseen ja mahdollisen niistä syntyvän sopimuksen hallinnointiin, ja joka tapauksessa enintään 24 kuukautta viimeisen yhteydenoton jälkeen, ellei laki edellytä pidempää säilytysaikaa tai oikeuden puolustaminen sitä vaadi.\nUutiskirjeen tietoja säilytetään, kunnes perut tilauksen; edellä kuvattua peruutusmerkintää säilytetään, jotta et saisi enää viestejä. Varaustietoja säilytetään niin kauan kuin tapaaminen ja sen aiheuttamat jatkotoimet edellyttävät.\nKirjanpito- ja verotustietoja säilytetään lain edellyttämät ajanjaksot. Säilytysajan päätyttyä tiedot poistetaan turvallisesti tai anonymisoidaan."
       },
       {
-        "title": "10. Käytännön muutokset",
-        "body": "Tätä tietosuojakäytäntöä voidaan päivittää ajoittain. Muutokset julkaistaan tällä sivulla päivitettynä päivämääränä. Suosittelemme käymään tämän sivun ajoittain läpi."
+        "title": "10. Oikeutesi",
+        "body": "GDPR:n nojalla sinulla on oikeus:\n- saada pääsy henkilötietoihisi (15 artikla);\n- oikaista virheelliset tiedot (16 artikla);\n- saada tietosi poistetuksi (17 artikla);\n- rajoittaa käsittelyä (18 artikla);\n- siirtää tiedot järjestelmästä toiseen (20 artikla);\n- vastustaa käsittelyä (21 artikla);\n- peruuttaa suostumuksesi milloin tahansa niin, että peruuttaminen ei vaikuta suostumukseen perustuvan käsittelyn lainmukaisuuteen ennen peruuttamista; voit muuttaa evästevalintojasi evästebannerissa ja perua uutiskirjeen tilauksen jokaisessa sähköpostissa olevalla linkillä.\nVoit käyttää näitä oikeuksia kirjoittamalla osoitteeseen hello@core829.net. Vastaamme 30 päivän kuluessa."
       },
       {
-        "title": "11. Valitukset",
-        "body": "Jos katsot, että henkilötietojesi käsittely loukkaa GDPR:ää, sinulla on oikeus tehdä valitus Romanian kansalliselle henkilötietojen käsittelyn valvontaviranomaiselle (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Romania, tai asuinpaikkasi valvontaviranomaiselle."
+        "title": "11. Tietoturva",
+        "body": "Toteutamme asianmukaiset tekniset ja organisatoriset toimenpiteet henkilötietojesi suojaamiseksi luvattomalta pääsyltä, muuttamiselta, luovuttamiselta tai tuhoamiselta GDPR:n 32 artiklan mukaisesti. Toimenpiteisiin kuuluvat salattu tietoliikenne (HTTPS), verkkosivuston ja hallintajärjestelmämme välinen digitaalisesti allekirjoitettu viestintä, valtuutetulle henkilöstölle rajatut pääsynhallinnat sekä tietoturvakäytäntöjemme määräaikaiset tarkastukset."
+      },
+      {
+        "title": "12. Tämän selosteen muutokset",
+        "body": "Tätä tietosuojaselostetta voidaan päivittää ajoittain. Kaikki muutokset julkaistaan tällä sivulla päivityspäivämäärän kanssa. Kehotamme tarkistamaan tämän sivun säännöllisesti."
+      },
+      {
+        "title": "13. Valitukset",
+        "body": "Jos katsot, että henkilötietojesi käsittely rikkoo GDPR:ää, sinulla on oikeus tehdä valitus Romanian kansalliselle henkilötietojen käsittelyn valvontaviranomaiselle (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Romania, tai asuinpaikkasi valvontaviranomaiselle."
       }
     ]
   },

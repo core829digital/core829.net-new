@@ -407,52 +407,60 @@
   },
   "privacy": {
     "title": "Integritetspolicy",
-    "updated": "Last updated: {date}",
-    "intro": "Denna integritetspolicy förklarar hur CORE829 SRL samlar in, använder och skyddar personuppgifter, i full överensstämmelse med GDPR (EU-förordning 2016/679) och rumänsk lag nr. 190/2018 om skydd av personuppgifter. Policyn gäller för webbplatsen core829.net och för alla tjänster som erbjuds av CORE829 SRL.",
+    "updated": "Senast uppdaterad: {date}",
+    "intro": "Denna integritetspolicy förklarar hur CORE829 SRL samlar in, använder och skyddar personuppgifter när du använder webbplatsen core829.net, i full överensstämmelse med GDPR (förordning (EU) 2016/679) och rumänsk lag nr 190/2018. Den omfattar även de tjänster som är länkade från webbplatsen: bokningssystemet på bookings.core829.net och kundportalen på portal.core829.net.",
     "sections": [
       {
         "title": "1. Personuppgiftsansvarig",
-        "body": "CORE829 SRL, med registrerat säte vid Str. Mihai Eminescu, 10, Roman, Rumänien, registrerad i handelsregistret under nr. J2026029428009, CUI/CIF 54616345, är personuppgiftsansvarig för de personuppgifter som behandlas via denna webbplats och via dess tjänster, i enlighet med art. 4.7 GDPR.\nDu kan kontakta den personuppgiftsansvarige via e-post till hello@core829.net eller per telefon på +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, med säte på Str. Mihai Eminescu, 10, Roman, Rumänien, registrerat i handelsregistret under nr J2026029428009, CUI/CIF 54616345, är personuppgiftsansvarig för de personuppgifter som behandlas via denna webbplats och dess tjänster, enligt artikel 4.7 i GDPR.\nDu kan kontakta den personuppgiftsansvarige via e-post på hello@core829.net eller per telefon på +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Uppgifter vi samlar in",
-        "body": "Vi samlar endast in de uppgifter som är strängt nödvändiga för de ändamål som beskrivs nedan:\n- uppgifter som du frivilligt lämnar via kontakt-, offert- och rådgivningsformulären: namn, e-postadress, företag, önskad tjänst, beräknad budget och innehållet i ditt meddelande;\n- uppgifter som du lämnar inom ramen för en avtalsrelation: faktureringsuppgifter, faktureringsadress, momsregistreringsnummer, kontaktuppgifter;\n- minimala tekniska uppgifter som samlas in automatiskt: IP-adress, webbläsartyp och -version, enhetstyp, besökta sidor och tidsstämplar, som uteslutande används för webbplatsens säkerhet och korrekta funktion."
+        "body": "Vi samlar endast in de uppgifter som är absolut nödvändiga för de ändamål som beskrivs nedan:\n- kontakt-, offert- och konsultationsformulär: namn, e-postadress, företag, tjänst du är intresserad av (inklusive alternativet ”skräddarsydd analys”), preliminär budget, innehållet i ditt meddelande och språket på den sida du använde;\n- nyhetsbrev: e-postadress, språk, den sida eller det block där du anmälde dig och datumet då du bekräftade;\n- bokningar som görs på bookings.core829.net: namn, e-postadress, vald tidslucka, tidszon och eventuella anteckningar som du lägger till;\n- avtalsförhållande: faktureringsuppgifter, fakturaadress, momsregistreringsnummer, kontaktuppgifter;\n- minimala tekniska uppgifter som vår webbhotell-leverantör samlar in automatiskt: IP-adress, webbläsartyp och version, enhetstyp, besökta sidor och tidsstämplar, som endast används för säkerhet och för webbplatsens korrekta funktion;\n- statistik, endast om du godkänner analyskakor: användningsdata som samlas in via Google Analytics och anonyma dagliga sidvisningsräknare i vårt back office, som inte innehåller någon IP-adress eller något identifierare för besökaren.\nDe interaktiva designexemplen på webbplatsen körs helt i din webbläsare: mätningarna och klicktestet skickas inte till oss."
       },
       {
         "title": "3. Ändamål med behandlingen",
-        "body": "Dina personuppgifter behandlas för följande ändamål:\n- att besvara kontakt- och offertförfrågningar och hantera den avtalsförberedande relationen;\n- att tillhandahålla och hantera de begärda tjänsterna (Custom Servers, B2B-automatiseringar, Webbdesign, Webbapplikationer, Körbar programvara, SEO-indexering, 360°-marknadsföring Organic & Paid);\n- fakturering, bokföring och uppfyllande av rättsliga skyldigheter;\n- säkerhet och förbättring av webbplatsen och tjänsterna;\n- att skicka kommersiella meddelanden endast när du har lämnat ditt uttryckliga samtycke.\nVi säljer eller hyr aldrig ut dina personuppgifter till tredje part."
+        "body": "Dina personuppgifter behandlas för följande ändamål:\n- besvara kontakt- och offertförfrågningar och hantera det förkontraktuella förhållandet;\n- tillhandahålla och hantera de tjänster du begär (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto och video för evenemang);\n- skicka nyhetsbrevet, endast till personer som har prenumererat och bekräftat sin adress;\n- hantera bokningar och skicka bekräftelse- och påminnelsemejl;\n- fakturering, bokföring och uppfyllande av rättsliga skyldigheter;\n- webbplatsens säkerhet och, endast med ditt samtycke, mätning och förbättring av den.\nVi säljer aldrig dina personuppgifter och lämnar dem inte till tredje part för deras egna ändamål."
       },
       {
         "title": "4. Rättslig grund",
-        "body": "Behandlingen av personuppgifter baseras på följande rättsliga grunder:\n- det samtycke du lämnar när du skickar in ett formulär eller prenumererar på meddelanden (art. 6.1 a GDPR);\n- fullgörande av ett avtal eller åtgärder före avtalets ingående på din begäran (art. 6.1 b GDPR);\n- uppfyllande av en rättslig skyldighet som åligger den personuppgiftsansvarige (art. 6.1 c GDPR), till exempel bokförings- och skatteskyldigheter;\n- den personuppgiftsansvariges berättigade intresse av att besvara affärsförfrågningar och säkerställa webbplatsens säkerhet (art. 6.1 f GDPR)."
+        "body": "Behandlingen grundar sig på följande rättsliga grunder:\n- ditt samtycke: när du prenumererar på nyhetsbrevet (dubbel opt-in: vi behandlar din adress först efter att du har bekräftat den via den länk vi skickar till dig) och när du godkänner analyskakor (artikel 6.1 a GDPR);\n- fullgörande av avtal eller åtgärder före avtalets ingående på din begäran, inklusive att besvara dina förfrågningar och hantera bokningar (artikel 6.1 b GDPR);\n- fullgörande av en rättslig förpliktelse, såsom bokförings- och skatteregler (artikel 6.1 c GDPR);\n- den personuppgiftsansvariges berättigade intresse av att besvara affärsförfrågningar och upprätthålla webbplatsens säkerhet (artikel 6.1 f GDPR)."
       },
       {
-        "title": "5. Mottagare och personuppgiftsbiträden",
-        "body": "Dina personuppgifter kan, endast när det är nödvändigt och i minsta nödvändiga omfattning, lämnas ut till:\n- leverantörer av hosting-, e-post- och kommunikationstjänster;\n- betalnings- och faktureringsleverantörer;\n- professionella rådgivare (juridiska, redovisningsmässiga) som är bundna av tystnadsplikt;\n- behöriga offentliga myndigheter, där lagen kräver det.\nAlla personuppgiftsbiträden är bundna av personuppgiftsbiträdesavtal (DPA) och får endast behandla uppgifterna i enlighet med våra dokumenterade instruktioner."
+        "title": "5. Nyhetsbrev",
+        "body": "Du får nyhetsbrevet endast om du anger din adress i anmälningsformuläret och bekräftar den genom att klicka på knappen i det e-postmeddelande vi skickar till dig. Utan bekräftelse är du inte prenumerant och adressen lagras inte i prenumerantlistan.\nVarje nyhetsbrev innehåller en länk för att avsluta prenumerationen med ett klick; du kan också skriva till hello@core829.net. Efter att du har avslutat prenumerationen behåller vi din adress markerad som avregistrerad, enbart för att säkerställa att vi inte kontaktar dig igen.\nPrenumeranter hanteras via vår e-postleverantör Resend och en kopia av listan finns i vårt back office."
       },
       {
-        "title": "6. Internationella överföringar",
-        "body": "Vi överför inte dina personuppgifter utanför Europeiska ekonomiska samarbetsområdet (EES). När tredjepartsleverantörer behandlar uppgifter för vår räkning är de bundna av lämpliga personuppgiftsbiträdesavtal och, om en överföring sker utanför EES, av lämpliga skyddsåtgärder enligt kapitel V i GDPR."
+        "title": "6. Kakor och analys",
+        "body": "Webbplatsen använder Google Consent Mode: tills du har gjort ett val nekas lagring för analys och marknadsföring och ingen analyskaka sätts. Du kan godkänna, avvisa eller anpassa ditt val i kakbannern. Endast med ditt samtycke till analys mäter vi besök via Google Analytics och räknar de sidor som visas i vårt back office.\nVissa sidor innehåller Trustpilots recensionswidget, en tredjepartstjänst som kan behandla tekniska uppgifter såsom din IP-adress enligt sin egen integritetspolicy. Närmare information om varje kaka finns i vår cookiepolicy."
       },
       {
-        "title": "7. Lagring av uppgifter",
-        "body": "Personuppgifter som samlas in via formulären lagras endast under den tid som krävs för att besvara förfrågningar och hantera eventuella avtalsrelationer, och i vilket fall som helst inte längre än vad lagen kräver.\nBokförings- och skatteuppgifter lagras under de perioder som gällande lagstiftning kräver. Vid utgången av lagringsperioden raderas eller anonymiseras uppgifterna på ett säkert sätt."
+        "title": "7. Mottagare och personuppgiftsbiträden",
+        "body": "Dina personuppgifter kan delas, endast när det är nödvändigt och i den minsta omfattning som krävs, med:\n- våra infrastruktur- och programvaruleverantörer: Vercel (webbhotell för webbplatsen), Convex (databas för vårt back office och vår kundportal), Resend (transaktionella e-postmeddelanden och nyhetsbrev), Google (analys, endast med ditt samtycke) och Trustpilot (recensionswidget);\n- våra interna aviserings- och kundrelationssystem, som används för att hantera dina förfrågningar;\n- leverantörer av betalnings- och faktureringstjänster;\n- professionella rådgivare (juridiska, redovisning) som är bundna av tystnadsplikt;\n- behöriga offentliga myndigheter, när det krävs enligt lag.\nAlla personuppgiftsbiträden är bundna av personuppgiftsbiträdesavtal (DPA) och får behandla uppgifter endast enligt våra dokumenterade instruktioner."
       },
       {
-        "title": "8. Dina rättigheter",
-        "body": "Enligt GDPR har du rätt att:\n- få tillgång till dina personuppgifter (art. 15);\n- få felaktiga uppgifter rättade (art. 16);\n- få dina uppgifter raderade (art. 17);\n- få behandlingen begränsad (art. 18);\n- få dataportabilitet (art. 20);\n- göra invändningar mot behandlingen (art. 21);\n- när som helst återkalla ditt samtycke, utan att det påverkar lagligheten av den behandling som grundats på samtycket och utförts före återkallandet.\nDu kan utöva dessa rättigheter genom att skriva till hello@core829.net. Vi svarar inom 30 dagar."
+        "title": "8. Internationella överföringar",
+        "body": "Vissa av våra leverantörer är etablerade eller använder infrastruktur utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA. I dessa fall sker överföringen endast på grundval av ett beslut av Europeiska kommissionen om adekvat skyddsnivå (såsom EU-US Data Privacy Framework) eller standardavtalsklausuler enligt kapitel V i GDPR, tillsammans med lämpliga kompletterande skyddsåtgärder när det behövs."
       },
       {
-        "title": "9. Datasäkerhet",
-        "body": "Vi genomför lämpliga tekniska och organisatoriska åtgärder för att skydda dina personuppgifter mot obehörig åtkomst, ändring, utlämnande eller förstörelse, i enlighet med art. 32 GDPR. Dessa åtgärder omfattar säker kommunikation (HTTPS), åtkomstkontroller och regelbundna översyner av våra säkerhetsrutiner."
+        "title": "9. Lagring av uppgifter",
+        "body": "Förfrågningar som skickas via formulären sparas så länge som det behövs för att besvara dem och för att hantera eventuella avtal som följer av dem, och i vilket fall inte längre än 24 månader efter den senaste kontakten, om inte en längre period krävs enligt lag eller för att försvara ett rättsligt anspråk.\nNyhetsbrevsuppgifter sparas tills du avslutar din prenumeration; den ovan beskrivna markeringen om avregistrering sparas för att undvika att skicka fler meddelanden till dig. Bokningsuppgifter sparas under den tid som behövs för att genomföra mötet och för den uppföljning det ger upphov till.\nBokförings- och skatteuppgifter sparas under de perioder som krävs enligt lag. Vid utgången av lagringstiden raderas eller anonymiseras uppgifterna på ett säkert sätt."
       },
       {
-        "title": "10. Ändringar i denna policy",
-        "body": "Denna integritetspolicy kan uppdateras då och då. Alla ändringar publiceras på denna sida med uppdaterat datum. Vi uppmanar dig att regelbundet granska denna sida."
+        "title": "10. Dina rättigheter",
+        "body": "Enligt GDPR har du rätt att:\n- få tillgång till dina personuppgifter (artikel 15);\n- få felaktiga uppgifter rättade (artikel 16);\n- få dina uppgifter raderade (artikel 17);\n- begränsa behandlingen (artikel 18);\n- dataportabilitet (artikel 20);\n- invända mot behandlingen (artikel 21);\n- när som helst återkalla ditt samtycke, utan att detta påverkar lagligheten av den behandling som grundats på samtycke innan det återkallades; du kan ändra dina kakval i kakbannern och avsluta prenumerationen på nyhetsbrevet via länken i varje e-postmeddelande.\nDu kan utöva dessa rättigheter genom att skriva till hello@core829.net. Vi svarar inom 30 dagar."
       },
       {
-        "title": "11. Klagomål",
-        "body": "Om du anser att behandlingen av dina personuppgifter strider mot GDPR har du rätt att lämna in ett klagomål till Rumäniens nationella tillsynsmyndighet för behandling av personuppgifter (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, eller till tillsynsmyndigheten i det land där du är bosatt."
+        "title": "11. Datasäkerhet",
+        "body": "Vi vidtar lämpliga tekniska och organisatoriska åtgärder för att skydda dina personuppgifter mot obehörig åtkomst, ändring, avslöjande eller förstörelse, enligt artikel 32 i GDPR. Dessa åtgärder omfattar krypterad kommunikation (HTTPS), digitalt signerad kommunikation mellan webbplatsen och vårt back office, åtkomstkontroller som är förbehållna behörig personal samt regelbundna översyner av våra säkerhetsrutiner."
+      },
+      {
+        "title": "12. Ändringar av denna policy",
+        "body": "Denna integritetspolicy kan uppdateras från tid till annan. Varje ändring publiceras på denna sida tillsammans med datumet för uppdateringen. Vi uppmanar dig att regelbundet läsa denna sida."
+      },
+      {
+        "title": "13. Klagomål",
+        "body": "Om du anser att behandlingen av dina personuppgifter strider mot GDPR har du rätt att lämna in ett klagomål till den rumänska nationella tillsynsmyndigheten för behandling av personuppgifter (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, eller till tillsynsmyndigheten på din hemort."
       }
     ]
   },

@@ -406,53 +406,61 @@
     "back": "Back to home"
   },
   "privacy": {
-    "title": "Adatvédelmi szabályzat",
-    "updated": "Last updated: {date}",
-    "intro": "Ez az Adatvédelmi szabályzat elmagyarázza, hogyan gyűjti, használja és védi a CORE829 SRL a személyes adatokat, teljes összhangban a GDPR-ral (EU 2016/679 rendelet) és a személyes adatok védelméről szóló 190/2018. számú romániai törvénnyel. A szabályzat a core829.net weboldalra és a CORE829 SRL által kínált összes szolgáltatásra vonatkozik.",
+    "title": "Adatvédelmi tájékoztató",
+    "updated": "Utolsó frissítés: {date}",
+    "intro": "Ez az Adatvédelmi tájékoztató ismerteti, hogyan gyűjti, használja és védi a CORE829 SRL a személyes adatokat a core829.net weboldal használata során, teljes összhangban a GDPR-ral ((EU) 2016/679 rendelet) és a 190/2018. sz. román törvénnyel. Kiterjed az oldalról elérhető kapcsolódó szolgáltatásokra is: a bookings.core829.net foglalási rendszerre és a portal.core829.net ügyfélportálra.",
     "sections": [
       {
-        "title": "1. Adatkezelő",
-        "body": "A CORE829 SRL (székhely: Str. Mihai Eminescu, 10, Roman, Románia; cégjegyzékszám: J2026029428009; CUI/CIF: 54616345) az ezen weboldalon és szolgáltatásain keresztül kezelt személyes adatok adatkezelője, a GDPR 4. cikk (7) bekezdése szerint.\nAz adatkezelővel a hello@core829.net e-mail címen vagy a +40 766 668 482 / +39 375 946 8881 telefonszámon veheti fel a kapcsolatot."
+        "title": "1. Az adatkezelő",
+        "body": "A CORE829 SRL, székhelye: Str. Mihai Eminescu, 10, Roman, Románia, cégjegyzékszáma: J2026029428009, CUI/CIF: 54616345, a jelen weboldalon és szolgáltatásain keresztül kezelt személyes adatok adatkezelője a GDPR 4. cikk 7. pontja értelmében.\nAz adatkezelővel a hello@core829.net e-mail-címen vagy a +40 766 668 482 / +39 375 946 8881 telefonszámon veheti fel a kapcsolatot."
       },
       {
-        "title": "2. Az összegyűjtött adatok",
-        "body": "Csak az alább leírt célokhoz szigorúan szükséges adatokat gyűjtünk:\n- az Ön által önkéntesen megadott adatok a kapcsolatfelvételi, árajánlatkérési és konzultációs űrlapokon: név, e-mail cím, cég, érdeklődési kör, becsült költségkeret és üzenetének tartalma;\n- szerződéses kapcsolat keretében megadott adatok: számlázási adatok, számlázási cím, adószám, elérhetőségek;\n- automatikusan gyűjtött minimális technikai adatok: IP-cím, böngésző típusa és verziója, eszköz típusa, megtekintett oldalak és időbélyegek, kizárólag a weboldal biztonságához és megfelelő működéséhez."
+        "title": "2. Az általunk gyűjtött adatok",
+        "body": "Kizárólag az alább ismertetett célokhoz feltétlenül szükséges adatokat gyűjtjük:\n- kapcsolatfelvételi, ajánlatkérő és konzultációs űrlapok: név, e-mail-cím, cég, érdeklődési terület szerinti szolgáltatás (beleértve az „egyedi elemzés” lehetőséget), tájékoztató jellegű költségkeret, üzenetének tartalma és a használt oldal nyelve;\n- hírlevél: e-mail-cím, nyelv, az oldal vagy blokk, ahol feliratkozott, és a megerősítés időpontja;\n- a bookings.core829.net oldalon leadott foglalások: név, e-mail-cím, választott időpont, időzóna és az Ön által megadott esetleges megjegyzések;\n- szerződéses jogviszony: számlázási adatok, számlázási cím, adószám, elérhetőségi adatok;\n- tárhelyszolgáltatónk által automatikusan gyűjtött minimális technikai adatok: IP-cím, böngésző típusa és verziója, eszköztípus, meglátogatott oldalak és időbélyegek, kizárólag az oldal biztonsága és megfelelő működése érdekében;\n- statisztika, kizárólag az analitikai sütik elfogadása esetén: a Google Analytics által gyűjtött használati adatok és a back office rendszerünkben található, névtelen napi oldalmegtekintés-számlálók, amelyek nem tartalmaznak IP-címet és a látogató azonosítóját sem.\nAz oldalon található interaktív dizájnpéldák teljes egészében az Ön böngészőjében futnak: a mérések és a kattintási teszt eredménye nem kerül elküldésre számunkra."
       },
       {
         "title": "3. Az adatkezelés céljai",
-        "body": "Személyes adatait a következő célokra kezeljük:\n- kapcsolatfelvételi és árajánlatkérési megkeresések megválaszolása, a szerződéskötést megelőző kapcsolat kezelése;\n- a kért szolgáltatások nyújtása és kezelése (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- számlázás, könyvelés és jogi kötelezettségek teljesítése;\n- a weboldal és a szolgáltatások biztonsága és fejlesztése;\n- kereskedelmi kommunikáció küldése kizárólag az Ön kifejezett hozzájárulása esetén.\nSzemélyes adatait soha nem adjuk el és nem bocsátjuk bérbe harmadik feleknek."
+        "body": "Személyes adatait a következő célokból kezeljük:\n- a kapcsolatfelvételi és ajánlatkérések megválaszolása, valamint a szerződéskötést megelőző jogviszony kezelése;\n- az Ön által kért szolgáltatások nyújtása és kezelése (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, fotó és videó rendezvényekhez);\n- hírlevél küldése, kizárólag azoknak, akik feliratkoztak és megerősítették e-mail-címüket;\n- a foglalások kezelése, valamint visszaigazoló és emlékeztető e-mailek küldése;\n- számlázás, könyvelés és jogszabályi kötelezettségek teljesítése;\n- az oldal biztonsága, valamint kizárólag az Ön hozzájárulásával annak mérése és fejlesztése.\nSzemélyes adatait soha nem adjuk el, és nem adjuk át harmadik feleknek saját céljaikra."
       },
       {
         "title": "4. Jogalap",
-        "body": "A személyes adatok kezelése a következő jogalapokon nyugszik:\n- az Ön hozzájárulása, amelyet egy űrlap kitöltésekor vagy kommunikációra való feliratkozáskor ad meg (GDPR 6. cikk (1) bekezdés a) pont);\n- szerződés teljesítése vagy az Ön kérésére tett szerződéskötést megelőző intézkedések (GDPR 6. cikk (1) bekezdés b) pont);\n- az adatkezelőre vonatkozó jogi kötelezettség teljesítése (GDPR 6. cikk (1) bekezdés c) pont), például számviteli és adózási kötelezettségek;\n- az adatkezelő jogos érdeke az üzleti megkeresésekre való válaszadásban és a weboldal biztonságának garantálásában (GDPR 6. cikk (1) bekezdés f) pont)."
+        "body": "Az adatkezelés a következő jogalapokon nyugszik:\n- az Ön hozzájárulása: amikor feliratkozik a hírlevélre (kettős opt-in: e-mail-címét csak azt követően kezeljük, hogy az általunk küldött hivatkozáson keresztül megerősítette), és amikor elfogadja az analitikai sütiket (GDPR 6. cikk (1) bekezdés a) pont);\n- szerződés teljesítése vagy az Ön kérésére a szerződéskötést megelőzően hozott lépések, beleértve a kérései megválaszolását és a foglalások kezelését (GDPR 6. cikk (1) bekezdés b) pont);\n- jogi kötelezettség teljesítése, például számviteli és adójogi szabályok (GDPR 6. cikk (1) bekezdés c) pont);\n- az adatkezelő jogos érdeke az üzleti megkeresések megválaszolásához és az oldal biztonságának fenntartásához (GDPR 6. cikk (1) bekezdés f) pont)."
       },
       {
-        "title": "5. Címzettek és adatfeldolgozók",
-        "body": "Személyes adatai kizárólag szükség esetén és a minimálisan szükséges mértékben kerülhetnek átadásra a következőknek:\n- tárhely-, e-mail- és kommunikációs szolgáltatók;\n- fizetési és számlázási szolgáltatók;\n- szakmai titoktartásra kötelezett szakértők (jogi, könyvelési);\n- illetékes hatóságok, ha a törvény úgy rendelkezik.\nMinden adatfeldolgozó adatfeldolgozási megállapodás (DPA) hatálya alatt áll, és kizárólag a dokumentált utasításaink szerint kezelheti az adatokat."
+        "title": "5. Hírlevél",
+        "body": "Hírlevelet csak akkor kap, ha megadja e-mail-címét a feliratkozási űrlapon, és megerősíti azt az általunk küldött e-mailben található gombra kattintva. Megerősítés nélkül nem iratkozik fel, és az e-mail-címet nem tároljuk az előfizetők listájában.\nMinden hírlevél tartalmaz egy egykattintásos leiratkozási hivatkozást; írhat nekünk a hello@core829.net címre is. A leiratkozás után e-mail-címét leiratkozottként megjelölve őrizzük, kizárólag annak biztosítására, hogy többé ne írjunk Önnek.\nAz előfizetőket e-mail-szolgáltatónk, a Resend útján kezeljük, a lista egy másolatát pedig a back office rendszerünkben tároljuk."
       },
       {
-        "title": "6. Nemzetközi adattovábbítás",
-        "body": "Személyes adatait nem továbbítjuk az Európai Gazdasági Térségen (EGT) kívülre. Amennyiben harmadik fél szolgáltatók dolgoznak fel adatokat a nevünkben, azokat megfelelő adatfeldolgozási megállapodások kötik, és az EGT-n kívüli továbbítás esetén a GDPR V. fejezete szerinti megfelelő garanciákat alkalmazunk."
+        "title": "6. Sütik és analitika",
+        "body": "Az oldal a Google Consent Mode szolgáltatást használja: amíg Ön nem választ, az analitikai és marketing célú tárolás tiltott, és nem kerül elhelyezésre analitikai süti. Döntését a sütisávban elfogadhatja, elutasíthatja vagy testreszabhatja. A látogatásokat a Google Analytics segítségével mérjük, a megtekintett oldalakat pedig a back office rendszerünkben számoljuk, kizárólag az analitikához adott hozzájárulása esetén.\nEgyes oldalak tartalmazzák a Trustpilot értékelési widgetet, amely harmadik fél szolgáltatása, és a saját adatvédelmi szabályzata szerint technikai adatokat, például az Ön IP-címét kezelheti. Az egyes sütikkel kapcsolatos részletek a Sütikre vonatkozó tájékoztatónkban találhatók."
       },
       {
-        "title": "7. Adatmegőrzés",
-        "body": "Az űrlapokon keresztül gyűjtött személyes adatokat csak a megkeresések megválaszolásához és az esetleges szerződéses kapcsolat kezeléséhez szükséges ideig őrizzük meg, és semmiképpen sem a törvény által előírt időtartamon túl.\nA számviteli és adózási adatokat a vonatkozó jogszabályok által előírt ideig őrizzük meg. A megőrzési idő végén az adatokat biztonságosan töröljük vagy anonimizáljuk."
+        "title": "7. Címzettek és adatfeldolgozók",
+        "body": "Személyes adatait csak szükség esetén és a feltétlenül szükséges mértékben oszthatjuk meg a következőkkel:\n- infrastruktúra- és szoftverszolgáltatóink: Vercel (az oldal tárhelye), Convex (a back office rendszerünk és az ügyfélportál adatbázisa), Resend (tranzakciós és hírlevél-e-mailek), Google (analitika, kizárólag az Ön hozzájárulásával) és Trustpilot (értékelési widget);\n- belső értesítési és ügyfélkapcsolat-kezelési rendszereink, amelyeket a kérései kezelésére használunk;\n- fizetési és számlázási szolgáltatók;\n- szakmai titoktartásra kötelezett szakmai tanácsadók (jogi, könyvelési);\n- az illetékes közhatalmi szervek, ha azt jogszabály előírja.\nValamennyi adatfeldolgozót adatfeldolgozási megállapodás (DPA) köti, és az adatokat kizárólag a dokumentált utasításaink alapján kezelhetik."
       },
       {
-        "title": "8. Az Ön jogai",
-        "body": "A GDPR alapján Önnek joga van:\n- hozzáférni a személyes adataihoz (15. cikk);\n- a pontatlan adatok helyesbítéséhez (16. cikk);\n- adatai törléséhez (17. cikk);\n- az adatkezelés korlátozásához (18. cikk);\n- az adathordozhatósághoz (20. cikk);\n- az adatkezelés elleni tiltakozáshoz (21. cikk);\n- hozzájárulásának bármikori visszavonásához, anélkül hogy ez érintené a visszavonás előtti hozzájáruláson alapuló adatkezelés jogszerűségét.\nJogait a hello@core829.net címre írt e-mailben gyakorolhatja. 30 napon belül válaszolunk."
+        "title": "8. Nemzetközi adattovábbítás",
+        "body": "Egyes szolgáltatóink az Európai Gazdasági Térségen kívül, különösen az Egyesült Államokban letelepedettek, vagy ott működtetnek infrastruktúrát. Ilyen esetekben az adattovábbítás kizárólag az Európai Bizottság megfelelőségi határozata (például az EU-US Data Privacy Framework) vagy a GDPR V. fejezete szerinti általános szerződési feltételek (standard szerződéses kikötések) alapján történik, szükség esetén megfelelő kiegészítő garanciák mellett."
       },
       {
-        "title": "9. Adatbiztonság",
-        "body": "Megfelelő technikai és szervezési intézkedéseket alkalmazunk személyes adatainak a jogosulatlan hozzáféréssel, megváltoztatással, nyilvánosságra hozatallal vagy megsemmisítéssel szembeni védelme érdekében, a GDPR 32. cikke szerint. Ezek az intézkedések közé tartozik a biztonságos kommunikáció (HTTPS), a hozzáférés-ellenőrzés és a biztonsági gyakorlataink rendszeres felülvizsgálata."
+        "title": "9. Adatmegőrzés",
+        "body": "Az űrlapokon keresztül küldött megkereséseket a megválaszoláshoz és az abból esetlegesen létrejövő szerződés kezeléséhez szükséges ideig őrizzük, de legfeljebb az utolsó kapcsolatfelvételtől számított 24 hónapig, kivéve, ha jogszabály vagy jogérvényesítés hosszabb időtartamot tesz szükségessé.\nA hírlevéladatokat a leiratkozásig őrizzük; a fentiekben ismertetett leiratkozási jelölést azért őrizzük, hogy további üzeneteket ne küldjünk Önnek. A foglalási adatokat az időpont lebonyolításához és az abból következő utókövetéshez szükséges ideig őrizzük.\nA számviteli és adóügyi adatokat a jogszabályban előírt ideig őrizzük. A megőrzési idő leteltével az adatokat biztonságosan töröljük vagy anonimizáljuk."
       },
       {
-        "title": "10. A szabályzat módosításai",
-        "body": "Ez az Adatvédelmi szabályzat időről időre frissülhet. Minden módosítás ezen az oldalon, a frissítés dátumával kerül közzétételre. Kérjük, időnként tekintse át ezt az oldalt."
+        "title": "10. Az Ön jogai",
+        "body": "A GDPR értelmében Önt megilleti a jog, hogy:\n- hozzáférjen személyes adataihoz (15. cikk);\n- kérje a pontatlan adatok helyesbítését (16. cikk);\n- kérje adatai törlését (17. cikk);\n- kérje az adatkezelés korlátozását (18. cikk);\n- adathordozhatóságra (20. cikk);\n- tiltakozzon az adatkezelés ellen (21. cikk);\n- hozzájárulását bármikor visszavonja, anélkül, hogy ez érintené a visszavonás előtt a hozzájáruláson alapuló adatkezelés jogszerűségét; sütibeállításait a sütisávban módosíthatja, a hírlevélről pedig minden e-mailben található hivatkozással iratkozhat le.\nEzeket a jogokat a hello@core829.net címre küldött levéllel gyakorolhatja. 30 napon belül válaszolunk."
       },
       {
-        "title": "11. Panaszok",
-        "body": "Ha úgy véli, hogy személyes adatainak kezelése sérti a GDPR-t, panaszt nyújthat be a Román Nemzeti Személyesadat-védelmi Hatóságnál (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Románia, vagy lakóhelye szerinti felügyeleti hatóságnál."
+        "title": "11. Adatbiztonság",
+        "body": "Megfelelő technikai és szervezési intézkedéseket alkalmazunk személyes adatai jogosulatlan hozzáférés, megváltoztatás, nyilvánosságra hozatal vagy megsemmisítés elleni védelme érdekében, a GDPR 32. cikkének megfelelően. Ezen intézkedések közé tartozik a titkosított kommunikáció (HTTPS), a weboldal és a back office rendszerünk közötti digitálisan aláírt kommunikáció, a jogosult személyzet számára fenntartott hozzáférés-szabályozás, valamint biztonsági gyakorlataink időszakos felülvizsgálata."
+      },
+      {
+        "title": "12. A tájékoztató módosításai",
+        "body": "Ez az Adatvédelmi tájékoztató időről időre frissülhet. Minden módosítást a frissítés dátumával közzéteszünk ezen az oldalon. Javasoljuk, hogy az oldalt rendszeresen tekintse meg."
+      },
+      {
+        "title": "13. Panaszok",
+        "body": "Ha úgy ítéli meg, hogy személyes adatainak kezelése sérti a GDPR-t, jogában áll panaszt benyújtani a Román Nemzeti Személyesadat-kezelési Felügyeleti Hatósághoz (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Románia, vagy a lakóhelye szerinti felügyeleti hatósághoz."
       }
     ]
   },

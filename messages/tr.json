@@ -407,52 +407,60 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "updated": "Last updated: {date}",
-    "intro": "Bu Gizlilik Politikası, CORE829 SRL'nin GDPR'ye (AB 2016/679 sayılı Yönetmelik) ve kişisel verilerin korunmasına ilişkin 190/2018 sayılı Rumen Yasası'na tam uyumlu olarak kişisel verileri nasıl topladığını, kullandığını ve koruduğunu açıklar. Bu politika, core829.net web sitesi ve CORE829 SRL tarafından sunulan tüm hizmetler için geçerlidir.",
+    "updated": "Son güncelleme: {date}",
+    "intro": "Bu Gizlilik Politikası, core829.net web sitesini kullandığınızda CORE829 SRL'nin kişisel verileri nasıl topladığını, kullandığını ve koruduğunu, Genel Veri Koruma Tüzüğü (GDPR, (AB) 2016/679 sayılı Tüzük) ve Romanya'nın 190/2018 sayılı Kanunu ile tam uyumlu olarak açıklar. Ayrıca siteden bağlantı verilen hizmetleri de kapsar: bookings.core829.net adresindeki rezervasyon sistemi ve portal.core829.net adresindeki müşteri portalı.",
     "sections": [
       {
-        "title": "1. Veri Sorumlusu",
-        "body": "CORE829 SRL (kayıtlı ofis: Str. Mihai Eminescu, 10, Roman, Romanya, ticaret sicil numarası: J2026029428009, CUI/CIF: 54616345), bu web sitesi ve hizmetleri aracılığıyla işlenen kişisel verilerin veri sorumlusudur (GDPR Madde 4 fıkra 7).\nVeri sorumlusuyla hello@core829.net e-posta adresi veya +40 766 668 482 / +39 375 946 8881 telefon numaraları üzerinden iletişime geçebilirsiniz."
+        "title": "1. Veri sorumlusu",
+        "body": "Kayıtlı merkezi Str. Mihai Eminescu, 10, Roman, Romanya adresinde bulunan, Ticaret Sicili'ne J2026029428009 numarasıyla kayıtlı, CUI/CIF 54616345 sayılı CORE829 SRL, GDPR'ın 4(7). maddesi uyarınca bu web sitesi ve hizmetleri aracılığıyla işlenen kişisel verilerin veri sorumlusudur.\nVeri sorumlusuyla hello@core829.net e-posta adresi veya +40 766 668 482 / +39 375 946 8881 numaralı telefon üzerinden iletişime geçebilirsiniz."
       },
       {
-        "title": "2. Topladığımız Veriler",
-        "body": "Yalnızca aşağıda açıklanan amaçlar için kesinlikle gerekli olan verileri toplarız:\n- iletişim, teklif ve danışma formları aracılığıyla gönüllü olarak sağladığınız veriler: ad, e-posta adresi, şirket, ilgilenilen hizmet, yaklaşık bütçe ve mesajınızın içeriği;\n- sözleşme ilişkisi kapsamında sağlanan veriler: faturalama bilgileri, fatura adresi, KDV numarası, iletişim bilgileri;\n- otomatik olarak toplanan asgari teknik veriler: IP adresi, tarayıcı türü ve sürümü, cihaz türü, ziyaret edilen sayfalar ve zaman damgaları, yalnızca sitenin güvenliği ve düzgün çalışması için kullanılır."
+        "title": "2. Topladığımız veriler",
+        "body": "Yalnızca aşağıda açıklanan amaçlar için kesinlikle gerekli olan verileri topluyoruz:\n- iletişim, teklif ve danışmanlık formları: ad, e-posta, şirket, ilgilenilen hizmet (“özel analiz” seçeneği dâhil), tahmini bütçe, mesajınızın içeriği ve kullandığınız sayfanın dili;\n- bülten: e-posta adresi, dil, kaydolduğunuz sayfa veya blok ve onayladığınız tarih;\n- bookings.core829.net üzerinden yapılan rezervasyonlar: ad, e-posta, seçilen zaman dilimi, saat dilimi ve eklediğiniz her türlü not;\n- sözleşme ilişkisi: fatura bilgileri, fatura adresi, KDV numarası, iletişim bilgileri;\n- barındırma sağlayıcımız tarafından otomatik olarak toplanan asgari teknik veriler: IP adresi, tarayıcı türü ve sürümü, cihaz türü, ziyaret edilen sayfalar ve zaman damgaları; yalnızca güvenlik ve sitenin doğru çalışması için kullanılır;\n- istatistikler, yalnızca analiz çerezlerini kabul etmeniz hâlinde: Google Analytics aracılığıyla toplanan kullanım verileri ve yönetim panelimizdeki, IP adresi ve ziyaretçiye ait herhangi bir tanımlayıcı içermeyen anonim günlük sayfa görüntüleme sayaçları.\nSitedeki etkileşimli tasarım örnekleri tamamen tarayıcınızda çalışır: ölçümler ve tıklama testi bize gönderilmez."
       },
       {
-        "title": "3. İşleme Amaçları",
-        "body": "Kişisel verileriniz aşağıdaki amaçlar için işlenir:\n- iletişim ve teklif taleplerine yanıt vermek ve sözleşme öncesi ilişkiyi yönetmek;\n- talep edilen hizmetleri sağlamak ve yönetmek (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- faturalama, muhasebe ve yasal yükümlülüklere uyum;\n- web sitesinin ve hizmetlerin güvenliği ve iyileştirilmesi;\n- yalnızca açık onayınızı verdiyseniz ticari iletişim göndermek.\nKişisel verilerinizi üçüncü taraflara asla satmayız veya kiralamayız."
+        "title": "3. İşleme amaçları",
+        "body": "Kişisel verileriniz aşağıdaki amaçlarla işlenir:\n- iletişim ve teklif taleplerini yanıtlamak ve sözleşme öncesi ilişkiyi yürütmek;\n- talep ettiğiniz hizmetleri sunmak ve yönetmek (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, etkinlikler için fotoğraf ve video);\n- bülteni yalnızca abone olan ve adresini onaylayan kişilere göndermek;\n- rezervasyonları yönetmek ve onay ve hatırlatma e-postaları göndermek;\n- faturalama, muhasebe ve yasal yükümlülüklere uyum;\n- sitenin güvenliği ve yalnızca onayınızla sitenin ölçülmesi ve iyileştirilmesi.\nKişisel verilerinizi asla satmayız ve üçüncü taraflara kendi amaçları için aktarmayız."
       },
       {
-        "title": "4. Yasal Dayanak",
-        "body": "Kişisel verilerin işlenmesi aşağıdaki yasal dayanaklara dayanır:\n- bir form gönderirken veya iletişimlere abone olurken verdiğiniz onay (GDPR Madde 6 fıkra 1 bent a);\n- talep üzerine bir sözleşmenin veya sözleşme öncesi tedbirlerin yerine getirilmesi (GDPR Madde 6 fıkra 1 bent b);\n- veri sorumlusunun yasal bir yükümlülüğüne uyum (GDPR Madde 6 fıkra 1 bent c), örn. muhasebe ve vergi yükümlülükleri;\n- veri sorumlusunun iş taleplerine yanıt verme ve sitenin güvenliğini sağlama konusundaki meşru menfaati (GDPR Madde 6 fıkra 1 bent f)."
+        "title": "4. Hukuki dayanak",
+        "body": "İşleme aşağıdaki hukuki dayanaklara göre yapılır:\n- açık rızanız: bültene abone olduğunuzda (çift onaylı kayıt: adresinizi yalnızca size gönderdiğimiz bağlantıdan onayladıktan sonra işleriz) ve analiz çerezlerini kabul ettiğinizde (GDPR m. 6(1)(a));\n- bir sözleşmenin ifası veya talebiniz üzerine sözleşme öncesinde atılan adımlar; taleplerinizi yanıtlamak ve rezervasyonları yönetmek dâhil (GDPR m. 6(1)(b));\n- muhasebe ve vergi kuralları gibi bir hukuki yükümlülüğe uyum (GDPR m. 6(1)(c));\n- veri sorumlusunun ticari talepleri yanıtlama ve siteyi güvende tutma yönündeki meşru menfaati (GDPR m. 6(1)(f))."
       },
       {
-        "title": "5. Alıcılar ve İşleyenler",
-        "body": "Kişisel verileriniz, yalnızca gerekli olduğunda ve gerekli asgari ölçüde şu kişilere aktarılabilir:\n- barındırma, e-posta ve iletişim hizmeti sağlayıcıları;\n- ödeme ve faturalama sağlayıcıları;\n- mesleki gizlilikle bağlı profesyonel danışmanlar (hukuk, muhasebe);\n- kanunun gerektirdiği durumlarda yetkili kamu makamları.\nTüm işleyenler, veri işleme sözleşmeleriyle (DPA) bağlıdır ve verileri yalnızca belgelenmiş talimatlarımıza göre işleyebilir."
+        "title": "5. Bülten",
+        "body": "Bülteni yalnızca adresinizi kayıt formuna girer ve size gönderdiğimiz e-postadaki düğmeye tıklayarak onaylarsanız alırsınız. Onay olmadan abone olmazsınız ve adresiniz abone listesinde saklanmaz.\nHer bülten tek tıkla abonelikten çıkma bağlantısı içerir; ayrıca hello@core829.net adresine yazabilirsiniz. Abonelikten çıktıktan sonra, size tekrar yazmamamızı sağlamak amacıyla yalnızca adresinizi abonelikten çıkmış olarak işaretli tutarız.\nAboneler e-posta sağlayıcımız Resend aracılığıyla yönetilir ve listenin bir kopyası yönetim panelimizde saklanır."
       },
       {
-        "title": "6. Uluslararası Aktarımlar",
-        "body": "Kişisel verilerinizi Avrupa Ekonomik Alanı (AEA) dışına aktarmayız. Üçüncü taraf sağlayıcılar bizim adımıza veri işlediğinde, uygun veri işleme sözleşmeleriyle bağlıdırlar ve AEA dışına bir aktarım olması durumunda GDPR Bölüm V uyarınca uygun güvenceler sağlanır."
+        "title": "6. Çerezler ve analiz",
+        "body": "Site Google Consent Mode kullanır: siz seçim yapana kadar analiz ve pazarlama depolaması reddedilir ve hiçbir analiz çerezi yerleştirilmez. Çerez bannerında seçiminizi kabul edebilir, reddedebilir veya özelleştirebilirsiniz. Ziyaretleri Google Analytics aracılığıyla ölçmemiz ve görüntülenen sayfaları yönetim panelimizde saymamız yalnızca analiz için verdiğiniz onayla mümkündür.\nBazı sayfalar, IP adresiniz gibi teknik verileri kendi gizlilik politikasına göre işleyebilen üçüncü taraf bir hizmet olan Trustpilot değerlendirme widget'ını içerir. Her bir çerezle ilgili ayrıntılar Çerez Politikamızda yer almaktadır."
       },
       {
-        "title": "7. Saklama Süresi",
-        "body": "Formlar aracılığıyla toplanan kişisel veriler, yalnızca taleplere yanıt vermek ve herhangi bir sözleşme ilişkisini yönetmek için gerekli olan süre boyunca ve her durumda yasaların öngördüğünden daha uzun olmamak üzere saklanır.\nMuhasebe ve vergi verileri, geçerli mevzuatın gerektirdiği süreler boyunca saklanır. Saklama süresi sona erdikten sonra veriler güvenli bir şekilde silinir veya anonimleştirilir."
+        "title": "7. Alıcılar ve veri işleyenler",
+        "body": "Kişisel verileriniz yalnızca gerekli olduğu durumlarda ve gereken asgari ölçüde şu kişilerle paylaşılabilir:\n- altyapı ve yazılım sağlayıcılarımız: Vercel (sitenin barındırılması), Convex (yönetim panelimizin ve müşteri portalımızın veri tabanı), Resend (işlem ve bülten e-postaları), Google (analiz, yalnızca onayınızla) ve Trustpilot (değerlendirme widget'ı);\n- taleplerinizi yürütmek için kullanılan dâhili bildirim ve müşteri ilişkileri yönetimi sistemlerimiz;\n- ödeme ve faturalama sağlayıcıları;\n- meslek sırrıyla bağlı profesyonel danışmanlar (hukuk, muhasebe);\n- yasaların gerektirdiği hâllerde yetkili kamu kurumları.\nTüm veri işleyenler veri işleme sözleşmeleriyle (DPA) bağlıdır ve verileri yalnızca belgelenmiş talimatlarımız doğrultusunda işleyebilir."
       },
       {
-        "title": "8. Haklarınız",
-        "body": "GDPR uyarınca şu haklara sahipsiniz:\n- kişisel verilerinize erişim (Madde 15);\n- hatalı verilerin düzeltilmesi (Madde 16);\n- verilerinizin silinmesi (Madde 17);\n- işlemenin kısıtlanması (Madde 18);\n- veri taşınabilirliği (Madde 20);\n- işlemeye itiraz (Madde 21);\n- onayınızı herhangi bir zamanda geri çekme; bu, geri çekmeden önce onaya dayalı işlemenin hukukiliğini etkilemez.\nHaklarınızı hello@core829.net adresine yazarak kullanabilirsiniz. 30 gün içinde yanıt vereceğiz."
+        "title": "8. Uluslararası aktarımlar",
+        "body": "Sağlayıcılarımızdan bazıları Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde yerleşiktir veya bu alan dışındaki altyapıyı kullanır. Bu durumlarda aktarım yalnızca Avrupa Komisyonu'nun yeterlilik kararına (AB-ABD Veri Gizliliği Çerçevesi (EU-US Data Privacy Framework) gibi) veya GDPR'ın V. Bölümü uyarınca Standart Sözleşme Hükümlerine (Standard Contractual Clauses) ve gerekli olduğunda uygun ek güvencelere dayanılarak gerçekleştirilir."
       },
       {
-        "title": "9. Veri Güvenliği",
-        "body": "GDPR Madde 32 uyarınca kişisel verilerinizi yetkisiz erişime, değişikliğe, ifşaya veya imhaya karşı korumak için uygun teknik ve organizasyonel önlemler uygularız. Bu önlemler güvenli iletişimleri (HTTPS), erişim kontrollerini ve güvenlik uygulamalarımızın düzenli incelemelerini içerir."
+        "title": "9. Verilerin saklanması",
+        "body": "Formlar aracılığıyla gönderilen talepler, yanıtlamak ve ortaya çıkabilecek sözleşmeyi yönetmek için gerekli olduğu süre boyunca ve her hâlükârda, yasanın daha uzun bir süre gerektirmesi veya bir hakkın savunulması için gerekmesi hâli saklı kalmak üzere, son iletişimden itibaren 24 ayı aşmayacak şekilde saklanır.\nBülten verileri abonelikten çıkana kadar saklanır; yukarıda açıklanan abonelikten çıkma işareti, size başka ileti göndermemek için saklanır. Rezervasyon verileri, randevunun gerçekleştirilmesi ve doğurduğu takip süreci için gerekli süre boyunca saklanır.\nMuhasebe ve vergi verileri yasanın gerektirdiği süreler boyunca saklanır. Saklama süresinin sonunda veriler güvenli biçimde silinir veya anonim hâle getirilir."
       },
       {
-        "title": "10. Bu Politikadaki Değişiklikler",
-        "body": "Bu Gizlilik Politikası zaman zaman güncellenebilir. Her değişiklik, güncelleme tarihiyle birlikte bu sayfada yayınlanacaktır. Bu sayfayı periyodik olarak gözden geçirmenizi öneririz."
+        "title": "10. Haklarınız",
+        "body": "GDPR uyarınca şu haklara sahipsiniz:\n- kişisel verilerinize erişme (m. 15);\n- hatalı verilerin düzeltilmesini isteme (m. 16);\n- verilerinizin silinmesini isteme (m. 17);\n- işlemenin kısıtlanmasını isteme (m. 18);\n- veri taşınabilirliği (m. 20);\n- işlemeye itiraz etme (m. 21);\n- rızanızı, geri çekilmeden önce rızaya dayanılarak yapılan işlemenin hukuka uygunluğunu etkilemeksizin, her zaman geri çekme; çerez tercihlerinizi çerez bannerından değiştirebilir ve her e-postadaki bağlantıyla bültenden aboneliğinizi iptal edebilirsiniz.\nBu haklarınızı hello@core829.net adresine yazarak kullanabilirsiniz. 30 gün içinde yanıt vereceğiz."
       },
       {
-        "title": "11. Şikayetler",
-        "body": "Kişisel verilerinizin işlenmesinin GDPR'yi ihlal ettiğini düşünüyorsanız, Rumen Ulusal Kişisel Verilerin İşlenmesi Denetim Kurumu'na (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bükreş, Romanya veya ikamet ettiğiniz yerdeki denetim makamına şikayette bulunma hakkınız vardır."
+        "title": "11. Veri güvenliği",
+        "body": "Kişisel verilerinizi yetkisiz erişime, değiştirilmesine, ifşasına veya imhasına karşı GDPR'ın 32. maddesi uyarınca uygun teknik ve idari tedbirlerle koruyoruz. Bu tedbirler arasında şifreli iletişim (HTTPS), web sitesi ile yönetim panelimiz arasında dijital olarak imzalanmış iletişim, yetkili personele ayrılmış erişim kontrolleri ve güvenlik uygulamalarımızın periyodik incelemeleri yer alır."
+      },
+      {
+        "title": "12. Bu politikadaki değişiklikler",
+        "body": "Bu Gizlilik Politikası zaman zaman güncellenebilir. Her değişiklik güncelleme tarihiyle birlikte bu sayfada yayımlanır. Bu sayfayı düzenli olarak kontrol etmenizi öneririz."
+      },
+      {
+        "title": "13. Şikâyetler",
+        "body": "Kişisel verilerinizin işlenmesinin GDPR'ı ihlal ettiğini düşünüyorsanız, Romanya Ulusal Kişisel Verilerin İşlenmesini Denetleme Kurumu'na (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bükreş, Romanya, veya ikamet ettiğiniz yerin denetim makamına şikâyette bulunma hakkına sahipsiniz."
       }
     ]
   },

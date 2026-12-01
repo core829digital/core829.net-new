@@ -33,7 +33,10 @@
     "bookCta": "Book a call",
     "informazioni": "Information",
     "clientArea": "Client area",
-    "internalArea": "Reserved area"
+    "internalArea": "Reserved area",
+    "resources": "Resources",
+    "examples": "Design examples",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "New: Custom Servers built with Intel and NVIDIA partners",
@@ -1490,5 +1493,467 @@
       }
     ],
     "cta": "Discover custom servers"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, software and digital growth. Once in a while.",
+    "subtitle": "Articles written by the CORE829 team about what actually works: design that converts, software that holds up, automations that save time. No spam, no filler.",
+    "whatTitle": "What you'll get",
+    "points": [
+      {
+        "t": "One idea at a time",
+        "d": "Every issue starts from a concrete problem and ends with something you can apply right away."
+      },
+      {
+        "t": "Before and after",
+        "d": "Design examples analysed in detail: what changes, why, and how it is measured."
+      },
+      {
+        "t": "Behind the scenes",
+        "d": "The method, tools and technical choices we work with, without needless jargon."
+      }
+    ],
+    "frequency": "Frequency: two emails a month at most. Unsubscribe with one click, any time.",
+    "formLabel": "Newsletter subscription",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "name@company.com",
+    "consent": "I agree to receive the CORE829 SRL newsletter by email. I have read the <privacy>privacy policy</privacy>: I can withdraw my consent at any time.",
+    "submit": "Subscribe",
+    "submitting": "Sending…",
+    "successTitle": "Check your inbox",
+    "successDesc": "We sent an email to {email}. Click the button in it to confirm your subscription: until you confirm, we won't write to you.",
+    "errorInvalid": "Please check the email address: it doesn't look valid.",
+    "errorRate": "Too many attempts in a row. Try again in a minute.",
+    "errorConfig": "The service is unavailable right now. Write to us at",
+    "errorGeneric": "We couldn't complete the subscription. Try again or write to us at",
+    "confirmTitle": "Confirm your subscription",
+    "confirmDesc": "One last step: confirm that you want to receive the CORE829 newsletter.",
+    "confirmButton": "Confirm subscription",
+    "confirmDone": "Subscription confirmed",
+    "confirmDoneDesc": "Thank you! You'll get the next issue. In the meantime, here are the latest articles.",
+    "unsubTitle": "Want to unsubscribe?",
+    "unsubDesc": "You will stop receiving the CORE829 newsletter. You can subscribe again whenever you like.",
+    "unsubButton": "Unsubscribe me",
+    "unsubDone": "You're unsubscribed",
+    "unsubDoneDesc": "You won't receive the newsletter anymore. We're sorry to see you go: if you'd like to tell us why, write to us.",
+    "invalidTitle": "Link not valid or expired",
+    "invalidDesc": "The link is no longer valid (confirmations last 7 days). You can subscribe again from the newsletter page.",
+    "tryAgain": "Back to the newsletter",
+    "goBlog": "Read the blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "One email a month on design, software and growth.",
+    "postCtaTitle": "Found this useful?",
+    "postCtaDesc": "Get new articles straight to your inbox."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ideas that work, explained well.",
+    "subtitle": "Design, software and digital growth: practical articles written by the CORE829 team, with examples you can try.",
+    "searchLabel": "Search the articles",
+    "searchPlaceholder": "Search for a topic…",
+    "tagsLabel": "Filter by topic",
+    "allTags": "All",
+    "results": "{count, plural, =0 {No articles} one {# article} other {# articles}}",
+    "noResults": "No article matches your search. Try another term or choose “All”.",
+    "clear": "Clear filters",
+    "readMinutes": "{min} min read",
+    "by": "by {author}",
+    "published": "Published on {date}",
+    "updated": "Updated on {date}",
+    "featured": "Featured",
+    "readArticle": "Read the article",
+    "toc": "In this article",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "shareLinkedin": "Share on LinkedIn",
+    "shareEmail": "Send by email",
+    "shareNative": "Share…",
+    "anchorCopy": "Copy the link to this section",
+    "related": "Keep reading",
+    "backToBlog": "All articles",
+    "englishNote": "These articles are written in English.",
+    "rss": "RSS feed",
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "ctaTitle": "Want a view on your own website?",
+    "ctaDesc": "We'll look at your most important page together and tell you what we would change first.",
+    "ctaButton": "Let's talk",
+    "examplesTitle": "See the before/after examples",
+    "examplesButton": "Open the examples"
+  },
+  "examples": {
+    "kicker": "Design examples",
+    "title": "Before and after: see the difference, measure it, try it.",
+    "subtitle": "Three interactive examples compare a “traditional” website with the same content designed the way we design it. No invented numbers: the measurements are taken live, in your browser.",
+    "disclaimer": "The examples are mockups we built to illustrate the most common mistakes: they are not real companies' sites and do not represent any competitor.",
+    "caseOf": "Example {n} of {total}",
+    "before": "Before",
+    "after": "After",
+    "traditional": "Traditional site",
+    "core829": "CORE829 design",
+    "modeLabel": "Comparison mode",
+    "modeSlider": "Slider",
+    "modeSide": "Side by side",
+    "deviceLabel": "Device",
+    "desktop": "Desktop",
+    "mobile": "Phone",
+    "sliderLabel": "Before and after comparison: move the handle",
+    "sliderHelp": "Drag the handle, or use the keyboard arrow keys.",
+    "pinsTitle": "Why it's built this way",
+    "pinsHelp": "Tap the numbers on the “After” design to read the design decision.",
+    "pinLabel": "Design decision {n}: {title}",
+    "auditTitle": "Measured live",
+    "auditHelp": "Values read from the code of the two mockups, right here in your browser. References: WCAG 2.2 and Apple guidelines (touch target).",
+    "metric": "Metric",
+    "threshold": "Reference",
+    "pass": "Meets",
+    "fail": "Doesn't meet",
+    "mContrast": "Lowest text contrast",
+    "mContrastRef": "≥ 4.5:1 (WCAG 1.4.3)",
+    "mTap": "Smallest touch target",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Smallest text",
+    "mFontRef": "≥ 14 px recommended",
+    "mCta": "Competing main actions above the fold",
+    "mCtaRef": "1 (a single main action)",
+    "mFields": "Fields to fill in",
+    "mFieldsRef": "Only what's needed (≤ 4)",
+    "mCols": "Data columns in the table",
+    "mColsRef": "Only the essential ones (≤ 4)",
+    "testTitle": "Try it yourself: a click test",
+    "testIntro": "You have one task to do on two versions (in random order). We measure how long it takes and how many wrong clicks you make. The test stays on your device: nothing is sent anywhere.",
+    "testTask": "Your task",
+    "testStart": "Start the test",
+    "testAgain": "Retake the test",
+    "testStep": "Version {n} of 2: click the right button as quickly as you can.",
+    "testGo": "Go",
+    "testRunning": "The timer is running. Click the right button.",
+    "testResultsTitle": "Your result",
+    "testTime": "Time",
+    "testMisses": "Wrong clicks",
+    "seconds": "{s} s",
+    "testVerdictFaster": "With the CORE829 design you were faster ({a} s versus {b} s) with the same number of mistakes or fewer.",
+    "testVerdictSlower": "This time the times went differently ({a} s versus {b} s): a single test isn't a statistic, and you already knew the task. Retake it or look at the measurements above.",
+    "testCaveat": "A single test isn't a statistic: on your site we measure with real people, on real devices.",
+    "textAlt": "Description in words",
+    "ctaTitle": "Want this comparison on your own site?",
+    "ctaDesc": "We analyse your most important page and show you, with measurements and a before/after, what would change.",
+    "ctaButton": "Request an analysis",
+    "embedOpen": "Open all examples",
+    "cases": {
+      "home": {
+        "title": "Home page of a services company",
+        "summary": "The same content, two designs: on the left a “traditional” home page with the most common flaws, on the right the same page redesigned.",
+        "goal": "Request a quote",
+        "task": "Find and click the button to request a quote.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "A short menu",
+            "d": "Four items instead of eight: fewer choices, faster decisions. The quote request is always within reach."
+          },
+          {
+            "id": "headline",
+            "t": "A headline about the customer",
+            "d": "It says what the reader gets and how fast, not how many years the company has existed. Very high contrast, large size."
+          },
+          {
+            "id": "cta",
+            "t": "One main action",
+            "d": "One solid, large button; the alternative is a text link. When there are two choices, the right one is obvious."
+          },
+          {
+            "id": "proof",
+            "t": "Proof, not slogans",
+            "d": "Three concrete, checkable promises instead of generic phrases. Every block has a generous touch area."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Home",
+              "About us",
+              "History",
+              "Services",
+              "Sectors",
+              "Clients",
+              "News",
+              "Contacts"
+            ],
+            "headline": "Serving businesses since 1998",
+            "sub": "Integrated solutions for every business need, with professionalism and passion",
+            "ctas": [
+              "Call us",
+              "Download the catalogue",
+              "Subscribe to the newsletter",
+              "Request a quote",
+              "Members area"
+            ],
+            "news": "Latest news",
+            "items": [
+              "New operations centre!",
+              "We're at the 2026 Trade Fair",
+              "Season's greetings"
+            ],
+            "follow": "Follow us on",
+            "slide": "Slide 1 of 5"
+          },
+          "after": {
+            "menu": [
+              "Services",
+              "Cases",
+              "Method",
+              "Contact"
+            ],
+            "navCta": "Get a quote",
+            "kicker": "Digital services for businesses",
+            "headline": "A clear quote, no beating about the bush",
+            "sub": "We design and run your company's digital services. Tell us what you need and we'll reply in writing.",
+            "cta": "Request a quote",
+            "secondary": "See how we work",
+            "proof": [
+              {
+                "t": "Written quote",
+                "d": "Clear items, timing and costs before we start."
+              },
+              {
+                "t": "One point of contact",
+                "d": "A person who knows your project."
+              },
+              {
+                "t": "No hidden costs",
+                "d": "What you read is what you pay."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Booking a consultation",
+        "summary": "A booking form is where most enquiries are lost. On the left a traditional one, on the right the same one redesigned.",
+        "goal": "Confirm the booking",
+        "task": "Fill in the booking and click the final button to confirm it.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Always-visible labels",
+            "d": "The field name stays above the field even while you type. In the traditional form it disappears as soon as you start (it was a grey placeholder)."
+          },
+          {
+            "id": "chips",
+            "t": "Choose with one tap",
+            "d": "Date and time are large buttons instead of drop-downs to open and scroll. On a phone it works with a thumb."
+          },
+          {
+            "id": "button",
+            "t": "A button you can see",
+            "d": "At least 48 px tall, with text that says what happens (“Confirm booking”) instead of “Send”."
+          },
+          {
+            "id": "reassure",
+            "t": "What happens next",
+            "d": "One line that removes the uncertainty: a confirmation arrives straight away and it can be changed or cancelled."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "APPOINTMENT REQUEST",
+            "intro": "Please fill in all fields carefully. Fields marked * are mandatory by law.",
+            "fields": [
+              "First name *",
+              "Last name *",
+              "Address *",
+              "ZIP *",
+              "City *",
+              "Province *",
+              "Phone *",
+              "Email *",
+              "Confirm email *",
+              "Company",
+              "VAT number",
+              "Notes"
+            ],
+            "privacy": "I declare I have read the notice under EU Reg. 2016/679",
+            "submit": "Send",
+            "legal": "Data will be processed according to current regulations."
+          },
+          "after": {
+            "title": "Book a consultation",
+            "steps": [
+              "Choose",
+              "Your details",
+              "Confirm"
+            ],
+            "dayLabel": "Day",
+            "days": [
+              "Mon 8",
+              "Tue 9",
+              "Wed 10",
+              "Thu 11"
+            ],
+            "timeLabel": "Time",
+            "times": [
+              "9:30 am",
+              "11:00 am",
+              "3:00 pm"
+            ],
+            "nameLabel": "Name",
+            "emailLabel": "Email",
+            "consent": "I agree to be contacted about this request",
+            "submit": "Confirm booking",
+            "reassure": "You'll get a confirmation email straight away, with a link to change or cancel."
+          }
+        }
+      },
+      "dash": {
+        "title": "Client area: following your projects",
+        "summary": "A dashboard exists to answer “where are we?” in a few seconds. On the left a traditional table, on the right the same information redesigned.",
+        "goal": "Approve the delivery",
+        "task": "Find the project waiting for approval and click the button to approve it.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "The answer first",
+            "d": "Three numbers at the top answer “where are we?” straight away. The details stay available below, instead of replacing the answer."
+          },
+          {
+            "id": "status",
+            "t": "Statuses you can read",
+            "d": "A label with text and colour (never colour alone) instead of codes and cells to decipher."
+          },
+          {
+            "id": "action",
+            "t": "The action is where you need it",
+            "d": "“Approve delivery” appears next to the project that needs it, large and with explicit text."
+          },
+          {
+            "id": "density",
+            "t": "Fewer columns, more room",
+            "d": "Nine columns become the three that really matter; the rest opens on demand. Text never goes below 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Project list",
+            "tabs": [
+              "All",
+              "Active",
+              "Closed",
+              "Archive"
+            ],
+            "cols": [
+              "ID",
+              "Client",
+              "Ref.",
+              "Status",
+              "Start",
+              "End",
+              "Hrs",
+              "Cost",
+              "Act."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "IN PROG.",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3,360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1,440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "DELIV.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5,280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "IN PROG.",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "HOLD",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hi, Marco",
+            "sub": "Here is where your projects stand.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Active projects"
+              },
+              {
+                "n": "1",
+                "l": "Waiting for you"
+              },
+              {
+                "n": "Dec 15",
+                "l": "Next deadline"
+              }
+            ],
+            "listTitle": "Your projects",
+            "items": [
+              {
+                "t": "Showcase website",
+                "s": "In progress",
+                "k": "progress"
+              },
+              {
+                "t": "Booking app",
+                "s": "To approve",
+                "k": "review"
+              },
+              {
+                "t": "Newsletter campaign",
+                "s": "Delivered",
+                "k": "done"
+              }
+            ],
+            "approve": "Approve delivery",
+            "details": "Details"
+          }
+        }
+      }
+    }
   }
 }

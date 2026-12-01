@@ -33,7 +33,10 @@
     "pricing": "Prețuri",
     "informazioni": "Informații",
     "clientArea": "Zona client",
-    "internalArea": "Zonă rezervată"
+    "internalArea": "Zonă rezervată",
+    "resources": "Resurse",
+    "examples": "Exemple de design",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Nou: Servere personalizate cu parteneri Intel și NVIDIA",
@@ -1302,5 +1305,93 @@
       }
     ],
     "cta": "Descoperă serverele personalizate"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, software și creștere digitală. Din când în când.",
+    "subtitle": "Articole scrise de echipa CORE829 despre ce funcționează cu adevărat: design care convertește, software care rezistă, automatizări care economisesc timp. Fără spam, fără umplutură.",
+    "whatTitle": "Ce vei primi",
+    "points": [
+      {
+        "t": "O idee pe rând",
+        "d": "Fiecare ediție pornește de la o problemă concretă și ajunge la ceva ce poți aplica imediat."
+      },
+      {
+        "t": "Înainte și după",
+        "d": "Exemple de design analizate în detaliu: ce se schimbă, de ce și cum se măsoară."
+      },
+      {
+        "t": "În culise",
+        "d": "Metoda, instrumentele și alegerile tehnice cu care lucrăm, fără jargon inutil."
+      }
+    ],
+    "frequency": "Frecvență: cel mult două emailuri pe lună. Te dezabonezi cu un clic, oricând.",
+    "formLabel": "Abonare la newsletter",
+    "emailLabel": "Emailul tău",
+    "emailPlaceholder": "nume@companie.ro",
+    "consent": "Sunt de acord să primesc newsletterul CORE829 SRL prin email. Am citit <privacy>politica de confidențialitate</privacy>: îmi pot retrage consimțământul oricând.",
+    "submit": "Abonează-mă",
+    "submitting": "Se trimite…",
+    "successTitle": "Verifică-ți emailul",
+    "successDesc": "Am trimis un email la {email}. Apasă butonul din el pentru a confirma abonarea: până nu confirmi, nu îți vom scrie.",
+    "errorInvalid": "Verifică adresa de email: nu pare validă.",
+    "errorRate": "Prea multe încercări la rând. Încearcă din nou peste un minut.",
+    "errorConfig": "Serviciul nu este disponibil acum. Scrie-ne la",
+    "errorGeneric": "Nu am putut finaliza abonarea. Încearcă din nou sau scrie-ne la",
+    "confirmTitle": "Confirmă abonarea",
+    "confirmDesc": "Un ultim pas: confirmă că vrei să primești newsletterul CORE829.",
+    "confirmButton": "Confirmă abonarea",
+    "confirmDone": "Abonare confirmată",
+    "confirmDoneDesc": "Mulțumim! Vei primi următoarea ediție. Între timp, iată ultimele articole.",
+    "unsubTitle": "Vrei să te dezabonezi?",
+    "unsubDesc": "Nu vei mai primi newsletterul CORE829. Te poți abona din nou oricând.",
+    "unsubButton": "Dezabonează-mă",
+    "unsubDone": "Te-ai dezabonat",
+    "unsubDoneDesc": "Nu vei mai primi newsletterul. Ne pare rău că pleci: dacă vrei să ne spui de ce, scrie-ne.",
+    "invalidTitle": "Link invalid sau expirat",
+    "invalidDesc": "Linkul nu mai este valid (confirmările durează 7 zile). Te poți abona din nou din pagina newsletterului.",
+    "tryAgain": "Înapoi la newsletter",
+    "goBlog": "Citește blogul",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Un email pe lună despre design, software și creștere.",
+    "postCtaTitle": "Ți-a fost de folos?",
+    "postCtaDesc": "Primești articolele noi direct în inbox."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Idei care funcționează, explicate bine.",
+    "subtitle": "Design, software și creștere digitală: articole practice scrise de echipa CORE829, cu exemple de încercat.",
+    "searchLabel": "Caută în articole",
+    "searchPlaceholder": "Caută un subiect…",
+    "tagsLabel": "Filtrează după subiect",
+    "allTags": "Toate",
+    "results": "{count, plural, =0 {Niciun articol} one {# articol} few {# articole} other {# de articole}}",
+    "noResults": "Niciun articol nu se potrivește căutării. Încearcă alt termen sau alege „Toate”.",
+    "clear": "Șterge filtrele",
+    "readMinutes": "{min} min de citit",
+    "by": "de {author}",
+    "published": "Publicat pe {date}",
+    "updated": "Actualizat pe {date}",
+    "featured": "Recomandat",
+    "readArticle": "Citește articolul",
+    "toc": "În acest articol",
+    "share": "Distribuie",
+    "copyLink": "Copiază linkul",
+    "copied": "Link copiat",
+    "shareLinkedin": "Distribuie pe LinkedIn",
+    "shareEmail": "Trimite pe email",
+    "shareNative": "Distribuie…",
+    "anchorCopy": "Copiază linkul către această secțiune",
+    "related": "Continuă lectura",
+    "backToBlog": "Toate articolele",
+    "englishNote": "Acest articol este disponibil în engleză.",
+    "rss": "Feed RSS",
+    "breadcrumb": "Navigare",
+    "home": "Acasă",
+    "ctaTitle": "Vrei o părere despre site-ul tău?",
+    "ctaDesc": "Ne uităm împreună la cea mai importantă pagină și îți spunem ce am schimba mai întâi.",
+    "ctaButton": "Să vorbim",
+    "examplesTitle": "Vezi exemplele înainte/după",
+    "examplesButton": "Deschide exemplele"
   }
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import NewsletterForm from "@/components/newsletter/NewsletterForm";
 import { GlassScene } from "@/components/ui/LiquidGlass";
 import { ArrowUpRight, Building2, Phone, Mail, MapPin, Clock, UserRound, MessageCircle } from "lucide-react";
 import Image from "next/image";
@@ -26,6 +27,7 @@ export default function Footer() {
   const tFounders = useTranslations("founders");
   const tServices = useTranslations("solution.services");
   const tNav = useTranslations("nav");
+  const tNewsletter = useTranslations("newsletter");
   const tCaseStudies = useTranslations("caseStudies.projects");
   const tCookies = useTranslations("cookieConsent");
   const { openPreferences } = useCookieConsent();
@@ -74,6 +76,11 @@ export default function Footer() {
             {t("tagline")}
           </p>
           <SocialLinks className="mt-6" />
+          <div className="mt-8 max-w-sm">
+            <p className="text-sm font-semibold text-foreground">{tNewsletter("footerTitle")}</p>
+            <p className="mb-4 mt-1 text-sm text-foreground-muted">{tNewsletter("footerDesc")}</p>
+            <NewsletterForm variant="compact" source="footer" />
+          </div>
           <TrustpilotWidget className="mt-6 w-full max-w-[220px]" />
         </div>
 
@@ -171,6 +178,21 @@ export default function Footer() {
               <li>
                 <Link href="/careers" className={linkCls}>
                   {tNav("careers")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/blog" className={linkCls}>
+                  {tNav("blog")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/esempi" className={linkCls}>
+                  {tNav("examples")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/newsletter" className={linkCls}>
+                  {tNav("newsletter")}
                 </Link>
               </li>
             </ul>

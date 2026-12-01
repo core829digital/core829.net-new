@@ -535,7 +535,7 @@
 }
 
 .prose-core829 a {
-  color: var(--color-accent);
+  color: rgb(var(--rgb-accent-text));
   text-decoration: underline;
   text-underline-offset: 3px;
   transition: color 0.2s ease;

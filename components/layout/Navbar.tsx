@@ -35,6 +35,12 @@ export default function Navbar() {
     label: tServices(`${i}.title`),
     href: `/servizi/${s.key}`,
   })).filter((s) => s.key !== "server");
+  const resourceItems = [
+    { key: "blog", label: t("blog"), href: "/blog" },
+    { key: "examples", label: t("examples"), href: "/esempi" },
+    { key: "newsletter", label: t("newsletter"), href: "/newsletter" },
+    { key: "careers", label: t("careers"), href: "/careers" },
+  ];
   const [menuOpen, setMenuOpen] = useState(false);
   const goToSection = useGoToSection();
   const router = useRouter();
@@ -145,10 +151,8 @@ export default function Navbar() {
             />
 
             <NavLink href="/prezzi">{t("pricing")}</NavLink>
-            {/* tra 1280 e 1535px la barra non ha spazio per tutte le voci in ogni lingua: «Lavora con noi» resta nel footer e nel menu mobile */}
-            <NavLink href="/careers" wideOnly>
-              {t("careers")}
-            </NavLink>
+            {/* Risorse: blog, esempi prima/dopo, newsletter e «Lavora con noi» in una sola voce (la barra non ha spazio per tutte le voci in ogni lingua) */}
+            <DesktopDropdown label={t("resources")} items={resourceItems} />
             <NavLink href="/contatti">{t("contact")}</NavLink>
           </nav>
 
@@ -251,7 +255,7 @@ export default function Navbar() {
                   children: dropdownServices,
                 },
                 { key: "pricing", label: t("pricing"), href: "/prezzi" },
-                { key: "careers", label: t("careers"), href: "/careers" },
+                { key: "resources", label: t("resources"), children: resourceItems },
                 { key: "contact", label: t("contact"), href: "/contatti" },
               ]}
               onNavigate={goTo}

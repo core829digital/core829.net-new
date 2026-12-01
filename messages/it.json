@@ -33,7 +33,10 @@
     "pricing": "Prezzi",
     "informazioni": "Informazioni",
     "clientArea": "Area clienti",
-    "internalArea": "Area riservata"
+    "internalArea": "Area riservata",
+    "resources": "Risorse",
+    "examples": "Esempi di design",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Nuovo: Server su misura con partner Intel e NVIDIA",
@@ -1490,5 +1493,467 @@
       }
     ],
     "cta": "Scopri i server personalizzati"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, software e crescita digitale. Una volta ogni tanto.",
+    "subtitle": "Articoli scritti dal team CORE829 su ciò che funziona davvero: design che converte, software che regge, automazioni che fanno risparmiare tempo. Niente spam, niente riempitivi.",
+    "whatTitle": "Cosa riceverai",
+    "points": [
+      {
+        "t": "Un'idea alla volta",
+        "d": "Ogni uscita parte da un problema concreto e arriva a qualcosa che puoi applicare subito."
+      },
+      {
+        "t": "Prima e dopo",
+        "d": "Esempi di design analizzati nel dettaglio: cosa cambia, perché, come si misura."
+      },
+      {
+        "t": "Dietro le quinte",
+        "d": "Metodo, strumenti e scelte tecniche con cui lavoriamo, senza gergo inutile."
+      }
+    ],
+    "frequency": "Frequenza: al massimo due email al mese. Ti disiscrivi con un clic, quando vuoi.",
+    "formLabel": "Iscrizione alla newsletter",
+    "emailLabel": "La tua email",
+    "emailPlaceholder": "nome@azienda.it",
+    "consent": "Acconsento a ricevere la newsletter di CORE829 SRL via email. Ho letto l'<privacy>informativa sulla privacy</privacy>: posso revocare il consenso in ogni momento.",
+    "submit": "Iscrivimi",
+    "submitting": "Invio…",
+    "successTitle": "Controlla la tua email",
+    "successDesc": "Ti abbiamo scritto a {email}. Clicca il pulsante nell'email per confermare l'iscrizione: finché non confermi, non ti scriveremo.",
+    "errorInvalid": "Controlla l'indirizzo email: non sembra valido.",
+    "errorRate": "Troppi tentativi ravvicinati. Riprova tra un minuto.",
+    "errorConfig": "Il servizio non è disponibile in questo momento. Scrivici a",
+    "errorGeneric": "Non siamo riusciti a completare l'iscrizione. Riprova o scrivici a",
+    "confirmTitle": "Conferma la tua iscrizione",
+    "confirmDesc": "Un ultimo passo: conferma che vuoi ricevere la newsletter di CORE829.",
+    "confirmButton": "Conferma iscrizione",
+    "confirmDone": "Iscrizione confermata",
+    "confirmDoneDesc": "Grazie! Dalla prossima uscita riceverai la newsletter. Nel frattempo, ecco gli ultimi articoli.",
+    "unsubTitle": "Vuoi disiscriverti?",
+    "unsubDesc": "Smetterai di ricevere la newsletter di CORE829. Puoi iscriverti di nuovo quando vuoi.",
+    "unsubButton": "Disiscrivimi",
+    "unsubDone": "Sei disiscritto",
+    "unsubDoneDesc": "Non riceverai più la newsletter. Ci dispiace vederti andare: se vuoi dirci perché, scrivici.",
+    "invalidTitle": "Link non valido o scaduto",
+    "invalidDesc": "Il link non è più valido (le conferme durano 7 giorni). Puoi iscriverti di nuovo dalla pagina della newsletter.",
+    "tryAgain": "Torna alla newsletter",
+    "goBlog": "Leggi il blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Una mail al mese su design, software e crescita.",
+    "postCtaTitle": "Ti è stato utile?",
+    "postCtaDesc": "Ricevi gli articoli nuovi direttamente nella tua casella."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Idee che funzionano, spiegate bene.",
+    "subtitle": "Design, software e crescita digitale: articoli pratici scritti dal team CORE829, con esempi da provare.",
+    "searchLabel": "Cerca negli articoli",
+    "searchPlaceholder": "Cerca un argomento…",
+    "tagsLabel": "Filtra per argomento",
+    "allTags": "Tutti",
+    "results": "{count, plural, =0 {Nessun articolo} one {# articolo} other {# articoli}}",
+    "noResults": "Nessun articolo corrisponde alla ricerca. Prova con un altro termine o scegli «Tutti».",
+    "clear": "Azzera i filtri",
+    "readMinutes": "{min} min di lettura",
+    "by": "di {author}",
+    "published": "Pubblicato il {date}",
+    "updated": "Aggiornato il {date}",
+    "featured": "In evidenza",
+    "readArticle": "Leggi l'articolo",
+    "toc": "In questo articolo",
+    "share": "Condividi",
+    "copyLink": "Copia link",
+    "copied": "Link copiato",
+    "shareLinkedin": "Condividi su LinkedIn",
+    "shareEmail": "Invia per email",
+    "shareNative": "Condividi…",
+    "anchorCopy": "Copia il link a questa sezione",
+    "related": "Continua a leggere",
+    "backToBlog": "Tutti gli articoli",
+    "englishNote": "Questo articolo è disponibile in inglese.",
+    "rss": "Feed RSS",
+    "breadcrumb": "Percorso di navigazione",
+    "home": "Home",
+    "ctaTitle": "Vuoi un parere sul tuo sito?",
+    "ctaDesc": "Guardiamo insieme la tua pagina più importante e ti diciamo cosa cambieremmo per primo.",
+    "ctaButton": "Parliamone",
+    "examplesTitle": "Guarda gli esempi prima/dopo",
+    "examplesButton": "Apri gli esempi"
+  },
+  "examples": {
+    "kicker": "Esempi di design",
+    "title": "Prima e dopo: guarda la differenza, misurala, provala.",
+    "subtitle": "Tre esempi interattivi mettono a confronto un sito «tradizionale» e lo stesso contenuto progettato come lo progettiamo noi. Niente numeri inventati: le misure sono prese dal vivo, nel tuo browser.",
+    "disclaimer": "Gli esempi sono mockup costruiti da noi per illustrare gli errori più comuni: non sono siti di aziende reali e non rappresentano nessun concorrente.",
+    "caseOf": "Esempio {n} di {total}",
+    "before": "Prima",
+    "after": "Dopo",
+    "traditional": "Sito tradizionale",
+    "core829": "Progetto CORE829",
+    "modeLabel": "Modalità di confronto",
+    "modeSlider": "Cursore",
+    "modeSide": "Affiancati",
+    "deviceLabel": "Dispositivo",
+    "desktop": "Computer",
+    "mobile": "Telefono",
+    "sliderLabel": "Confronto prima e dopo: sposta il cursore",
+    "sliderHelp": "Trascina il cursore, oppure usa le frecce della tastiera.",
+    "pinsTitle": "Perché è fatto così",
+    "pinsHelp": "Tocca i numeri sul progetto «Dopo» per leggere la scelta di design.",
+    "pinLabel": "Scelta di design {n}: {title}",
+    "auditTitle": "Misurato dal vivo",
+    "auditHelp": "Valori letti dal codice dei due mockup, qui, nel tuo browser. Riferimenti: WCAG 2.2 e linee guida Apple (area di tocco).",
+    "metric": "Misura",
+    "threshold": "Riferimento",
+    "pass": "Rispetta",
+    "fail": "Non rispetta",
+    "mContrast": "Contrasto minimo del testo",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Area di tocco più piccola",
+    "mTapRef": "≥ 44 px (Apple), minimo 24 px (WCAG 2.5.8)",
+    "mFont": "Testo più piccolo",
+    "mFontRef": "≥ 14 px consigliati",
+    "mCta": "Azioni principali in competizione sopra la piega",
+    "mCtaRef": "1 (una sola azione principale)",
+    "mFields": "Campi da compilare",
+    "mFieldsRef": "Solo ciò che serve (≤ 4)",
+    "mCols": "Colonne di dati in tabella",
+    "mColsRef": "Solo le essenziali (≤ 4)",
+    "testTitle": "Provalo tu: un test di clic",
+    "testIntro": "Hai un compito da svolgere su due versioni (in ordine casuale). Misuriamo quanto ci metti e quanti clic sbagliati fai. La prova resta sul tuo dispositivo: non viene inviato nulla.",
+    "testTask": "Il tuo compito",
+    "testStart": "Inizia il test",
+    "testAgain": "Rifai il test",
+    "testStep": "Versione {n} di 2: clicca il pulsante giusto il più in fretta possibile.",
+    "testGo": "Parti",
+    "testRunning": "Il cronometro è partito. Clicca il pulsante giusto.",
+    "testResultsTitle": "Il tuo risultato",
+    "testTime": "Tempo",
+    "testMisses": "Clic sbagliati",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Con il progetto CORE829 hai impiegato meno tempo ({a} s contro {b} s) e fatto meno errori o gli stessi.",
+    "testVerdictSlower": "Questa volta il tempo è andato diversamente ({a} s contro {b} s): una prova singola non è una statistica, e conoscevi già il compito. Ripeti il test o guarda le misure sopra.",
+    "testCaveat": "Una singola prova non è una statistica: sul tuo sito misuriamo con persone vere, su dispositivi reali.",
+    "textAlt": "Descrizione a parole",
+    "ctaTitle": "Vuoi questo confronto sul tuo sito?",
+    "ctaDesc": "Analizziamo la tua pagina più importante e ti mostriamo, con misure e un prima/dopo, cosa cambierebbe.",
+    "ctaButton": "Richiedi un'analisi",
+    "embedOpen": "Apri tutti gli esempi",
+    "cases": {
+      "home": {
+        "title": "Home di un'azienda di servizi",
+        "summary": "Lo stesso contenuto, due progetti: a sinistra una home «tradizionale» con i difetti più comuni, a destra la stessa pagina riprogettata.",
+        "goal": "Richiedere un preventivo",
+        "task": "Trova e clicca il pulsante per richiedere un preventivo.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Un menu corto",
+            "d": "Quattro voci invece di otto: meno scelte, decisione più rapida. La richiesta di preventivo è sempre a portata di mano."
+          },
+          {
+            "id": "headline",
+            "t": "Un titolo sul cliente",
+            "d": "Dice cosa ottiene chi legge e in quanto tempo, non da quanti anni esiste l'azienda. Contrasto molto alto, corpo grande."
+          },
+          {
+            "id": "cta",
+            "t": "Una sola azione principale",
+            "d": "Un pulsante pieno e grande; l'alternativa è un link di testo. Quando le scelte sono due, la scelta giusta è ovvia."
+          },
+          {
+            "id": "proof",
+            "t": "Prove, non slogan",
+            "d": "Tre promesse concrete e verificabili al posto di frasi generiche. Ogni blocco ha un'area di tocco ampia."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Home",
+              "Chi siamo",
+              "Storia",
+              "Servizi",
+              "Settori",
+              "Clienti",
+              "Notizie",
+              "Contatti"
+            ],
+            "headline": "Dal 1998 al servizio delle imprese",
+            "sub": "Soluzioni integrate per ogni esigenza aziendale, con professionalità e passione",
+            "ctas": [
+              "Chiamaci",
+              "Scarica il catalogo",
+              "Iscriviti alla newsletter",
+              "Richiedi preventivo",
+              "Area riservata"
+            ],
+            "news": "Ultime notizie",
+            "items": [
+              "Nuova sede operativa!",
+              "Presenti alla Fiera 2026",
+              "Auguri di buone feste"
+            ],
+            "follow": "Seguici su",
+            "slide": "Slide 1 di 5"
+          },
+          "after": {
+            "menu": [
+              "Servizi",
+              "Casi",
+              "Metodo",
+              "Contatti"
+            ],
+            "navCta": "Preventivo",
+            "kicker": "Servizi digitali per aziende",
+            "headline": "Un preventivo chiaro, senza giri di parole",
+            "sub": "Progettiamo e gestiamo i servizi digitali della tua azienda. Dicci cosa ti serve e ti rispondiamo per iscritto.",
+            "cta": "Richiedi preventivo",
+            "secondary": "Vedi come lavoriamo",
+            "proof": [
+              {
+                "t": "Preventivo scritto",
+                "d": "Voci chiare, tempi e costi prima di iniziare."
+              },
+              {
+                "t": "Un solo referente",
+                "d": "Una persona che conosce il tuo progetto."
+              },
+              {
+                "t": "Nessun costo nascosto",
+                "d": "Quello che leggi è quello che paghi."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Prenotare una consulenza",
+        "summary": "Un modulo di prenotazione è il momento in cui si perdono più richieste. A sinistra uno tradizionale, a destra lo stesso riprogettato.",
+        "goal": "Confermare la prenotazione",
+        "task": "Compila la prenotazione e clicca il pulsante finale per confermarla.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Etichette sempre visibili",
+            "d": "Il nome del campo resta sopra il campo anche mentre scrivi. Nel modulo tradizionale sparisce appena inizi (era un segnaposto grigio)."
+          },
+          {
+            "id": "chips",
+            "t": "Scegli con un tocco",
+            "d": "Data e orario sono pulsanti grandi invece di menu a tendina da aprire e scorrere. Su telefono si usa con il pollice."
+          },
+          {
+            "id": "button",
+            "t": "Un pulsante che si vede",
+            "d": "Alto almeno 48 px, con un testo che dice cosa succede («Conferma prenotazione») invece di «Invia»."
+          },
+          {
+            "id": "reassure",
+            "t": "Cosa succede dopo",
+            "d": "Una riga che toglie l'incertezza: arriva subito una conferma e si può modificare o annullare."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "RICHIESTA DI APPUNTAMENTO",
+            "intro": "Compilare tutti i campi con attenzione. I campi contrassegnati con * sono obbligatori ai sensi di legge.",
+            "fields": [
+              "Nome *",
+              "Cognome *",
+              "Indirizzo *",
+              "CAP *",
+              "Città *",
+              "Provincia *",
+              "Telefono *",
+              "Email *",
+              "Conferma email *",
+              "Azienda",
+              "Partita IVA",
+              "Note"
+            ],
+            "privacy": "Dichiaro di aver letto l'informativa ai sensi del Reg. UE 2016/679",
+            "submit": "Invia",
+            "legal": "I dati saranno trattati secondo la normativa vigente."
+          },
+          "after": {
+            "title": "Prenota una consulenza",
+            "steps": [
+              "Scegli",
+              "I tuoi dati",
+              "Conferma"
+            ],
+            "dayLabel": "Giorno",
+            "days": [
+              "Lun 8",
+              "Mar 9",
+              "Mer 10",
+              "Gio 11"
+            ],
+            "timeLabel": "Orario",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Nome",
+            "emailLabel": "Email",
+            "consent": "Accetto di essere ricontattato per questa richiesta",
+            "submit": "Conferma prenotazione",
+            "reassure": "Riceverai subito una email di conferma, con il link per modificare o annullare."
+          }
+        }
+      },
+      "dash": {
+        "title": "Area clienti: seguire i propri progetti",
+        "summary": "Una dashboard serve a rispondere in pochi secondi a «a che punto siamo?». A sinistra una tabella tradizionale, a destra la stessa informazione riprogettata.",
+        "goal": "Approvare la consegna",
+        "task": "Trova il progetto in attesa di approvazione e clicca il pulsante per approvarlo.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Prima la risposta",
+            "d": "Tre numeri in alto rispondono subito a «a che punto siamo?». I dettagli restano disponibili sotto, non al posto della risposta."
+          },
+          {
+            "id": "status",
+            "t": "Stati che si leggono",
+            "d": "Un'etichetta con testo e colore (mai solo il colore) al posto di sigle e celle da decifrare."
+          },
+          {
+            "id": "action",
+            "t": "L'azione è dove serve",
+            "d": "«Approva consegna» compare accanto al progetto che la richiede, ampio e con un testo esplicito."
+          },
+          {
+            "id": "density",
+            "t": "Meno colonne, più respiro",
+            "d": "Nove colonne diventano le tre che servono davvero; il resto si apre su richiesta. Il testo non scende sotto i 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Elenco progetti",
+            "tabs": [
+              "Tutti",
+              "Attivi",
+              "Chiusi",
+              "Archivio"
+            ],
+            "cols": [
+              "ID",
+              "Cliente",
+              "Rif.",
+              "Stato",
+              "Inizio",
+              "Fine",
+              "Ore",
+              "Costo",
+              "Az."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Srl",
+                "A-12",
+                "IN LAV.",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3.360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi SpA",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1.440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & C.",
+                "A-14",
+                "CONS.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5.280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Srl",
+                "C-02",
+                "IN LAV.",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Srl",
+                "A-15",
+                "SOSP.",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Ciao, Marco",
+            "sub": "Ecco a che punto sono i tuoi progetti.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Progetti attivi"
+              },
+              {
+                "n": "1",
+                "l": "In attesa di te"
+              },
+              {
+                "n": "15 dic",
+                "l": "Prossima scadenza"
+              }
+            ],
+            "listTitle": "I tuoi progetti",
+            "items": [
+              {
+                "t": "Sito vetrina",
+                "s": "In corso",
+                "k": "progress"
+              },
+              {
+                "t": "App prenotazioni",
+                "s": "Da approvare",
+                "k": "review"
+              },
+              {
+                "t": "Campagna newsletter",
+                "s": "Consegnato",
+                "k": "done"
+              }
+            ],
+            "approve": "Approva consegna",
+            "details": "Dettagli"
+          }
+        }
+      }
+    }
   }
 }

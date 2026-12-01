@@ -20,7 +20,7 @@ function signature(secret: string, id: string, timestamp: number, body: string):
 }
 
 /** Invia un evento firmato al portale. Mai lancia errori; true solo se il portale ha risposto 2xx. */
-export async function postToPortal(path: "/site/contact" | "/site/event", payload: Record<string, unknown>, timeoutMs = 4000): Promise<boolean> {
+export async function postToPortal(path: "/site/contact" | "/site/event" | "/site/newsletter", payload: Record<string, unknown>, timeoutMs = 4000): Promise<boolean> {
   if (!bridgeConfigured()) return false;
   const secret = process.env.SITE_BRIDGE_SECRET as string;
   const body = JSON.stringify(payload);

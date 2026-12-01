@@ -68,9 +68,9 @@
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Tipografia: Saans (se installato) → Inter self-hosted; JetBrains Mono per i dettagli tecnici. */
-  --font-sans: "Saans Text", "Saans", var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Saans Display", "Saans", var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-sans: "Saans Text", "Saans", var(--font-inter), var(--font-inter-ext), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Saans Display", "Saans", var(--font-inter), var(--font-inter-ext), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), var(--font-jetbrains-mono-ext), ui-monospace, "SFMono-Regular", monospace;
 }
 
 @layer base {
@@ -535,7 +535,7 @@
 }
 
 .prose-core829 a {
-  color: var(--color-accent);
+  color: rgb(var(--rgb-accent-text));
   text-decoration: underline;
   text-underline-offset: 3px;
   transition: color 0.2s ease;

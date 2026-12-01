@@ -33,7 +33,10 @@
     "pricing": "Preise",
     "informazioni": "Informationen",
     "clientArea": "Kundenbereich",
-    "internalArea": "Interner Bereich"
+    "internalArea": "Interner Bereich",
+    "resources": "Ressourcen",
+    "examples": "Design-Beispiele",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Neu: Maßgeschneiderte Server mit Intel- und NVIDIA-Partnern",
@@ -674,52 +677,60 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "updated": "Zuletzt aktualisiert: {date}",
-    "intro": "Diese Datenschutzerklärung erläutert, wie CORE829 SRL personenbezogene Daten erhebt, verwendet und schützt, in voller Übereinstimmung mit der DSGVO (EU-Verordnung 2016/679) und dem rumänischen Gesetz Nr. 190/2018 über den Schutz personenbezogener Daten. Diese Richtlinie gilt für die Website core829.net und für alle von CORE829 SRL angebotenen Dienste.",
+    "updated": "Letzte Aktualisierung: {date}",
+    "intro": "Diese Datenschutzerklärung erläutert, wie die CORE829 SRL personenbezogene Daten erhebt, verwendet und schützt, wenn Sie die Website core829.net nutzen, in vollständiger Übereinstimmung mit der DSGVO (Verordnung (EU) 2016/679) und dem rumänischen Gesetz Nr. 190/2018. Sie gilt auch für die von der Website aus verlinkten Dienste: das Buchungssystem unter bookings.core829.net und das Kundenportal unter portal.core829.net.",
     "sections": [
       {
         "title": "1. Verantwortlicher",
-        "body": "CORE829 SRL, mit Sitz in Str. Mihai Eminescu, 10, Roman, Rumänien, eingetragen im Handelsregister unter der Nr. J2026029428009, CUI/CIF 54616345, ist der Verantwortliche für die über diese Website und über ihre Dienste verarbeiteten personenbezogenen Daten, gemäß Art. 4 Abs. 7 DSGVO.\nSie können den Verantwortlichen per E-Mail unter hello@core829.net oder telefonisch unter +40 766 668 482 / +39 375 946 8881 kontaktieren."
+        "body": "Die CORE829 SRL mit Sitz in Str. Mihai Eminescu, 10, Roman, Rumänien, eingetragen im Handelsregister unter Nr. J2026029428009, CUI/CIF 54616345, ist Verantwortlicher für die über diese Website und ihre Dienste verarbeiteten personenbezogenen Daten im Sinne von Art. 4 Nr. 7 DSGVO.\nSie können den Verantwortlichen per E-Mail unter hello@core829.net oder telefonisch unter +40 766 668 482 / +39 375 946 8881 kontaktieren."
       },
       {
         "title": "2. Daten, die wir erheben",
-        "body": "Wir erheben ausschließlich die für die unten beschriebenen Zwecke unbedingt erforderlichen Daten:\n- Daten, die Sie uns freiwillig über die Kontakt-, Angebotsanfrage- und Beratungsformulare übermitteln: Name, E-Mail-Adresse, Unternehmen, gewünschte Dienstleistung, geschätztes Budget und den Inhalt Ihrer Nachricht;\n- Daten, die Sie im Rahmen einer vertraglichen Beziehung bereitstellen: Rechnungsdaten, Rechnungsadresse, Umsatzsteuer-Identifikationsnummer, Kontaktdaten;\n- minimal erhobene technische Daten: IP-Adresse, Browsertyp und -version, Gerätetyp, besuchte Seiten und Zeitstempel, die ausschließlich für die Sicherheit und den ordnungsgemäßen Betrieb der Website verwendet werden."
+        "body": "Wir erheben nur die Daten, die für die nachstehend beschriebenen Zwecke unbedingt erforderlich sind:\n- Kontakt-, Angebots- und Beratungsformulare: Name, E-Mail, Unternehmen, gewünschte Leistung (einschließlich der Option „individuelle Analyse“), indikatives Budget, Inhalt Ihrer Nachricht und Sprache der verwendeten Seite;\n- Newsletter: E-Mail-Adresse, Sprache, Seite oder Bereich der Anmeldung und Datum Ihrer Bestätigung;\n- Buchungen über bookings.core829.net: Name, E-Mail, gewählter Zeitslot, Zeitzone und etwaige von Ihnen hinzugefügte Anmerkungen;\n- Vertragsverhältnis: Rechnungsdaten, Rechnungsanschrift, Umsatzsteuer-Identifikationsnummer, Kontaktdaten;\n- minimale technische Daten, die unser Hosting-Anbieter automatisch erhebt: IP-Adresse, Browsertyp und -version, Gerätetyp, besuchte Seiten und Zeitstempel, ausschließlich verwendet für die Sicherheit und den ordnungsgemäßen Betrieb der Website;\n- Statistiken, nur wenn Sie Analyse-Cookies akzeptieren: über Google Analytics erhobene Nutzungsdaten und anonyme tägliche Seitenaufrufzähler in unserem Back-Office, die weder eine IP-Adresse noch eine Kennung des Besuchers enthalten.\nDie interaktiven Design-Beispiele auf der Website laufen vollständig in Ihrem Browser: Die Messungen und der Klicktest werden nicht an uns übermittelt."
       },
       {
         "title": "3. Zwecke der Verarbeitung",
-        "body": "Ihre personenbezogenen Daten werden für folgende Zwecke verarbeitet:\n- Beantwortung von Kontakt- und Angebotsanfragen sowie Verwaltung der vorvertraglichen Beziehung;\n- Erbringung und Verwaltung der angeforderten Dienstleistungen (Custom Servers, B2B-Automatisierungen, Webdesign, Webanwendungen, Ausführbare Software, SEO-Indexierung, 360°-Marketing Organic & Paid);\n- Rechnungsstellung, Buchhaltung und Erfüllung gesetzlicher Verpflichtungen;\n- Sicherheit und Verbesserung der Website und der Dienste;\n- Versendung von Werbemitteilungen nur, wenn Sie Ihre ausdrückliche Einwilligung erteilt haben.\nWir verkaufen oder vermieten Ihre personenbezogenen Daten niemals an Dritte."
+        "body": "Ihre personenbezogenen Daten werden zu folgenden Zwecken verarbeitet:\n- Beantwortung von Kontakt- und Angebotsanfragen und Abwicklung des vorvertraglichen Verhältnisses;\n- Erbringung und Verwaltung der von Ihnen angefragten Leistungen (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, Foto und Video für Veranstaltungen);\n- Versand des Newsletters, ausschließlich an Personen, die sich angemeldet und ihre Adresse bestätigt haben;\n- Verwaltung von Buchungen und Versand von Bestätigungs- und Erinnerungs-E-Mails;\n- Rechnungsstellung, Buchhaltung und Erfüllung gesetzlicher Pflichten;\n- Sicherheit der Website und, nur mit Ihrer Einwilligung, deren Messung und Verbesserung.\nWir verkaufen Ihre personenbezogenen Daten niemals und geben sie nicht zu deren eigenen Zwecken an Dritte weiter."
       },
       {
-        "title": "4. Rechtsgrundlagen",
-        "body": "Die Verarbeitung personenbezogener Daten stützt sich auf folgende Rechtsgrundlagen:\n- die Einwilligung, die Sie beim Absenden eines Formulars oder beim Abonnieren von Mitteilungen erteilen (Art. 6 Abs. 1 Buchst. a DSGVO);\n- die Erfüllung eines Vertrags oder die Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 Buchst. b DSGVO);\n- die Erfüllung einer rechtlichen Verpflichtung, der der Verantwortliche unterliegt (Art. 6 Abs. 1 Buchst. c DSGVO), beispielsweise Buchhaltungs- und Steuerpflichten;\n- das berechtigte Interesse des Verantwortlichen an der Beantwortung geschäftlicher Anfragen und der Gewährleistung der Sicherheit der Website (Art. 6 Abs. 1 Buchst. f DSGVO)."
+        "title": "4. Rechtsgrundlage",
+        "body": "Die Verarbeitung beruht auf folgenden Rechtsgrundlagen:\n- Ihre Einwilligung: bei der Anmeldung zum Newsletter (Double-Opt-in: Wir verarbeiten Ihre Adresse erst, nachdem Sie sie über den von uns gesendeten Link bestätigt haben) und bei der Annahme von Analyse-Cookies (Art. 6 Abs. 1 Buchst. a DSGVO);\n- Erfüllung eines Vertrags oder Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage, einschließlich der Beantwortung Ihrer Anfragen und der Verwaltung von Buchungen (Art. 6 Abs. 1 Buchst. b DSGVO);\n- Erfüllung einer rechtlichen Verpflichtung, etwa handels- und steuerrechtlicher Vorschriften (Art. 6 Abs. 1 Buchst. c DSGVO);\n- berechtigtes Interesse des Verantwortlichen an der Beantwortung geschäftlicher Anfragen und an der Sicherheit der Website (Art. 6 Abs. 1 Buchst. f DSGVO)."
       },
       {
-        "title": "5. Empfänger und Auftragsverarbeiter",
-        "body": "Ihre personenbezogenen Daten können, nur soweit erforderlich und im jeweils geringsten notwendigen Umfang, an folgende Stellen weitergegeben werden:\n- Anbieter von Hosting-, E-Mail- und Kommunikationsdiensten;\n- Zahlungs- und Rechnungsdienstleister;\n- berufsmäßige Berater (rechtliche, buchhalterische), die der beruflichen Schweigepflicht unterliegen;\n- zuständige öffentliche Behörden, soweit gesetzlich vorgeschrieben.\nAlle Auftragsverarbeiter sind durch Auftragsverarbeitungsverträge (AVV) gebunden und dürfen die Daten nur nach unseren dokumentierten Anweisungen verarbeiten."
+        "title": "5. Newsletter",
+        "body": "Sie erhalten den Newsletter nur, wenn Sie Ihre Adresse in das Anmeldeformular eingeben und sie durch Klicken auf die Schaltfläche in der von uns gesendeten E-Mail bestätigen. Ohne Bestätigung sind Sie nicht angemeldet, und die Adresse wird nicht in der Abonnentenliste gespeichert.\nJeder Newsletter enthält einen Link zur Abmeldung mit einem Klick; Sie können auch an hello@core829.net schreiben. Nach Ihrer Abmeldung bewahren wir Ihre Adresse als abgemeldet markiert auf, ausschließlich um sicherzustellen, dass wir Sie nicht erneut anschreiben.\nDie Abonnenten werden über unseren E-Mail-Dienstleister Resend verwaltet, und eine Kopie der Liste wird in unserem Back-Office aufbewahrt."
       },
       {
-        "title": "6. Internationale Übermittlungen",
-        "body": "Wir übermitteln Ihre personenbezogenen Daten nicht außerhalb des Europäischen Wirtschaftsraums (EWR). Sofern Drittdienstleister Daten in unserem Auftrag verarbeiten, sind sie durch geeignete Auftragsverarbeitungsverträge gebunden und, falls eine Übermittlung außerhalb des EWR erfolgt, durch geeignete Garantien gemäß Kapitel V der DSGVO."
+        "title": "6. Cookies und Analyse",
+        "body": "Die Website verwendet Google Consent Mode: Solange Sie keine Auswahl getroffen haben, wird der Speicher für Analyse und Marketing verweigert, und es wird kein Analyse-Cookie gesetzt. Sie können Ihre Auswahl im Cookie-Banner akzeptieren, ablehnen oder anpassen. Nur mit Ihrer Einwilligung zur Analyse messen wir Besuche über Google Analytics und zählen die aufgerufenen Seiten in unserem Back-Office.\nEinige Seiten enthalten das Trustpilot-Bewertungs-Widget, einen Drittdienst, der technische Daten wie Ihre IP-Adresse nach seiner eigenen Datenschutzerklärung verarbeiten kann. Einzelheiten zu den jeweiligen Cookies finden Sie in unserer Cookie-Richtlinie."
       },
       {
-        "title": "7. Speicherdauer",
-        "body": "Über die Formulare erhobene personenbezogene Daten werden nur so lange aufbewahrt, wie es für die Beantwortung von Anfragen und die Verwaltung einer etwaigen vertraglichen Beziehung erforderlich ist, in jedem Fall jedoch nicht länger als gesetzlich zulässig.\nBuchhaltungs- und Steuerdaten werden für die nach geltendem Recht vorgeschriebenen Zeiträume aufbewahrt. Nach Ablauf der Speicherfrist werden die Daten sicher gelöscht oder anonymisiert."
+        "title": "7. Empfänger und Auftragsverarbeiter",
+        "body": "Ihre personenbezogenen Daten können, nur soweit erforderlich und im erforderlichen Mindestumfang, weitergegeben werden an:\n- unsere Infrastruktur- und Softwareanbieter: Vercel (Hosting der Website), Convex (Datenbank unseres Back-Office und Kundenportals), Resend (Transaktions- und Newsletter-E-Mails), Google (Analyse, nur mit Ihrer Einwilligung) und Trustpilot (Bewertungs-Widget);\n- unsere internen Benachrichtigungs- und Kundenbeziehungsmanagement-Systeme, die zur Bearbeitung Ihrer Anfragen eingesetzt werden;\n- Zahlungs- und Rechnungsdienstleister;\n- Berufsberater (Rechts- und Steuerberater), die zur beruflichen Verschwiegenheit verpflichtet sind;\n- zuständige Behörden, soweit gesetzlich vorgeschrieben.\nAlle Auftragsverarbeiter sind durch Auftragsverarbeitungsverträge (AVV) gebunden und dürfen Daten nur auf unsere dokumentierte Weisung verarbeiten."
       },
       {
-        "title": "8. Ihre Rechte",
-        "body": "Nach der DSGVO haben Sie das Recht auf:\n- Auskunft über Ihre personenbezogenen Daten (Art. 15);\n- Berichtigung unrichtiger Daten (Art. 16);\n- Löschung Ihrer Daten (Art. 17);\n- Einschränkung der Verarbeitung (Art. 18);\n- Datenübertragbarkeit (Art. 20);\n- Widerspruch gegen die Verarbeitung (Art. 21);\n- jederzeitigen Widerruf Ihrer Einwilligung, ohne dass die Rechtmäßigkeit der auf der Einwilligung beruhenden Verarbeitung vor deren Widerruf berührt wird.\nSie können diese Rechte ausüben, indem Sie uns an hello@core829.net schreiben. Wir antworten innerhalb von 30 Tagen."
+        "title": "8. Internationale Datenübermittlungen",
+        "body": "Einige unserer Anbieter haben ihren Sitz außerhalb des Europäischen Wirtschaftsraums oder nutzen Infrastruktur außerhalb davon, insbesondere in den Vereinigten Staaten. In diesen Fällen erfolgt die Übermittlung nur auf der Grundlage eines Angemessenheitsbeschlusses der Europäischen Kommission (wie des EU-US Data Privacy Framework) oder der Standardvertragsklauseln gemäß Kapitel V DSGVO, gegebenenfalls zusammen mit geeigneten zusätzlichen Garantien."
       },
       {
-        "title": "9. Datensicherheit",
-        "body": "Wir ergreifen geeignete technische und organisatorische Maßnahmen, um Ihre personenbezogenen Daten vor unbefugtem Zugriff, unbefugter Änderung, Offenlegung oder Vernichtung zu schützen, gemäß Art. 32 DSGVO. Zu diesen Maßnahmen gehören sichere Kommunikation (HTTPS), Zugriffskontrollen und regelmäßige Überprüfungen unserer Sicherheitspraktiken."
+        "title": "9. Speicherdauer",
+        "body": "Über die Formulare gesendete Anfragen werden so lange aufbewahrt, wie es für die Beantwortung und die Abwicklung eines daraus resultierenden Vertrags erforderlich ist, in jedem Fall jedoch nicht länger als 24 Monate nach dem letzten Kontakt, es sei denn, das Gesetz verlangt eine längere Frist oder dies ist zur Verteidigung eines Rechts erforderlich.\nNewsletter-Daten werden bis zu Ihrer Abmeldung aufbewahrt; die oben beschriebene Abmeldemarkierung wird aufbewahrt, um zu vermeiden, dass Ihnen weitere Nachrichten gesendet werden. Buchungsdaten werden für die Dauer aufbewahrt, die für die Durchführung des Termins und die daraus folgende Nachbereitung erforderlich ist.\nBuchhaltungs- und Steuerdaten werden für die gesetzlich vorgeschriebenen Zeiträume aufbewahrt. Nach Ablauf der Speicherdauer werden die Daten sicher gelöscht oder anonymisiert."
       },
       {
-        "title": "10. Änderungen dieser Richtlinie",
-        "body": "Diese Datenschutzerklärung kann von Zeit zu Zeit aktualisiert werden. Jede Änderung wird mit dem Aktualisierungsdatum auf dieser Seite veröffentlicht. Wir laden Sie ein, diese Seite regelmäßig zu überprüfen."
+        "title": "10. Ihre Rechte",
+        "body": "Nach der DSGVO haben Sie das Recht auf:\n- Auskunft über Ihre personenbezogenen Daten (Art. 15);\n- Berichtigung unrichtiger Daten (Art. 16);\n- Löschung Ihrer Daten (Art. 17);\n- Einschränkung der Verarbeitung (Art. 18);\n- Datenübertragbarkeit (Art. 20);\n- Widerspruch gegen die Verarbeitung (Art. 21);\n- jederzeitigen Widerruf Ihrer Einwilligung, ohne dass die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten Verarbeitung berührt wird; Sie können Ihre Cookie-Auswahl über das Cookie-Banner ändern und sich über den Link in jeder E-Mail vom Newsletter abmelden.\nSie können diese Rechte ausüben, indem Sie an hello@core829.net schreiben. Wir antworten Ihnen innerhalb von 30 Tagen."
       },
       {
-        "title": "11. Beschwerden",
-        "body": "Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer personenbezogenen Daten gegen die DSGVO verstößt, haben Sie das Recht, eine Beschwerde bei der rumänischen Nationalen Aufsichtsbehörde für die Verarbeitung personenbezogener Daten (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, oder bei der Aufsichtsbehörde Ihres Wohnsitzstaates einzureichen."
+        "title": "11. Datensicherheit",
+        "body": "Wir treffen geeignete technische und organisatorische Maßnahmen, um Ihre personenbezogenen Daten gemäß Art. 32 DSGVO vor unbefugtem Zugriff, Veränderung, Offenlegung oder Zerstörung zu schützen. Zu diesen Maßnahmen gehören verschlüsselte Kommunikation (HTTPS), digital signierte Kommunikation zwischen der Website und unserem Back-Office, dem autorisierten Personal vorbehaltene Zugriffskontrollen und regelmäßige Überprüfungen unserer Sicherheitspraktiken."
+      },
+      {
+        "title": "12. Änderungen dieser Erklärung",
+        "body": "Diese Datenschutzerklärung kann von Zeit zu Zeit aktualisiert werden. Jede Änderung wird auf dieser Seite mit dem Datum der Aktualisierung veröffentlicht. Wir empfehlen Ihnen, diese Seite regelmäßig zu prüfen."
+      },
+      {
+        "title": "13. Beschwerden",
+        "body": "Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer personenbezogenen Daten gegen die DSGVO verstößt, haben Sie das Recht, Beschwerde bei der rumänischen Nationalen Aufsichtsbehörde für die Verarbeitung personenbezogener Daten (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, oder bei der Aufsichtsbehörde Ihres Wohnorts einzulegen."
       }
     ]
   },
@@ -1235,7 +1246,10 @@
     "errorDesc": "Bitte versuchen Sie es erneut oder schreiben Sie uns direkt an hello@core829.net.",
     "errorMailCta": "Stattdessen per E-Mail schreiben",
     "validationRequired": "Dieses Feld ist erforderlich",
-    "validationEmail": "Geben Sie eine gültige E-Mail-Adresse ein"
+    "validationEmail": "Geben Sie eine gültige E-Mail-Adresse ein",
+    "serviceAi": "KI für Unternehmen",
+    "serviceEvents": "Foto & Video für Events",
+    "serviceCustom": "Individuelle Analyse"
   },
   "errorPage": {
     "kicker": "Fehler",
@@ -1302,5 +1316,467 @@
       }
     ],
     "cta": "Individuelle Server entdecken"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, Software und digitales Wachstum. Ab und zu.",
+    "subtitle": "Artikel des CORE829-Teams darüber, was wirklich funktioniert: Design, das konvertiert, Software, die hält, Automatisierungen, die Zeit sparen. Kein Spam, kein Füllmaterial.",
+    "whatTitle": "Das erwartet Sie",
+    "points": [
+      {
+        "t": "Eine Idee nach der anderen",
+        "d": "Jede Ausgabe geht von einem konkreten Problem aus und endet mit etwas, das Sie sofort anwenden können."
+      },
+      {
+        "t": "Vorher und nachher",
+        "d": "Design-Beispiele im Detail analysiert: was sich ändert, warum und wie es gemessen wird."
+      },
+      {
+        "t": "Blick hinter die Kulissen",
+        "d": "Methode, Werkzeuge und technische Entscheidungen, mit denen wir arbeiten, ohne unnötigen Fachjargon."
+      }
+    ],
+    "frequency": "Häufigkeit: höchstens zwei E-Mails pro Monat. Abmeldung jederzeit mit einem Klick.",
+    "formLabel": "Newsletter-Anmeldung",
+    "emailLabel": "Ihre E-Mail-Adresse",
+    "emailPlaceholder": "name@unternehmen.de",
+    "consent": "Ich bin damit einverstanden, den Newsletter der CORE829 SRL per E-Mail zu erhalten. Ich habe die <privacy>Datenschutzerklärung</privacy> gelesen: Meine Einwilligung kann ich jederzeit widerrufen.",
+    "submit": "Anmelden",
+    "submitting": "Wird gesendet…",
+    "successTitle": "Bitte prüfen Sie Ihr Postfach",
+    "successDesc": "Wir haben eine E-Mail an {email} gesendet. Klicken Sie darin auf die Schaltfläche, um Ihre Anmeldung zu bestätigen: Bis zur Bestätigung schreiben wir Ihnen nicht.",
+    "errorInvalid": "Bitte prüfen Sie die E-Mail-Adresse: Sie scheint ungültig zu sein.",
+    "errorRate": "Zu viele Versuche hintereinander. Bitte versuchen Sie es in einer Minute erneut.",
+    "errorConfig": "Der Dienst ist derzeit nicht verfügbar. Schreiben Sie uns an",
+    "errorGeneric": "Wir konnten die Anmeldung nicht abschließen. Versuchen Sie es erneut oder schreiben Sie uns an",
+    "confirmTitle": "Anmeldung bestätigen",
+    "confirmDesc": "Ein letzter Schritt: Bestätigen Sie, dass Sie den CORE829-Newsletter erhalten möchten.",
+    "confirmButton": "Anmeldung bestätigen",
+    "confirmDone": "Anmeldung bestätigt",
+    "confirmDoneDesc": "Vielen Dank! Sie erhalten die nächste Ausgabe. Bis dahin finden Sie hier die neuesten Artikel.",
+    "unsubTitle": "Möchten Sie sich abmelden?",
+    "unsubDesc": "Sie erhalten den CORE829-Newsletter dann nicht mehr. Sie können sich jederzeit wieder anmelden.",
+    "unsubButton": "Abmelden",
+    "unsubDone": "Sie sind abgemeldet",
+    "unsubDoneDesc": "Sie erhalten den Newsletter nicht mehr. Schade, dass Sie gehen: Wenn Sie uns den Grund mitteilen möchten, schreiben Sie uns gern.",
+    "invalidTitle": "Link ungültig oder abgelaufen",
+    "invalidDesc": "Der Link ist nicht mehr gültig (Bestätigungen gelten 7 Tage). Sie können sich auf der Newsletter-Seite erneut anmelden.",
+    "tryAgain": "Zurück zum Newsletter",
+    "goBlog": "Zum Blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Eine E-Mail pro Monat zu Design, Software und Wachstum.",
+    "postCtaTitle": "Hilfreich gefunden?",
+    "postCtaDesc": "Neue Artikel direkt in Ihr Postfach."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ideen, die funktionieren, gut erklärt.",
+    "subtitle": "Design, Software und digitales Wachstum: praxisnahe Artikel des CORE829-Teams mit Beispielen zum Ausprobieren.",
+    "searchLabel": "Artikel durchsuchen",
+    "searchPlaceholder": "Nach einem Thema suchen…",
+    "tagsLabel": "Nach Thema filtern",
+    "allTags": "Alle",
+    "results": "{count, plural, =0 {Keine Artikel} one {# Artikel} other {# Artikel}}",
+    "noResults": "Kein Artikel entspricht Ihrer Suche. Versuchen Sie einen anderen Begriff oder wählen Sie „Alle“.",
+    "clear": "Filter zurücksetzen",
+    "readMinutes": "{min} Min. Lesezeit",
+    "by": "von {author}",
+    "published": "Veröffentlicht am {date}",
+    "updated": "Aktualisiert am {date}",
+    "featured": "Empfohlen",
+    "readArticle": "Artikel lesen",
+    "toc": "In diesem Artikel",
+    "share": "Teilen",
+    "copyLink": "Link kopieren",
+    "copied": "Link kopiert",
+    "shareLinkedin": "Auf LinkedIn teilen",
+    "shareEmail": "Per E-Mail senden",
+    "shareNative": "Teilen…",
+    "anchorCopy": "Link zu diesem Abschnitt kopieren",
+    "related": "Weiterlesen",
+    "backToBlog": "Alle Artikel",
+    "englishNote": "Diese Artikel sind auf Englisch verfasst.",
+    "rss": "RSS-Feed",
+    "breadcrumb": "Brotkrümelnavigation",
+    "home": "Startseite",
+    "ctaTitle": "Möchten Sie eine Einschätzung zu Ihrer Website?",
+    "ctaDesc": "Wir sehen uns gemeinsam Ihre wichtigste Seite an und sagen Ihnen, was wir zuerst ändern würden.",
+    "ctaButton": "Sprechen wir darüber",
+    "examplesTitle": "Vorher-nachher-Beispiele ansehen",
+    "examplesButton": "Beispiele öffnen"
+  },
+  "examples": {
+    "kicker": "Design-Beispiele",
+    "title": "Vorher und nachher: Unterschied sehen, messen, ausprobieren.",
+    "subtitle": "Drei interaktive Beispiele vergleichen eine „klassische“ Website mit denselben Inhalten, so gestaltet, wie wir es tun. Keine erfundenen Zahlen: Die Messwerte werden live in Ihrem Browser erhoben.",
+    "disclaimer": "Die Beispiele sind von uns erstellte Mockups, die die häufigsten Fehler veranschaulichen: Es sind keine Websites echter Unternehmen, und sie stehen für keinen Wettbewerber.",
+    "caseOf": "Beispiel {n} von {total}",
+    "before": "Vorher",
+    "after": "Nachher",
+    "traditional": "Klassische Website",
+    "core829": "CORE829-Design",
+    "modeLabel": "Vergleichsmodus",
+    "modeSlider": "Schieberegler",
+    "modeSide": "Nebeneinander",
+    "deviceLabel": "Gerät",
+    "desktop": "Desktop",
+    "mobile": "Smartphone",
+    "sliderLabel": "Vorher-nachher-Vergleich: Griff verschieben",
+    "sliderHelp": "Ziehen Sie den Griff oder nutzen Sie die Pfeiltasten der Tastatur.",
+    "pinsTitle": "Warum es so gebaut ist",
+    "pinsHelp": "Tippen Sie auf die Zahlen im „Nachher“-Design, um die Gestaltungsentscheidung zu lesen.",
+    "pinLabel": "Gestaltungsentscheidung {n}: {title}",
+    "auditTitle": "Live gemessen",
+    "auditHelp": "Werte, direkt hier in Ihrem Browser aus dem Code der beiden Mockups ausgelesen. Referenzen: WCAG 2.2 und Apple-Richtlinien (Touch-Ziel).",
+    "metric": "Messwert",
+    "threshold": "Referenz",
+    "pass": "Erfüllt",
+    "fail": "Nicht erfüllt",
+    "mContrast": "Geringster Textkontrast",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Kleinstes Touch-Ziel",
+    "mTapRef": "≥ 44 px (Apple), mindestens 24 px (WCAG 2.5.8)",
+    "mFont": "Kleinster Text",
+    "mFontRef": "≥ 14 px empfohlen",
+    "mCta": "Konkurrierende Hauptaktionen im sichtbaren Bereich",
+    "mCtaRef": "1 (eine einzige Hauptaktion)",
+    "mFields": "Auszufüllende Felder",
+    "mFieldsRef": "Nur das Nötige (≤ 4)",
+    "mCols": "Datenspalten in der Tabelle",
+    "mColsRef": "Nur die wesentlichen (≤ 4)",
+    "testTitle": "Probieren Sie es selbst: ein Klicktest",
+    "testIntro": "Sie haben eine Aufgabe in zwei Versionen zu erledigen (in zufälliger Reihenfolge). Wir messen, wie lange es dauert und wie viele falsche Klicks Sie machen. Der Test bleibt auf Ihrem Gerät: Es wird nichts übertragen.",
+    "testTask": "Ihre Aufgabe",
+    "testStart": "Test starten",
+    "testAgain": "Test wiederholen",
+    "testStep": "Version {n} von 2: Klicken Sie so schnell wie möglich auf die richtige Schaltfläche.",
+    "testGo": "Los",
+    "testRunning": "Die Zeit läuft. Klicken Sie auf die richtige Schaltfläche.",
+    "testResultsTitle": "Ihr Ergebnis",
+    "testTime": "Zeit",
+    "testMisses": "Falsche Klicks",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Mit dem CORE829-Design waren Sie schneller ({a} s gegenüber {b} s) bei gleich vielen oder weniger Fehlern.",
+    "testVerdictSlower": "Diesmal sind die Zeiten anders ausgefallen ({a} s gegenüber {b} s): Ein einzelner Test ist keine Statistik, und die Aufgabe kannten Sie bereits. Wiederholen Sie ihn oder sehen Sie sich die Messwerte oben an.",
+    "testCaveat": "Ein einzelner Test ist keine Statistik: Auf Ihrer Website messen wir mit echten Menschen auf echten Geräten.",
+    "textAlt": "Beschreibung in Worten",
+    "ctaTitle": "Möchten Sie diesen Vergleich für Ihre eigene Website?",
+    "ctaDesc": "Wir analysieren Ihre wichtigste Seite und zeigen Ihnen mit Messwerten und einem Vorher-nachher, was sich ändern würde.",
+    "ctaButton": "Analyse anfragen",
+    "embedOpen": "Alle Beispiele öffnen",
+    "cases": {
+      "home": {
+        "title": "Startseite eines Dienstleistungsunternehmens",
+        "summary": "Dieselben Inhalte, zwei Designs: links eine „klassische“ Startseite mit den häufigsten Schwächen, rechts dieselbe Seite neu gestaltet.",
+        "goal": "Angebot anfragen",
+        "task": "Finden Sie die Schaltfläche zur Angebotsanfrage und klicken Sie darauf.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Ein kurzes Menü",
+            "d": "Vier Einträge statt acht: weniger Auswahl, schnellere Entscheidungen. Die Angebotsanfrage ist immer in Reichweite."
+          },
+          {
+            "id": "headline",
+            "t": "Eine Überschrift über den Kunden",
+            "d": "Sie sagt, was der Leser bekommt und wie schnell, nicht, wie lange es das Unternehmen schon gibt. Sehr hoher Kontrast, große Schrift."
+          },
+          {
+            "id": "cta",
+            "t": "Eine Hauptaktion",
+            "d": "Eine kräftige, große Schaltfläche; die Alternative ist ein Textlink. Bei zwei Möglichkeiten ist die richtige offensichtlich."
+          },
+          {
+            "id": "proof",
+            "t": "Belege statt Slogans",
+            "d": "Drei konkrete, überprüfbare Versprechen statt allgemeiner Floskeln. Jeder Block hat eine großzügige Touch-Fläche."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Startseite",
+              "Über uns",
+              "Geschichte",
+              "Leistungen",
+              "Branchen",
+              "Kunden",
+              "Aktuelles",
+              "Kontakt"
+            ],
+            "headline": "Für Unternehmen da seit 1998",
+            "sub": "Integrierte Lösungen für jeden Unternehmensbedarf, mit Professionalität und Leidenschaft",
+            "ctas": [
+              "Rufen Sie uns an",
+              "Katalog herunterladen",
+              "Newsletter abonnieren",
+              "Angebot anfragen",
+              "Mitgliederbereich"
+            ],
+            "news": "Aktuelle Neuigkeiten",
+            "items": [
+              "Neues Betriebszentrum!",
+              "Wir sind auf der Messe 2026",
+              "Frohe Feiertage"
+            ],
+            "follow": "Folgen Sie uns auf",
+            "slide": "Folie 1 von 5"
+          },
+          "after": {
+            "menu": [
+              "Leistungen",
+              "Referenzen",
+              "Methode",
+              "Kontakt"
+            ],
+            "navCta": "Angebot erhalten",
+            "kicker": "Digitale Dienstleistungen für Unternehmen",
+            "headline": "Ein klares Angebot, ohne Umschweife",
+            "sub": "Wir konzipieren und betreiben die digitalen Dienste Ihres Unternehmens. Sagen Sie uns, was Sie brauchen, und wir antworten schriftlich.",
+            "cta": "Angebot anfragen",
+            "secondary": "So arbeiten wir",
+            "proof": [
+              {
+                "t": "Schriftliches Angebot",
+                "d": "Klare Positionen, Zeitplan und Kosten vor dem Start."
+              },
+              {
+                "t": "Ein Ansprechpartner",
+                "d": "Eine Person, die Ihr Projekt kennt."
+              },
+              {
+                "t": "Keine versteckten Kosten",
+                "d": "Was Sie lesen, ist das, was Sie zahlen."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Beratungstermin buchen",
+        "summary": "Ein Buchungsformular ist die Stelle, an der die meisten Anfragen verloren gehen. Links ein klassisches, rechts dasselbe neu gestaltet.",
+        "goal": "Buchung bestätigen",
+        "task": "Füllen Sie die Buchung aus und klicken Sie auf die letzte Schaltfläche, um sie zu bestätigen.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Immer sichtbare Beschriftungen",
+            "d": "Der Feldname bleibt über dem Feld stehen, auch während Sie tippen. Im klassischen Formular verschwindet er, sobald Sie beginnen (es war ein grauer Platzhalter)."
+          },
+          {
+            "id": "chips",
+            "t": "Mit einem Tipp auswählen",
+            "d": "Datum und Uhrzeit sind große Schaltflächen statt Dropdown-Menüs zum Öffnen und Scrollen. Auf dem Smartphone funktioniert es mit dem Daumen."
+          },
+          {
+            "id": "button",
+            "t": "Eine Schaltfläche, die man sieht",
+            "d": "Mindestens 48 px hoch, mit einem Text, der sagt, was passiert („Buchung bestätigen“) statt „Senden“."
+          },
+          {
+            "id": "reassure",
+            "t": "Was danach passiert",
+            "d": "Eine Zeile, die die Unsicherheit nimmt: Eine Bestätigung kommt sofort, und die Buchung lässt sich ändern oder stornieren."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "TERMINANFRAGE",
+            "intro": "Bitte füllen Sie alle Felder sorgfältig aus. Mit * markierte Felder sind gesetzlich vorgeschrieben.",
+            "fields": [
+              "Vorname *",
+              "Nachname *",
+              "Adresse *",
+              "PLZ *",
+              "Ort *",
+              "Provinz *",
+              "Telefon *",
+              "E-Mail *",
+              "E-Mail bestätigen *",
+              "Unternehmen",
+              "USt-IdNr.",
+              "Anmerkungen"
+            ],
+            "privacy": "Ich erkläre, die Information gemäß EU-Verordnung 2016/679 gelesen zu haben",
+            "submit": "Senden",
+            "legal": "Die Daten werden nach geltenden Vorschriften verarbeitet."
+          },
+          "after": {
+            "title": "Beratungstermin buchen",
+            "steps": [
+              "Auswählen",
+              "Ihre Angaben",
+              "Bestätigen"
+            ],
+            "dayLabel": "Tag",
+            "days": [
+              "Mo 8",
+              "Di 9",
+              "Mi 10",
+              "Do 11"
+            ],
+            "timeLabel": "Uhrzeit",
+            "times": [
+              "9:30 Uhr",
+              "11:00 Uhr",
+              "15:00 Uhr"
+            ],
+            "nameLabel": "Name",
+            "emailLabel": "E-Mail",
+            "consent": "Ich bin damit einverstanden, zu dieser Anfrage kontaktiert zu werden",
+            "submit": "Buchung bestätigen",
+            "reassure": "Sie erhalten sofort eine Bestätigungs-E-Mail mit einem Link zum Ändern oder Stornieren."
+          }
+        }
+      },
+      "dash": {
+        "title": "Kundenbereich: Ihre Projekte im Blick",
+        "summary": "Ein Dashboard soll in wenigen Sekunden die Frage „Wo stehen wir?“ beantworten. Links eine klassische Tabelle, rechts dieselben Informationen neu gestaltet.",
+        "goal": "Lieferung freigeben",
+        "task": "Finden Sie das Projekt, das auf Freigabe wartet, und klicken Sie auf die Schaltfläche zur Freigabe.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Zuerst die Antwort",
+            "d": "Drei Zahlen ganz oben beantworten sofort „Wo stehen wir?“. Die Details bleiben darunter verfügbar, statt die Antwort zu ersetzen."
+          },
+          {
+            "id": "status",
+            "t": "Lesbare Status",
+            "d": "Ein Label mit Text und Farbe (nie nur Farbe) statt Kürzel und Zellen, die man entziffern muss."
+          },
+          {
+            "id": "action",
+            "t": "Die Aktion dort, wo man sie braucht",
+            "d": "„Lieferung freigeben“ erscheint direkt beim Projekt, das sie braucht, groß und mit eindeutigem Text."
+          },
+          {
+            "id": "density",
+            "t": "Weniger Spalten, mehr Platz",
+            "d": "Aus neun Spalten werden die drei, auf die es wirklich ankommt; der Rest öffnet sich bei Bedarf. Der Text wird nie kleiner als 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektliste",
+            "tabs": [
+              "Alle",
+              "Aktiv",
+              "Abgeschlossen",
+              "Archiv"
+            ],
+            "cols": [
+              "ID",
+              "Kunde",
+              "Ref.",
+              "Status",
+              "Beginn",
+              "Ende",
+              "Std.",
+              "Kosten",
+              "Akt."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi GmbH",
+                "A-12",
+                "IN BEARB.",
+                "03.11.",
+                "20.12.",
+                "42",
+                "3.360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi AG",
+                "B-07",
+                "PRÜF.",
+                "10.11.",
+                "15.12.",
+                "18",
+                "1.440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "GELIEF.",
+                "01.10.",
+                "30.11.",
+                "66",
+                "5.280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi GmbH",
+                "C-02",
+                "IN BEARB.",
+                "15.11.",
+                "31.01.",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli GmbH",
+                "A-15",
+                "PAUSE",
+                "20.10.",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hallo, Marco",
+            "sub": "So stehen Ihre Projekte.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktive Projekte"
+              },
+              {
+                "n": "1",
+                "l": "Wartet auf Sie"
+              },
+              {
+                "n": "15. Dez.",
+                "l": "Nächster Termin"
+              }
+            ],
+            "listTitle": "Ihre Projekte",
+            "items": [
+              {
+                "t": "Präsentations-Website",
+                "s": "In Bearbeitung",
+                "k": "progress"
+              },
+              {
+                "t": "Buchungs-App",
+                "s": "Zur Freigabe",
+                "k": "review"
+              },
+              {
+                "t": "Newsletter-Kampagne",
+                "s": "Geliefert",
+                "k": "done"
+              }
+            ],
+            "approve": "Lieferung freigeben",
+            "details": "Details"
+          }
+        }
+      }
+    }
   }
 }

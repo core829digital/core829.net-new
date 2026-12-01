@@ -25,7 +25,10 @@
     "pricing": "Hinnat",
     "informazioni": "Tietoa",
     "clientArea": "Asiakasalue",
-    "internalArea": "Varattu alue"
+    "internalArea": "Varattu alue",
+    "resources": "Resurssit",
+    "examples": "Designesimerkit",
+    "newsletter": "Uutiskirje"
   },
   "hero": {
     "badge": "Uutuus: Räätälöidyt palvelimet Intel- ja NVIDIA-kumppaneilla",
@@ -403,53 +406,61 @@
     "back": "Back to home"
   },
   "privacy": {
-    "title": "Tietosuojakäytäntö",
-    "updated": "Last updated: {date}",
-    "intro": "Tämä tietosuojakäytäntö selittää, miten CORE829 SRL kerää, käyttää ja suojaa henkilötietoja täysin GDPR:n (EU:n asetus 2016/679) ja henkilötietojen suojaa koskevan Romanian lain nro 190/2018 mukaisesti. Käytäntö koskee core829.net-verkkosivustoa ja kaikkia CORE829 SRL:n tarjoamia palveluita.",
+    "title": "Tietosuojaseloste",
+    "updated": "Päivitetty viimeksi: {date}",
+    "intro": "Tässä tietosuojaselosteessa kerrotaan, miten CORE829 SRL kerää, käyttää ja suojaa henkilötietoja, kun käytät verkkosivustoa core829.net, täysin yleisen tietosuoja-asetuksen (GDPR, asetus (EU) 2016/679) ja Romanian lain nro 190/2018 mukaisesti. Seloste koskee myös sivustolta linkitettyjä palveluita: varausjärjestelmää osoitteessa bookings.core829.net ja asiakasportaalia osoitteessa portal.core829.net.",
     "sections": [
       {
         "title": "1. Rekisterinpitäjä",
-        "body": "CORE829 SRL (rekisteröity osoite: Str. Mihai Eminescu, 10, Roman, Romania; kaupparekisterinumero: J2026029428009; CUI/CIF: 54616345) on tämän verkkosivuston ja sen palveluiden kautta käsiteltyjen henkilötietojen rekisterinpitäjä GDPR:n 4 artiklan 7 kohdan mukaisesti.\nVoit ottaa yhteyttä rekisterinpitäjään sähköpostitse osoitteeseen hello@core829.net tai puhelimitse numeroon +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, jonka rekisteröity toimipaikka on Str. Mihai Eminescu, 10, Roman, Romania, kaupparekisterinumero J2026029428009, CUI/CIF 54616345, on tämän verkkosivuston ja sen palveluiden kautta käsiteltävien henkilötietojen rekisterinpitäjä GDPR:n 4 artiklan 7 kohdan mukaisesti.\nRekisterinpitäjään voi ottaa yhteyttä sähköpostitse osoitteessa hello@core829.net tai puhelimitse numeroon +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Keräämämme tiedot",
-        "body": "Keräämme vain alla kuvattujen tarkoitusten kannalta välttämättömät tiedot:\n- tiedot, jotka annat vapaaehtoisesti yhteydenotto-, tarjouspyyntö- ja konsultaatiolomakkeilla: nimi, sähköpostiosoite, yritys, kiinnostava palvelu, arvioitu budjetti ja viestisi sisältö;\n- sopimussuhteen yhteydessä annetut tiedot: laskutustiedot, laskutusosoite, arvonlisäverotunnus, yhteystiedot;\n- automaattisesti kerätyt vähimmäistekniset tiedot: IP-osoite, selaimen tyyppi ja versio, laitteen tyyppi, vieraillut sivut ja aikaleimat, joita käytetään yksinomaan sivuston turvallisuuteen ja moitteettomaan toimintaan."
+        "body": "Keräämme vain ne tiedot, jotka ovat ehdottoman välttämättömiä jäljempänä kuvattuihin tarkoituksiin:\n- yhteydenotto-, tarjous- ja konsultointilomakkeet: nimi, sähköpostiosoite, yritys, kiinnostuksen kohteena oleva palvelu (mukaan lukien ”räätälöity analyysi” -vaihtoehto), suuntaa-antava budjetti, viestisi sisältö ja käyttämäsi sivun kieli;\n- uutiskirje: sähköpostiosoite, kieli, sivu tai lohko, jossa tilasit uutiskirjeen, sekä vahvistuksen päivämäärä;\n- osoitteessa bookings.core829.net tehdyt varaukset: nimi, sähköpostiosoite, valittu aika, aikavyöhyke ja mahdolliset lisäämäsi huomautukset;\n- sopimussuhde: laskutustiedot, laskutusosoite, ALV-tunnus, yhteystiedot;\n- verkkopalveluntarjoajamme automaattisesti keräämät vähäiset tekniset tiedot: IP-osoite, selaimen tyyppi ja versio, laitetyyppi, vieraillut sivut ja aikaleimat, joita käytetään vain tietoturvaan ja sivuston moitteettomaan toimintaan;\n- tilastot, vain jos hyväksyt analytiikkaevästeet: Google Analyticsin kautta kerätyt käyttötiedot ja hallintajärjestelmämme anonyymit päivittäiset sivunkatselulaskurit, jotka eivät sisällä IP-osoitetta eikä kävijän tunnistetta.\nSivuston vuorovaikutteiset suunnitteluesimerkit toimivat kokonaan selaimessasi: mittauksia ja napsautustestiä ei lähetetä meille."
       },
       {
         "title": "3. Käsittelyn tarkoitukset",
-        "body": "Henkilötietojasi käsitellään seuraaviin tarkoituksiin:\n- yhteydenotto- ja tarjouspyyntöihin vastaaminen ja sopimusta edeltävän suhteen hoitaminen;\n- pyydettyjen palveluiden (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid) tarjoaminen ja hallinnointi;\n- laskutus, kirjanpito ja lakisääteisten velvoitteiden täyttäminen;\n- verkkosivuston ja palveluiden turvallisuus ja parantaminen;\n- kaupallisten viestien lähettäminen vain, jos olet antanut nimenomaisen suostumuksesi.\nEmme koskaan myy tai vuokraa henkilötietojasi kolmansille osapuolille."
+        "body": "Henkilötietojasi käsitellään seuraaviin tarkoituksiin:\n- yhteydenotto- ja tarjouspyyntöihin vastaaminen sekä sopimusta edeltävän suhteen hoitaminen;\n- pyytämiesi palveluiden tuottaminen ja hallinnointi (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, valokuvaus ja videointi tapahtumiin);\n- uutiskirjeen lähettäminen vain niille, jotka ovat tilanneet sen ja vahvistaneet osoitteensa;\n- varausten hallinta sekä vahvistus- ja muistutussähköpostien lähettäminen;\n- laskutus, kirjanpito ja lakisääteisten velvoitteiden noudattaminen;\n- sivuston turvallisuus sekä, vain suostumuksellasi, sen mittaaminen ja parantaminen.\nEmme koskaan myy henkilötietojasi emmekä luovuta niitä kolmansille osapuolille näiden omiin tarkoituksiin."
       },
       {
-        "title": "4. Oikeusperusta",
-        "body": "Henkilötietojen käsittely perustuu seuraaviin oikeusperusteisiin:\n- suostumus, jonka annat lomakkeen lähettämisen tai viestien tilaamisen yhteydessä (GDPR:n 6 artiklan 1 kohdan a alakohta);\n- sopimuksen täytäntöönpano tai pyynnöstäsi toteutetut sopimusta edeltävät toimenpiteet (GDPR:n 6 artiklan 1 kohdan b alakohta);\n- rekisterinpitäjään kohdistuvan lakisääteisen velvoitteen noudattaminen (GDPR:n 6 artiklan 1 kohdan c alakohta), esimerkiksi kirjanpito- ja vero-velvoitteet;\n- rekisterinpitäjän oikeutettu etu vastata liiketoimintapyyntöihin ja varmistaa verkkosivuston turvallisuus (GDPR:n 6 artiklan 1 kohdan f alakohta)."
+        "title": "4. Käsittelyn oikeusperuste",
+        "body": "Käsittely perustuu seuraaviin oikeusperusteisiin:\n- suostumuksesi: kun tilaat uutiskirjeen (kaksivaiheinen vahvistus: käsittelemme osoitettasi vasta, kun olet vahvistanut sen lähettämämme linkin kautta) ja kun hyväksyt analytiikkaevästeet (GDPR:n 6 artiklan 1 kohdan a alakohta);\n- sopimuksen täytäntöönpano tai pyynnöstäsi toteutettavat sopimusta edeltävät toimenpiteet, mukaan lukien pyyntöihisi vastaaminen ja varausten hallinta (GDPR:n 6 artiklan 1 kohdan b alakohta);\n- lakisääteisen velvoitteen noudattaminen, kuten kirjanpito- ja verosäännökset (GDPR:n 6 artiklan 1 kohdan c alakohta);\n- rekisterinpitäjän oikeutettu etu vastata liiketoimintaa koskeviin pyyntöihin ja pitää sivusto turvallisena (GDPR:n 6 artiklan 1 kohdan f alakohta)."
       },
       {
-        "title": "5. Vastaanottajat ja käsittelijät",
-        "body": "Henkilötietojasi voidaan luovuttaa vain tarvittaessa ja vain vähimmäislaajuudessa:\n- hosting-, sähköposti- ja viestintäpalveluiden tarjoajille;\n- maksu- ja laskutuspalveluiden tarjoajille;\n- ammattilaisille (lakiasioiden, kirjanpidon asiantuntijoille), joita sitoo salassapitovelvollisuus;\n- toimivaltaisille viranomaisille, jos laki sitä edellyttää.\nKaikki henkilötietojen käsittelijät ovat sitoutuneet tietojenkäsittelysopimuksiin (DPA) ja voivat käsitellä tietoja vain dokumentoitujen ohjeidemme mukaisesti."
+        "title": "5. Uutiskirje",
+        "body": "Saat uutiskirjeen vain, jos syötät osoitteesi tilauslomakkeeseen ja vahvistat sen napsauttamalla lähettämämme sähköpostin painiketta. Ilman vahvistusta et ole tilaaja, eikä osoitettasi tallenneta tilaajaluetteloon.\nJokainen uutiskirje sisältää linkin, jolla tilauksen voi perua yhdellä napsautuksella; voit myös kirjoittaa osoitteeseen hello@core829.net. Tilauksen perumisen jälkeen säilytämme osoitteesi perutuksi merkittynä vain varmistaaksemme, ettemme ota sinuun yhteyttä uudelleen.\nTilaajia hallinnoidaan sähköpostipalveluntarjoajamme Resendin kautta, ja luettelon kopio säilytetään hallintajärjestelmässämme."
       },
       {
-        "title": "6. Kansainväliset siirrot",
-        "body": "Emme siirrä henkilötietojasi Euroopan talousalueen (ETA) ulkopuolelle. Jos kolmannen osapuolen palveluntarjoajat käsittelevät tietoja puolestamme, heitä sitovat asianmukaiset tietojenkäsittelysopimukset, ja ETA:n ulkopuolisten siirtojen osalta sovelletaan GDPR:n V luvun mukaisia asianmukaisia suojatoimia."
+        "title": "6. Evästeet ja analytiikka",
+        "body": "Sivusto käyttää Google Consent Modea: kunnes teet valinnan, analytiikka- ja markkinointitallennus on estetty eikä analytiikkaevästettä aseteta. Voit hyväksyä, hylätä tai mukauttaa valintasi evästebannerissa. Mittaamme käyntejä Google Analyticsin kautta ja laskemme katsotut sivut hallintajärjestelmässämme vain, jos olet antanut suostumuksesi analytiikkaan.\nJoillakin sivuilla on Trustpilotin arvostelu-widget, kolmannen osapuolen palvelu, joka voi käsitellä teknisiä tietoja, kuten IP-osoitettasi, oman tietosuojaselosteensa mukaisesti. Kunkin evästeen tiedot ovat evästekäytännössämme."
       },
       {
-        "title": "7. Tietojen säilytys",
-        "body": "Lomakkeiden kautta kerättyjä henkilötietoja säilytetään vain niin kauan kuin on tarpeen pyyntöihin vastaamiseksi ja mahdollisen sopimussuhteen hoitamiseksi, eikä missään tapauksessa lain edellyttämää pidempään.\nKirjanpito- ja verotustietoja säilytetään sovellettavan lain edellyttämän ajan. Säilytysajan päätyttyä tiedot poistetaan tai anonymisoidaan turvallisesti."
+        "title": "7. Vastaanottajat ja henkilötietojen käsittelijät",
+        "body": "Henkilötietojasi voidaan luovuttaa vain tarpeen mukaan ja mahdollisimman vähäisessä määrin seuraaville:\n- infrastruktuuri- ja ohjelmistotoimittajamme: Vercel (sivuston verkkopalvelu), Convex (hallintajärjestelmämme ja asiakasportaalin tietokanta), Resend (tapahtuma- ja uutiskirjesähköpostit), Google (analytiikka, vain suostumuksellasi) ja Trustpilot (arvostelu-widget);\n- sisäiset ilmoitus- ja asiakkuudenhallintajärjestelmämme, joita käytetään pyyntöjesi käsittelyyn;\n- maksu- ja laskutuspalveluiden tarjoajat;\n- ammatilliseen salassapitovelvollisuuteen sidotut ammatilliset neuvonantajat (oikeudelliset, kirjanpito);\n- toimivaltaiset viranomaiset, kun laki sitä vaatii.\nKaikki henkilötietojen käsittelijät on sidottu henkilötietojen käsittelyä koskevilla sopimuksilla (DPA), ja ne saavat käsitellä tietoja vain dokumentoitujen ohjeidemme mukaisesti."
       },
       {
-        "title": "8. Oikeutesi",
-        "body": "Sinulla on GDPR:n mukaan oikeus:\n- saada pääsy henkilötietoihisi (15 artikla);\n- oikaista virheelliset tiedot (16 artikla);\n- poistaa tietosi (17 artikla);\n- rajoittaa käsittelyä (18 artikla);\n- tietojen siirtämiseen järjestelmästä toiseen (20 artikla);\n- vastustaa käsittelyä (21 artikla);\n- peruuttaa suostumuksesi milloin tahansa vaikuttamatta ennen peruutusta suostumukseen perustuneen käsittelyn lainmukaisuuteen.\nVoit käyttää oikeuksiasi kirjoittamalla osoitteeseen hello@core829.net. Vastaamme 30 päivän kuluessa."
+        "title": "8. Siirrot kolmansiin maihin",
+        "body": "Jotkin palveluntarjoajistamme ovat sijoittautuneet Euroopan talousalueen ulkopuolelle tai käyttävät sen ulkopuolista infrastruktuuria, erityisesti Yhdysvalloissa. Näissä tapauksissa siirto tapahtuu vain Euroopan komission tietosuojan tason riittävyyttä koskevan päätöksen (kuten EU-US Data Privacy Framework) tai GDPR:n V luvun mukaisten vakiosopimuslausekkeiden (Standard Contractual Clauses) perusteella sekä tarvittaessa asianmukaisin lisätakein."
       },
       {
-        "title": "9. Tietoturva",
-        "body": "Toteutamme asianmukaiset tekniset ja organisatoriset toimenpiteet henkilötietojesi suojaamiseksi luvattomalta käytöltä, muuttamiselta, luovuttamiselta tai tuhoamiselta GDPR:n 32 artiklan mukaisesti. Näihin toimenpiteisiin kuuluvat suojattu viestintä (HTTPS), käyttöoikeuksien valvonta ja tietoturvakäytäntöjemme säännöllinen tarkistaminen."
+        "title": "9. Tietojen säilytys",
+        "body": "Lomakkeiden kautta lähetettyjä pyyntöjä säilytetään niin kauan kuin on tarpeen vastaamiseen ja mahdollisen niistä syntyvän sopimuksen hallinnointiin, ja joka tapauksessa enintään 24 kuukautta viimeisen yhteydenoton jälkeen, ellei laki edellytä pidempää säilytysaikaa tai oikeuden puolustaminen sitä vaadi.\nUutiskirjeen tietoja säilytetään, kunnes perut tilauksen; edellä kuvattua peruutusmerkintää säilytetään, jotta et saisi enää viestejä. Varaustietoja säilytetään niin kauan kuin tapaaminen ja sen aiheuttamat jatkotoimet edellyttävät.\nKirjanpito- ja verotustietoja säilytetään lain edellyttämät ajanjaksot. Säilytysajan päätyttyä tiedot poistetaan turvallisesti tai anonymisoidaan."
       },
       {
-        "title": "10. Käytännön muutokset",
-        "body": "Tätä tietosuojakäytäntöä voidaan päivittää ajoittain. Muutokset julkaistaan tällä sivulla päivitettynä päivämääränä. Suosittelemme käymään tämän sivun ajoittain läpi."
+        "title": "10. Oikeutesi",
+        "body": "GDPR:n nojalla sinulla on oikeus:\n- saada pääsy henkilötietoihisi (15 artikla);\n- oikaista virheelliset tiedot (16 artikla);\n- saada tietosi poistetuksi (17 artikla);\n- rajoittaa käsittelyä (18 artikla);\n- siirtää tiedot järjestelmästä toiseen (20 artikla);\n- vastustaa käsittelyä (21 artikla);\n- peruuttaa suostumuksesi milloin tahansa niin, että peruuttaminen ei vaikuta suostumukseen perustuvan käsittelyn lainmukaisuuteen ennen peruuttamista; voit muuttaa evästevalintojasi evästebannerissa ja perua uutiskirjeen tilauksen jokaisessa sähköpostissa olevalla linkillä.\nVoit käyttää näitä oikeuksia kirjoittamalla osoitteeseen hello@core829.net. Vastaamme 30 päivän kuluessa."
       },
       {
-        "title": "11. Valitukset",
-        "body": "Jos katsot, että henkilötietojesi käsittely loukkaa GDPR:ää, sinulla on oikeus tehdä valitus Romanian kansalliselle henkilötietojen käsittelyn valvontaviranomaiselle (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Romania, tai asuinpaikkasi valvontaviranomaiselle."
+        "title": "11. Tietoturva",
+        "body": "Toteutamme asianmukaiset tekniset ja organisatoriset toimenpiteet henkilötietojesi suojaamiseksi luvattomalta pääsyltä, muuttamiselta, luovuttamiselta tai tuhoamiselta GDPR:n 32 artiklan mukaisesti. Toimenpiteisiin kuuluvat salattu tietoliikenne (HTTPS), verkkosivuston ja hallintajärjestelmämme välinen digitaalisesti allekirjoitettu viestintä, valtuutetulle henkilöstölle rajatut pääsynhallinnat sekä tietoturvakäytäntöjemme määräaikaiset tarkastukset."
+      },
+      {
+        "title": "12. Tämän selosteen muutokset",
+        "body": "Tätä tietosuojaselostetta voidaan päivittää ajoittain. Kaikki muutokset julkaistaan tällä sivulla päivityspäivämäärän kanssa. Kehotamme tarkistamaan tämän sivun säännöllisesti."
+      },
+      {
+        "title": "13. Valitukset",
+        "body": "Jos katsot, että henkilötietojesi käsittely rikkoo GDPR:ää, sinulla on oikeus tehdä valitus Romanian kansalliselle henkilötietojen käsittelyn valvontaviranomaiselle (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Romania, tai asuinpaikkasi valvontaviranomaiselle."
       }
     ]
   },
@@ -958,7 +969,10 @@
     "errorDesc": "Yritä uudelleen tai kirjoita suoraan osoitteeseen hello@core829.net.",
     "errorMailCta": "Lähetä meille sähköpostia",
     "validationRequired": "Tämä kenttä on pakollinen",
-    "validationEmail": "Anna kelvollinen sähköpostiosoite"
+    "validationEmail": "Anna kelvollinen sähköpostiosoite",
+    "serviceAi": "Tekoäly yrityksille",
+    "serviceEvents": "Valokuvaus ja video tapahtumiin",
+    "serviceCustom": "Räätälöity analyysi"
   },
   "errorPage": {
     "kicker": "Virhe",
@@ -989,5 +1003,467 @@
         "d": "Kuvattu omassa studiossamme"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Uutiskirje",
+    "title": "Design, ohjelmistot ja digitaalinen kasvu. Silloin tällöin.",
+    "subtitle": "CORE829-tiimin kirjoittamia artikkeleita siitä, mikä oikeasti toimii: designista, joka konvertoi, ohjelmistoista, jotka kestävät, ja automaatioista, jotka säästävät aikaa. Ei roskapostia, ei täytettä.",
+    "whatTitle": "Mitä saat",
+    "points": [
+      {
+        "t": "Yksi ajatus kerrallaan",
+        "d": "Jokainen numero lähtee konkreettisesta ongelmasta ja päättyy johonkin, minkä voit ottaa heti käyttöön."
+      },
+      {
+        "t": "Ennen ja jälkeen",
+        "d": "Yksityiskohtaisesti analysoituja designesimerkkejä: mikä muuttuu, miksi ja miten se mitataan."
+      },
+      {
+        "t": "Kulissien takana",
+        "d": "Menetelmät, työkalut ja tekniset valinnat, joilla työskentelemme, ilman turhaa jargonia."
+      }
+    ],
+    "frequency": "Tiheys: enintään kaksi viestiä kuukaudessa. Peruutus yhdellä napsautuksella milloin tahansa.",
+    "formLabel": "Uutiskirjeen tilaus",
+    "emailLabel": "Sähköpostiosoitteesi",
+    "emailPlaceholder": "nimi@yritys.fi",
+    "consent": "Hyväksyn CORE829 SRL:n uutiskirjeen vastaanottamisen sähköpostitse. Olen lukenut <privacy>tietosuojaselosteen</privacy>: voin peruuttaa suostumukseni milloin tahansa.",
+    "submit": "Tilaa",
+    "submitting": "Lähetetään…",
+    "successTitle": "Tarkista sähköpostisi",
+    "successDesc": "Lähetimme viestin osoitteeseen {email}. Vahvista tilauksesi napsauttamalla viestin painiketta: ennen vahvistusta emme lähetä sinulle mitään.",
+    "errorInvalid": "Tarkista sähköpostiosoite: se ei näytä kelvolliselta.",
+    "errorRate": "Liian monta yritystä peräkkäin. Yritä uudelleen minuutin kuluttua.",
+    "errorConfig": "Palvelu ei ole tällä hetkellä käytettävissä. Kirjoita meille osoitteeseen",
+    "errorGeneric": "Tilauksen viimeistely ei onnistunut. Yritä uudelleen tai kirjoita meille osoitteeseen",
+    "confirmTitle": "Vahvista tilauksesi",
+    "confirmDesc": "Vielä yksi vaihe: vahvista, että haluat vastaanottaa CORE829-uutiskirjeen.",
+    "confirmButton": "Vahvista tilaus",
+    "confirmDone": "Tilaus vahvistettu",
+    "confirmDoneDesc": "Kiitos! Saat seuraavan numeron. Tutustu sillä välin uusimpiin artikkeleihin.",
+    "unsubTitle": "Haluatko peruuttaa tilauksen?",
+    "unsubDesc": "Et enää saa CORE829-uutiskirjettä. Voit tilata sen uudelleen milloin tahansa.",
+    "unsubButton": "Peruuta tilaukseni",
+    "unsubDone": "Tilaus on peruutettu",
+    "unsubDoneDesc": "Et enää saa uutiskirjettä. Harmi nähdä sinun lähtevän: jos haluat kertoa syyn, kirjoita meille.",
+    "invalidTitle": "Linkki on virheellinen tai vanhentunut",
+    "invalidDesc": "Linkki ei ole enää voimassa (vahvistuslinkit ovat voimassa 7 päivää). Voit tilata uutiskirjeen uudelleen uutiskirjesivulta.",
+    "tryAgain": "Takaisin uutiskirjeeseen",
+    "goBlog": "Lue blogia",
+    "footerTitle": "Uutiskirje",
+    "footerDesc": "Yksi viesti kuukaudessa designista, ohjelmistoista ja kasvusta.",
+    "postCtaTitle": "Oliko tästä hyötyä?",
+    "postCtaDesc": "Saat uudet artikkelit suoraan sähköpostiisi."
+  },
+  "blog": {
+    "kicker": "Blogi",
+    "title": "Toimivat ideat, hyvin selitettynä.",
+    "subtitle": "Design, ohjelmistot ja digitaalinen kasvu: CORE829-tiimin kirjoittamia käytännönläheisiä artikkeleita, joiden esimerkkejä voit kokeilla itse.",
+    "searchLabel": "Hae artikkeleista",
+    "searchPlaceholder": "Hae aihetta…",
+    "tagsLabel": "Suodata aiheen mukaan",
+    "allTags": "Kaikki",
+    "results": "{count, plural, =0 {Ei artikkeleita} one {# artikkeli} other {# artikkelia}}",
+    "noResults": "Hakuasi vastaavia artikkeleita ei löytynyt. Kokeile toista hakusanaa tai valitse ”Kaikki”.",
+    "clear": "Poista suodattimet",
+    "readMinutes": "Lukuaika {min} min",
+    "by": "kirjoittanut {author}",
+    "published": "Julkaistu {date}",
+    "updated": "Päivitetty {date}",
+    "featured": "Nostettu esiin",
+    "readArticle": "Lue artikkeli",
+    "toc": "Tässä artikkelissa",
+    "share": "Jaa",
+    "copyLink": "Kopioi linkki",
+    "copied": "Linkki kopioitu",
+    "shareLinkedin": "Jaa LinkedInissä",
+    "shareEmail": "Lähetä sähköpostilla",
+    "shareNative": "Jaa…",
+    "anchorCopy": "Kopioi linkki tähän osioon",
+    "related": "Lue lisää",
+    "backToBlog": "Kaikki artikkelit",
+    "englishNote": "Nämä artikkelit on kirjoitettu englanniksi.",
+    "rss": "RSS-syöte",
+    "breadcrumb": "Polku",
+    "home": "Etusivu",
+    "ctaTitle": "Haluatko näkemyksen omasta verkkosivustostasi?",
+    "ctaDesc": "Käymme yhdessä läpi tärkeimmän sivusi ja kerromme, mitä muuttaisimme ensimmäisenä.",
+    "ctaButton": "Keskustellaan",
+    "examplesTitle": "Katso ennen/jälkeen-esimerkit",
+    "examplesButton": "Avaa esimerkit"
+  },
+  "examples": {
+    "kicker": "Designesimerkit",
+    "title": "Ennen ja jälkeen: näe ero, mittaa se, kokeile itse.",
+    "subtitle": "Kolme interaktiivista esimerkkiä vertaa ”perinteistä” verkkosivustoa samaan sisältöön, joka on suunniteltu tavallamme. Ei keksittyjä lukuja: mittaukset tehdään livenä selaimessasi.",
+    "disclaimer": "Esimerkit ovat itse tekemiämme havainnollistavia malleja yleisimmistä virheistä: ne eivät ole oikeiden yritysten sivustoja eivätkä edusta mitään kilpailijaa.",
+    "caseOf": "Esimerkki {n}/{total}",
+    "before": "Ennen",
+    "after": "Jälkeen",
+    "traditional": "Perinteinen sivusto",
+    "core829": "CORE829-design",
+    "modeLabel": "Vertailutila",
+    "modeSlider": "Liukusäädin",
+    "modeSide": "Vierekkäin",
+    "deviceLabel": "Laite",
+    "desktop": "Tietokone",
+    "mobile": "Puhelin",
+    "sliderLabel": "Ennen/jälkeen-vertailu: siirrä kahvaa",
+    "sliderHelp": "Vedä kahvaa tai käytä näppäimistön nuolinäppäimiä.",
+    "pinsTitle": "Miksi se on tehty näin",
+    "pinsHelp": "Napauta ”Jälkeen”-designin numeroita nähdäksesi suunnitteluratkaisun perustelun.",
+    "pinLabel": "Suunnitteluratkaisu {n}: {title}",
+    "auditTitle": "Mitattu livenä",
+    "auditHelp": "Arvot luetaan kahden mallin koodista tässä selaimessasi. Viitteet: WCAG 2.2 ja Applen ohjeet (kosketusalue).",
+    "metric": "Mittari",
+    "threshold": "Viitearvo",
+    "pass": "Täyttää",
+    "fail": "Ei täytä",
+    "mContrast": "Heikoin tekstikontrasti",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Pienin kosketusalue",
+    "mTapRef": "≥ 44 px (Apple), vähintään 24 px (WCAG 2.5.8)",
+    "mFont": "Pienin teksti",
+    "mFontRef": "≥ 14 px suositeltu",
+    "mCta": "Kilpailevat päätoiminnot sivun yläosassa",
+    "mCtaRef": "1 (yksi päätoiminto)",
+    "mFields": "Täytettävät kentät",
+    "mFieldsRef": "Vain välttämättömät (≤ 4)",
+    "mCols": "Taulukon tietosarakkeet",
+    "mColsRef": "Vain olennaiset (≤ 4)",
+    "testTitle": "Kokeile itse: napsautustesti",
+    "testIntro": "Sinulla on yksi tehtävä kahdella versiolla (satunnaisessa järjestyksessä). Mittaamme, kuinka kauan se kestää ja kuinka monta väärää napsautusta teet. Testi pysyy laitteellasi: mitään ei lähetetä minnekään.",
+    "testTask": "Tehtäväsi",
+    "testStart": "Aloita testi",
+    "testAgain": "Tee testi uudelleen",
+    "testStep": "Versio {n}/2: napsauta oikeaa painiketta mahdollisimman nopeasti.",
+    "testGo": "Aloita",
+    "testRunning": "Ajastin käy. Napsauta oikeaa painiketta.",
+    "testResultsTitle": "Tuloksesi",
+    "testTime": "Aika",
+    "testMisses": "Väärät napsautukset",
+    "seconds": "{s} s",
+    "testVerdictFaster": "CORE829-designilla olit nopeampi ({a} s vs. {b} s) ja teit yhtä paljon tai vähemmän virheitä.",
+    "testVerdictSlower": "Tällä kertaa ajat menivät toisin ({a} s vs. {b} s): yksi testi ei ole tilasto, ja tehtävä oli sinulle jo tuttu. Tee testi uudelleen tai katso yllä olevat mittaukset.",
+    "testCaveat": "Yksi testi ei ole tilasto: sivustollasi mittaamme oikeilla ihmisillä ja oikeilla laitteilla.",
+    "textAlt": "Kuvaus sanoin",
+    "ctaTitle": "Haluatko tämän vertailun omalle sivustollesi?",
+    "ctaDesc": "Analysoimme tärkeimmän sivusi ja näytämme mittauksin sekä ennen/jälkeen-vertailulla, mikä muuttuisi.",
+    "ctaButton": "Pyydä analyysi",
+    "embedOpen": "Avaa kaikki esimerkit",
+    "cases": {
+      "home": {
+        "title": "Palveluyrityksen etusivu",
+        "summary": "Sama sisältö, kaksi designia: vasemmalla ”perinteinen” etusivu yleisimpine puutteineen, oikealla sama sivu uudistettuna.",
+        "goal": "Pyydä tarjous",
+        "task": "Etsi tarjouspyyntöpainike ja napsauta sitä.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Lyhyt valikko",
+            "d": "Neljä kohtaa kahdeksan sijaan: vähemmän valintoja, nopeampia päätöksiä. Tarjouspyyntö on aina käden ulottuvilla."
+          },
+          {
+            "id": "headline",
+            "t": "Otsikko asiakkaasta",
+            "d": "Se kertoo, mitä lukija saa ja kuinka nopeasti, ei sitä, kuinka monta vuotta yritys on ollut olemassa. Erittäin korkea kontrasti, suuri koko."
+          },
+          {
+            "id": "cta",
+            "t": "Yksi päätoiminto",
+            "d": "Yksi täyteväri, iso painike; vaihtoehto on tekstilinkki. Kun valintoja on kaksi, oikea on ilmeinen."
+          },
+          {
+            "id": "proof",
+            "t": "Todisteita, ei iskulauseita",
+            "d": "Kolme konkreettista, todennettavaa lupausta yleisten fraasien sijaan. Jokaisella lohkolla on riittävän iso kosketusalue."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Puh. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Etusivu",
+              "Tietoa meistä",
+              "Historia",
+              "Palvelut",
+              "Toimialat",
+              "Asiakkaat",
+              "Uutiset",
+              "Yhteystiedot"
+            ],
+            "headline": "Yritysten palveluksessa vuodesta 1998",
+            "sub": "Kokonaisvaltaisia ratkaisuja jokaiseen yritystarpeeseen ammattitaidolla ja intohimolla",
+            "ctas": [
+              "Soita meille",
+              "Lataa esite",
+              "Tilaa uutiskirje",
+              "Pyydä tarjous",
+              "Jäsenalue"
+            ],
+            "news": "Viimeisimmät uutiset",
+            "items": [
+              "Uusi toimintakeskus!",
+              "Olemme mukana vuoden 2026 messuilla",
+              "Hyvää joulua"
+            ],
+            "follow": "Seuraa meitä:",
+            "slide": "Dia 1/5"
+          },
+          "after": {
+            "menu": [
+              "Palvelut",
+              "Referenssit",
+              "Toimintatapa",
+              "Yhteys"
+            ],
+            "navCta": "Pyydä tarjous",
+            "kicker": "Digitaalisia palveluja yrityksille",
+            "headline": "Selkeä tarjous ilman kiertelyä",
+            "sub": "Suunnittelemme ja ylläpidämme yrityksesi digitaaliset palvelut. Kerro, mitä tarvitset, niin vastaamme kirjallisesti.",
+            "cta": "Pyydä tarjous",
+            "secondary": "Katso, miten työskentelemme",
+            "proof": [
+              {
+                "t": "Kirjallinen tarjous",
+                "d": "Selkeät kohdat, aikataulu ja kustannukset ennen aloitusta."
+              },
+              {
+                "t": "Yksi yhteyshenkilö",
+                "d": "Henkilö, joka tuntee projektisi."
+              },
+              {
+                "t": "Ei piilokuluja",
+                "d": "Maksat sen, minkä luet."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Konsultaatioajan varaus",
+        "summary": "Varauslomake on paikka, jossa suurin osa yhteydenotoista menetetään. Vasemmalla perinteinen lomake, oikealla sama uudistettuna.",
+        "goal": "Vahvista varaus",
+        "task": "Täytä varaus ja vahvista se napsauttamalla lopullista painiketta.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Aina näkyvät kenttien nimet",
+            "d": "Kentän nimi pysyy kentän yläpuolella myös kirjoittaessa. Perinteisessä lomakkeessa se katoaa heti kun aloitat (se oli harmaa aputeksti)."
+          },
+          {
+            "id": "chips",
+            "t": "Valinta yhdellä napautuksella",
+            "d": "Päivä ja kellonaika ovat isoja painikkeita avattavien ja vieritettävien valikkojen sijaan. Puhelimella se onnistuu peukalolla."
+          },
+          {
+            "id": "button",
+            "t": "Painike, jonka näet",
+            "d": "Vähintään 48 px korkea, ja teksti kertoo, mitä tapahtuu (”Vahvista varaus”) sanan ”Lähetä” sijaan."
+          },
+          {
+            "id": "reassure",
+            "t": "Mitä seuraavaksi tapahtuu",
+            "d": "Yksi rivi, joka poistaa epävarmuuden: vahvistus saapuu heti, ja varausta voi muuttaa tai perua."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "AJANVARAUSPYYNTÖ",
+            "intro": "Täytä kaikki kentät huolellisesti. Tähdellä * merkityt kentät ovat lain mukaan pakollisia.",
+            "fields": [
+              "Etunimi *",
+              "Sukunimi *",
+              "Osoite *",
+              "Postinumero *",
+              "Kaupunki *",
+              "Maakunta *",
+              "Puhelin *",
+              "Sähköposti *",
+              "Vahvista sähköposti *",
+              "Yritys",
+              "Y-tunnus",
+              "Huomautukset"
+            ],
+            "privacy": "Vakuutan lukeneeni EU-asetuksen 2016/679 mukaisen tietosuojaselosteen",
+            "submit": "Lähetä",
+            "legal": "Tiedot käsitellään voimassa olevan lainsäädännön mukaisesti."
+          },
+          "after": {
+            "title": "Varaa konsultaatio",
+            "steps": [
+              "Valitse",
+              "Tietosi",
+              "Vahvista"
+            ],
+            "dayLabel": "Päivä",
+            "days": [
+              "Ma 8",
+              "Ti 9",
+              "Ke 10",
+              "To 11"
+            ],
+            "timeLabel": "Kellonaika",
+            "times": [
+              "9.30",
+              "11.00",
+              "15.00"
+            ],
+            "nameLabel": "Nimi",
+            "emailLabel": "Sähköposti",
+            "consent": "Hyväksyn, että minuun otetaan yhteyttä tämän pyynnön osalta",
+            "submit": "Vahvista varaus",
+            "reassure": "Saat vahvistusviestin sähköpostiisi heti, ja siinä on linkki muutosta tai peruutusta varten."
+          }
+        }
+      },
+      "dash": {
+        "title": "Asiakasalue: projektiesi seuranta",
+        "summary": "Kojelauta on olemassa vastatakseen kysymykseen ”missä mennään?” muutamassa sekunnissa. Vasemmalla perinteinen taulukko, oikealla samat tiedot uudistettuina.",
+        "goal": "Hyväksy toimitus",
+        "task": "Etsi hyväksyntää odottava projekti ja hyväksy se napsauttamalla painiketta.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Vastaus ensin",
+            "d": "Kolme lukua ylhäällä vastaa heti kysymykseen ”missä mennään?”. Yksityiskohdat pysyvät saatavilla alempana vastauksen korvaamisen sijaan."
+          },
+          {
+            "id": "status",
+            "t": "Luettavat tilat",
+            "d": "Tekstillä ja värillä varustettu merkintä (ei koskaan pelkkä väri) koodien ja tulkittavien solujen sijaan."
+          },
+          {
+            "id": "action",
+            "t": "Toiminto siellä, missä sitä tarvitaan",
+            "d": "”Hyväksy toimitus” näkyy sen projektin vieressä, jota asia koskee, isona ja selkeällä tekstillä."
+          },
+          {
+            "id": "density",
+            "t": "Vähemmän sarakkeita, enemmän tilaa",
+            "d": "Yhdeksästä sarakkeesta tulee kolme, jotka todella merkitsevät; loput aukeavat pyynnöstä. Teksti ei koskaan ole alle 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektiluettelo",
+            "tabs": [
+              "Kaikki",
+              "Aktiiviset",
+              "Päättyneet",
+              "Arkisto"
+            ],
+            "cols": [
+              "ID",
+              "Asiakas",
+              "Viite",
+              "Tila",
+              "Alku",
+              "Loppu",
+              "Tunn.",
+              "Hinta",
+              "Toim."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Oy",
+                "A-12",
+                "KÄYNN.",
+                "3.11.",
+                "20.12.",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Oy",
+                "B-07",
+                "TARK.",
+                "10.11.",
+                "15.12.",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "TOIM.",
+                "1.10.",
+                "30.11.",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Oy",
+                "C-02",
+                "KÄYNN.",
+                "15.11.",
+                "31.1.",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Oy",
+                "A-15",
+                "TAUOLLA",
+                "20.10.",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hei, Marco",
+            "sub": "Tässä projektiesi tilanne.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktiivista projektia"
+              },
+              {
+                "n": "1",
+                "l": "Odottaa sinua"
+              },
+              {
+                "n": "15.12.",
+                "l": "Seuraava määräaika"
+              }
+            ],
+            "listTitle": "Projektisi",
+            "items": [
+              {
+                "t": "Esittelysivusto",
+                "s": "Käynnissä",
+                "k": "progress"
+              },
+              {
+                "t": "Ajanvaraussovellus",
+                "s": "Hyväksyttävänä",
+                "k": "review"
+              },
+              {
+                "t": "Uutiskirjekampanja",
+                "s": "Toimitettu",
+                "k": "done"
+              }
+            ],
+            "approve": "Hyväksy toimitus",
+            "details": "Lisätiedot"
+          }
+        }
+      }
+    }
   }
 }

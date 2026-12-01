@@ -12,6 +12,10 @@ test("chiave e nomi del modulo", () => {
   assert.equal(categoryFromField("SEO Indexing"), "seo");
   assert.equal(categoryFromField(""), null);
   assert.equal(categoryFromField("Altro"), null);
+  assert.equal(categoryFromField("custom"), "custom");
+  assert.equal(categoryFromField("Analisi personalizzata"), "custom");
+  assert.equal(categoryFromField("ai"), "ai");
+  assert.equal(categoryFromField("events"), "events");
 });
 test("riconoscimento dal messaggio", () => {
   const cases: [string, string][] = [

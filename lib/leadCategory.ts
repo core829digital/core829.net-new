@@ -20,7 +20,8 @@ export type LeadCategoryKey =
   | "seo"
   | "marketing"
   | "ai"
-  | "events";
+  | "events"
+  | "custom";
 
 type Category = {
   key: LeadCategoryKey;
@@ -125,6 +126,14 @@ const CATEGORIES: Category[] = [
     keywords: [
       "sito web", "sito internet", "=sito", "website", "web site", "web design", "webdesign", "landing page", "restyling", "redesign",
       "=ux", "ui/ux", "sitio web", "site web", "site internet", "webseite", "homepage", "grafica",
+    ],
+  },
+  {
+    key: "custom",
+    label: "Analisi personalizzata",
+    keywords: [
+      "analisi personalizzata", "analisi su misura", "analisi gratuita", "custom analysis", "personalized analysis", "personalised analysis",
+      "tailored analysis", "analiza personalizata", "analisis personalizado", "analyse personnalisee", "individuelle analyse", "maatwerkanalyse",
     ],
   },
 ];

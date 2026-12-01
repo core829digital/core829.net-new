@@ -31,7 +31,10 @@
     "pricing": "Prijzen",
     "informazioni": "Informatie",
     "clientArea": "Klantomgeving",
-    "internalArea": "Intern gebied"
+    "internalArea": "Intern gebied",
+    "resources": "Bronnen",
+    "examples": "Designvoorbeelden",
+    "newsletter": "Nieuwsbrief"
   },
   "hero": {
     "badge": "Nieuw: maatwerk servers met Intel- en NVIDIA-partners",
@@ -671,51 +674,59 @@
   "privacy": {
     "title": "Privacybeleid",
     "updated": "Laatst bijgewerkt: {date}",
-    "intro": "Dit privacybeleid legt uit hoe CORE829 SRL persoonsgegevens verzamelt, gebruikt en beschermt, in volledige overeenstemming met de AVG (EU-verordening 2016/679) en de Roemeense wet nr. 190/2018 betreffende de bescherming van persoonsgegevens. Dit beleid is van toepassing op de website core829.net en op alle diensten die door CORE829 SRL worden aangeboden.",
+    "intro": "Dit Privacybeleid legt uit hoe CORE829 SRL persoonsgegevens verzamelt, gebruikt en beschermt wanneer u de website core829.net gebruikt, volledig in overeenstemming met de AVG (Verordening (EU) 2016/679) en de Roemeense wet nr. 190/2018. Het geldt ook voor de diensten waarnaar de site verwijst: het boekingssysteem op bookings.core829.net en het klantenportaal op portal.core829.net.",
     "sections": [
       {
         "title": "1. Verwerkingsverantwoordelijke",
-        "body": "CORE829 SRL, met statutaire zetel te Str. Mihai Eminescu, 10, Roman, Roemenië, ingeschreven in het handelsregister onder nr. J2026029428009, CUI/CIF 54616345, is de verwerkingsverantwoordelijke voor de persoonsgegevens die via deze website en via haar diensten worden verwerkt, in overeenstemming met art. 4, lid 7, AVG.\nU kunt de verwerkingsverantwoordelijke per e-mail bereiken op hello@core829.net of telefonisch op +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, met maatschappelijke zetel te Str. Mihai Eminescu, 10, Roman, Roemenië, ingeschreven in het handelsregister onder nr. J2026029428009, CUI/CIF 54616345, is de verwerkingsverantwoordelijke voor de persoonsgegevens die via deze website en de bijbehorende diensten worden verwerkt, in de zin van art. 4, lid 7, AVG.\nU kunt contact opnemen met de verwerkingsverantwoordelijke per e-mail via hello@core829.net of telefonisch via +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Gegevens die wij verzamelen",
-        "body": "Wij verzamelen uitsluitend de gegevens die strikt noodzakelijk zijn voor de hieronder beschreven doeleinden:\n- gegevens die u vrijwillig verstrekt via de contact-, offerteaanvraag- en adviesformulieren: naam, e-mailadres, bedrijf, gewenste dienst, geschat budget en de inhoud van uw bericht;\n- gegevens die u verstrekt in het kader van een contractuele relatie: factuurgegevens, factuuradres, btw-nummer, contactgegevens;\n- minimale technische gegevens die automatisch worden verzameld: IP-adres, browsertype en -versie, apparaattype, bezochte pagina's en tijdstempels, uitsluitend gebruikt voor de beveiliging en de correcte werking van de website."
+        "body": "Wij verzamelen uitsluitend de gegevens die strikt noodzakelijk zijn voor de hieronder beschreven doeleinden:\n- contact-, offerte- en adviesformulieren: naam, e-mailadres, bedrijf, gewenste dienst (waaronder de optie „maatwerkanalyse”), indicatief budget, de inhoud van uw bericht en de taal van de pagina die u hebt gebruikt;\n- nieuwsbrief: e-mailadres, taal, de pagina of het blok waar u zich hebt aangemeld en de datum van uw bevestiging;\n- boekingen via bookings.core829.net: naam, e-mailadres, gekozen tijdslot, tijdzone en eventuele opmerkingen die u toevoegt;\n- contractuele relatie: factuurgegevens, factuuradres, btw-nummer, contactgegevens;\n- minimale technische gegevens die automatisch door onze hostingprovider worden verzameld: IP-adres, browsertype en -versie, apparaattype, bezochte pagina's en tijdstempels, uitsluitend gebruikt voor de beveiliging en de correcte werking van de site;\n- statistieken, uitsluitend indien u analytische cookies accepteert: gebruiksgegevens verzameld via Google Analytics en anonieme dagelijkse paginaweergavetellers in onze back-office, die geen IP-adres en geen identificator van de bezoeker bevatten.\nDe interactieve ontwerpvoorbeelden op de site draaien volledig in uw browser: de metingen en de kliktest worden niet naar ons verzonden."
       },
       {
         "title": "3. Doeleinden van de verwerking",
-        "body": "Uw persoonsgegevens worden verwerkt voor de volgende doeleinden:\n- het beantwoorden van contact- en offerteaanvragen en het beheren van de precontractuele relatie;\n- het leveren en beheren van de gevraagde diensten (Custom Servers, B2B-automatiseringen, Webdesign, Webapps, Uitvoerbare Software, SEO-indexering, 360°-marketing Organic & Paid);\n- facturatie, boekhouding en naleving van wettelijke verplichtingen;\n- beveiliging en verbetering van de website en de diensten;\n- het verzenden van commerciële mededelingen uitsluitend wanneer u daarvoor uw uitdrukkelijke toestemming hebt gegeven.\nWij verkopen of verhuren uw persoonsgegevens nooit aan derden."
+        "body": "Uw persoonsgegevens worden verwerkt voor de volgende doeleinden:\n- het beantwoorden van contact- en offerteaanvragen en het afhandelen van de precontractuele relatie;\n- het leveren en beheren van de door u gevraagde diensten (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto en video voor evenementen);\n- het verzenden van de nieuwsbrief, uitsluitend aan personen die zich hebben aangemeld en hun adres hebben bevestigd;\n- het beheren van boekingen en het verzenden van bevestigings- en herinneringsmails;\n- facturering, boekhouding en naleving van wettelijke verplichtingen;\n- beveiliging van de site en, uitsluitend met uw toestemming, het meten en verbeteren ervan.\nWij verkopen uw persoonsgegevens nooit en verstrekken ze niet aan derden voor hun eigen doeleinden."
       },
       {
         "title": "4. Rechtsgrond",
-        "body": "De verwerking van persoonsgegevens is gebaseerd op de volgende rechtsgronden:\n- de toestemming die u verleent bij het indienen van een formulier of het abonneren op mededelingen (art. 6, lid 1, onder a, AVG);\n- de uitvoering van een overeenkomst of precontractuele maatregelen op uw verzoek (art. 6, lid 1, onder b, AVG);\n- de naleving van een wettelijke verplichting waaraan de verwerkingsverantwoordelijke is onderworpen (art. 6, lid 1, onder c, AVG), bijvoorbeeld boekhoudkundige en fiscale verplichtingen;\n- het gerechtvaardigd belang van de verwerkingsverantwoordelijke bij het beantwoorden van zakelijke verzoeken en het waarborgen van de beveiliging van de website (art. 6, lid 1, onder f, AVG)."
+        "body": "De verwerking berust op de volgende rechtsgronden:\n- uw toestemming: wanneer u zich abonneert op de nieuwsbrief (dubbele opt-in: wij verwerken uw adres pas nadat u het hebt bevestigd via de link die wij u toesturen) en wanneer u analytische cookies accepteert (art. 6, lid 1, onder a), AVG);\n- uitvoering van een overeenkomst of precontractuele maatregelen op uw verzoek, waaronder het beantwoorden van uw verzoeken en het beheren van boekingen (art. 6, lid 1, onder b), AVG);\n- naleving van een wettelijke verplichting, zoals boekhoud- en belastingvoorschriften (art. 6, lid 1, onder c), AVG);\n- het gerechtvaardigd belang van de verwerkingsverantwoordelijke bij het beantwoorden van zakelijke verzoeken en het beveiligd houden van de site (art. 6, lid 1, onder f), AVG)."
       },
       {
-        "title": "5. Ontvangers en verwerkers",
-        "body": "Uw persoonsgegevens kunnen, uitsluitend indien noodzakelijk en in de minimaal vereiste omvang, worden meegedeeld aan:\n- aanbieders van hosting-, e-mail- en communicatiediensten;\n- betalings- en facturatieaanbieders;\n- professionele adviseurs (juridisch, boekhoudkundig) die gebonden zijn aan het beroepsgeheim;\n- bevoegde overheidsinstanties, indien wettelijk vereist.\nAlle verwerkers zijn gebonden door verwerkersovereenkomsten (DPA) en mogen de gegevens uitsluitend verwerken volgens onze gedocumenteerde instructies."
+        "title": "5. Nieuwsbrief",
+        "body": "U ontvangt de nieuwsbrief uitsluitend indien u uw adres in het aanmeldformulier invult en bevestigt door te klikken op de knop in de e-mail die wij u sturen. Zonder bevestiging bent u niet aangemeld en wordt het adres niet opgeslagen in de lijst met abonnees.\nElke nieuwsbrief bevat een link om u met één klik af te melden; u kunt ook een e-mail sturen naar hello@core829.net. Nadat u zich hebt afgemeld, bewaren wij uw adres met de markering „afgemeld”, uitsluitend om te voorkomen dat wij u opnieuw aanschrijven.\nAbonnees worden beheerd via onze e-mailprovider Resend en een kopie van de lijst wordt bewaard in onze back-office."
       },
       {
-        "title": "6. Internationale doorgiften",
-        "body": "Wij dragen uw persoonsgegevens niet over buiten de Europese Economische Ruimte (EER). Wanneer externe dienstverleners gegevens namens ons verwerken, zijn zij gebonden door passende verwerkersovereenkomsten en, indien een doorgifte buiten de EER plaatsvindt, door passende waarborgen in de zin van Hoofdstuk V van de AVG."
+        "title": "6. Cookies en analyse",
+        "body": "De site maakt gebruik van Google Consent Mode: totdat u een keuze maakt, wordt opslag voor analyse en marketing geweigerd en wordt geen analytische cookie geplaatst. U kunt uw keuze accepteren, weigeren of aanpassen in de cookiebanner. Uitsluitend met uw toestemming voor analyse meten wij bezoeken via Google Analytics en tellen wij de bekeken pagina's in onze back-office.\nSommige pagina's bevatten de Trustpilot-beoordelingswidget, een dienst van een derde partij die technische gegevens, zoals uw IP-adres, kan verwerken volgens haar eigen privacybeleid. Details over elke cookie vindt u in ons Cookiebeleid."
       },
       {
-        "title": "7. Bewaartermijn van gegevens",
-        "body": "Persoonsgegevens die via de formulieren worden verzameld, worden uitsluitend bewaard gedurende de tijd die nodig is om verzoeken te beantwoorden en eventuele contractuele relaties te beheren, en in ieder geval niet langer dan wettelijk is toegestaan.\nBoekhoudkundige en fiscale gegevens worden bewaard gedurende de perioden die door de toepasselijke wetgeving worden voorgeschreven. Aan het einde van de bewaartermijn worden de gegevens veilig verwijderd of geanonimiseerd."
+        "title": "7. Ontvangers en verwerkers",
+        "body": "Uw persoonsgegevens kunnen, uitsluitend voor zover noodzakelijk en in de minimaal vereiste mate, worden gedeeld met:\n- onze infrastructuur- en softwareleveranciers: Vercel (hosting van de site), Convex (database van onze back-office en ons klantenportaal), Resend (transactionele e-mail en nieuwsbrief), Google (analyse, uitsluitend met uw toestemming) en Trustpilot (beoordelingswidget);\n- onze interne meldings- en klantenrelatiebeheersystemen, die worden gebruikt om uw verzoeken af te handelen;\n- betalings- en factureringsdienstverleners;\n- professionele adviseurs (juridisch, boekhoudkundig) die gebonden zijn aan een beroepsgeheim;\n- bevoegde overheidsinstanties, wanneer de wet dit vereist.\nAlle verwerkers zijn gebonden aan verwerkersovereenkomsten en mogen gegevens uitsluitend verwerken op onze gedocumenteerde instructies."
       },
       {
-        "title": "8. Uw rechten",
-        "body": "Op grond van de AVG hebt u het recht op:\n- inzage in uw persoonsgegevens (art. 15);\n- rectificatie van onjuiste gegevens (art. 16);\n- wissing van uw gegevens (art. 17);\n- beperking van de verwerking (art. 18);\n- gegevensoverdraagbaarheid (art. 20);\n- bezwaar tegen de verwerking (art. 21);\n- het op elk moment intrekken van uw toestemming, zonder dat dit afbreuk doet aan de rechtmatigheid van de verwerking die vóór de intrekking op basis van die toestemming heeft plaatsgevonden.\nU kunt deze rechten uitoefenen door een e-mail te sturen naar hello@core829.net. Wij reageren binnen 30 dagen."
+        "title": "8. Internationale doorgiften",
+        "body": "Sommige van onze leveranciers zijn gevestigd buiten de Europese Economische Ruimte of maken gebruik van infrastructuur buiten de Europese Economische Ruimte, met name in de Verenigde Staten. In deze gevallen vindt de doorgifte uitsluitend plaats op basis van een adequaatheidsbesluit van de Europese Commissie (zoals het EU-US Data Privacy Framework) of van de standaardcontractbepalingen overeenkomstig hoofdstuk V AVG, samen met passende aanvullende waarborgen waar nodig."
       },
       {
-        "title": "9. Beveiliging van gegevens",
-        "body": "Wij treffen passende technische en organisatorische maatregelen om uw persoonsgegevens te beschermen tegen ongeoorloofde toegang, wijziging, openbaarmaking of vernietiging, overeenkomstig art. 32 AVG. Deze maatregelen omvatten beveiligde communicatie (HTTPS), toegangscontroles en periodieke evaluaties van onze beveiligingspraktijken."
+        "title": "9. Bewaartermijn",
+        "body": "Via de formulieren verzonden verzoeken worden bewaard zolang dit nodig is om te antwoorden en een eventueel daaruit voortvloeiende overeenkomst te beheren, en in ieder geval niet langer dan 24 maanden na het laatste contact, tenzij de wet een langere termijn vereist of dit nodig is ter verdediging van een recht.\nNieuwsbriefgegevens worden bewaard tot u zich afmeldt; de hierboven beschreven afmeldmarkering wordt bewaard om te voorkomen dat wij u verdere berichten sturen. Boekingsgegevens worden bewaard gedurende de tijd die nodig is om de afspraak uit te voeren en voor de daaruit voortvloeiende opvolging.\nBoekhoud- en belastinggegevens worden bewaard gedurende de wettelijk vereiste termijnen. Na afloop van de bewaartermijn worden de gegevens veilig verwijderd of geanonimiseerd."
       },
       {
-        "title": "10. Wijzigingen van dit beleid",
-        "body": "Dit privacybeleid kan van tijd tot tijd worden bijgewerkt. Elke wijziging wordt op deze pagina gepubliceerd met de datum van bijwerking. Wij nodigen u uit om deze pagina regelmatig te raadplegen."
+        "title": "10. Uw rechten",
+        "body": "Op grond van de AVG hebt u het recht om:\n- uw persoonsgegevens in te zien (art. 15);\n- onjuiste gegevens te laten rectificeren (art. 16);\n- uw gegevens te laten wissen (art. 17);\n- de verwerking te laten beperken (art. 18);\n- gegevensoverdraagbaarheid (art. 20);\n- bezwaar te maken tegen de verwerking (art. 21);\n- uw toestemming te allen tijde in te trekken, zonder dat dit afbreuk doet aan de rechtmatigheid van de verwerking op basis van de toestemming vóór de intrekking ervan; u kunt uw cookiekeuzes wijzigen via de cookiebanner en u afmelden voor de nieuwsbrief via de link in elke e-mail.\nU kunt deze rechten uitoefenen door te schrijven naar hello@core829.net. Wij antwoorden binnen 30 dagen."
       },
       {
-        "title": "11. Klachten",
-        "body": "Als u van mening bent dat de verwerking van uw persoonsgegevens in strijd is met de AVG, hebt u het recht een klacht in te dienen bij de Roemeense Nationale Toezichtsautoriteit voor de Verwerking van Persoonsgegevens (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Boekarest, Roemenië, of bij de toezichtsautoriteit van uw woonplaats."
+        "title": "11. Beveiliging van gegevens",
+        "body": "Wij nemen passende technische en organisatorische maatregelen om uw persoonsgegevens te beschermen tegen ongeoorloofde toegang, wijziging, openbaarmaking of vernietiging, overeenkomstig art. 32 AVG. Deze maatregelen omvatten versleutelde communicatie (HTTPS), digitaal ondertekende communicatie tussen de website en onze back-office, toegangscontroles die zijn voorbehouden aan bevoegd personeel en periodieke evaluaties van onze beveiligingspraktijken."
+      },
+      {
+        "title": "12. Wijzigingen van dit beleid",
+        "body": "Dit Privacybeleid kan van tijd tot tijd worden bijgewerkt. Elke wijziging wordt op deze pagina gepubliceerd met de datum van de bijwerking. Wij nodigen u uit om deze pagina regelmatig te raadplegen."
+      },
+      {
+        "title": "13. Klachten",
+        "body": "Indien u van mening bent dat de verwerking van uw persoonsgegevens in strijd is met de AVG, hebt u het recht een klacht in te dienen bij de Roemeense nationale toezichthoudende autoriteit voor de verwerking van persoonsgegevens (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Boekarest, Roemenië, of bij de toezichthoudende autoriteit van uw woonplaats."
       }
     ]
   },
@@ -1231,7 +1242,10 @@
     "errorDesc": "Probeer het opnieuw of schrijf ons rechtstreeks op hello@core829.net.",
     "errorMailCta": "Stuur ons een e-mail",
     "validationRequired": "Dit veld is verplicht",
-    "validationEmail": "Voer een geldig e-mailadres in"
+    "validationEmail": "Voer een geldig e-mailadres in",
+    "serviceAi": "AI voor bedrijven",
+    "serviceEvents": "Foto en video voor evenementen",
+    "serviceCustom": "Analyse op maat"
   },
   "errorPage": {
     "kicker": "Fout",
@@ -1298,5 +1312,467 @@
       }
     ],
     "cta": "Ontdek servers op maat"
+  },
+  "newsletter": {
+    "kicker": "Nieuwsbrief",
+    "title": "Design, software en digitale groei. Af en toe.",
+    "subtitle": "Artikelen van het CORE829-team over wat echt werkt: design dat converteert, software die standhoudt, automatiseringen die tijd besparen. Geen spam, geen opvulling.",
+    "whatTitle": "Wat u ontvangt",
+    "points": [
+      {
+        "t": "Eén idee tegelijk",
+        "d": "Elke uitgave begint bij een concreet probleem en eindigt met iets wat u direct kunt toepassen."
+      },
+      {
+        "t": "Voor en na",
+        "d": "Designvoorbeelden tot in detail geanalyseerd: wat er verandert, waarom en hoe het wordt gemeten."
+      },
+      {
+        "t": "Achter de schermen",
+        "d": "De methode, de tools en de technische keuzes waarmee we werken, zonder onnodig jargon."
+      }
+    ],
+    "frequency": "Frequentie: maximaal twee e-mails per maand. Altijd met één klik uit te schrijven.",
+    "formLabel": "Inschrijving nieuwsbrief",
+    "emailLabel": "Uw e-mailadres",
+    "emailPlaceholder": "naam@bedrijf.com",
+    "consent": "Ik ga ermee akkoord de nieuwsbrief van CORE829 SRL per e-mail te ontvangen. Ik heb het <privacy>privacybeleid</privacy> gelezen: ik kan mijn toestemming op elk moment intrekken.",
+    "submit": "Inschrijven",
+    "submitting": "Bezig met verzenden…",
+    "successTitle": "Controleer uw inbox",
+    "successDesc": "We hebben een e-mail gestuurd naar {email}. Klik op de knop in dat bericht om uw inschrijving te bevestigen: zolang u niet bevestigt, sturen we u niets.",
+    "errorInvalid": "Controleer het e-mailadres: het lijkt niet geldig.",
+    "errorRate": "Te veel pogingen achter elkaar. Probeer het over een minuut opnieuw.",
+    "errorConfig": "De dienst is momenteel niet beschikbaar. Schrijf ons via",
+    "errorGeneric": "We konden de inschrijving niet voltooien. Probeer het opnieuw of schrijf ons via",
+    "confirmTitle": "Bevestig uw inschrijving",
+    "confirmDesc": "Nog één stap: bevestig dat u de CORE829-nieuwsbrief wilt ontvangen.",
+    "confirmButton": "Inschrijving bevestigen",
+    "confirmDone": "Inschrijving bevestigd",
+    "confirmDoneDesc": "Bedankt! U ontvangt de volgende uitgave. Bekijk ondertussen de nieuwste artikelen.",
+    "unsubTitle": "Wilt u zich uitschrijven?",
+    "unsubDesc": "U ontvangt de CORE829-nieuwsbrief niet langer. U kunt zich op elk moment weer inschrijven.",
+    "unsubButton": "Schrijf me uit",
+    "unsubDone": "U bent uitgeschreven",
+    "unsubDoneDesc": "U ontvangt de nieuwsbrief niet meer. Jammer dat u weggaat: als u ons wilt laten weten waarom, schrijf ons dan gerust.",
+    "invalidTitle": "Link ongeldig of verlopen",
+    "invalidDesc": "De link is niet langer geldig (bevestigingen zijn 7 dagen geldig). U kunt zich opnieuw inschrijven via de nieuwsbriefpagina.",
+    "tryAgain": "Terug naar de nieuwsbrief",
+    "goBlog": "Lees de blog",
+    "footerTitle": "Nieuwsbrief",
+    "footerDesc": "Eén e-mail per maand over design, software en groei.",
+    "postCtaTitle": "Was dit nuttig?",
+    "postCtaDesc": "Ontvang nieuwe artikelen rechtstreeks in uw inbox."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ideeën die werken, goed uitgelegd.",
+    "subtitle": "Design, software en digitale groei: praktische artikelen van het CORE829-team, met voorbeelden die u zelf kunt uitproberen.",
+    "searchLabel": "Artikelen doorzoeken",
+    "searchPlaceholder": "Zoek op onderwerp…",
+    "tagsLabel": "Filter op onderwerp",
+    "allTags": "Alle",
+    "results": "{count, plural, =0 {Geen artikelen} one {# artikel} other {# artikelen}}",
+    "noResults": "Geen artikel komt overeen met uw zoekopdracht. Probeer een andere term of kies “Alle”.",
+    "clear": "Filters wissen",
+    "readMinutes": "{min} min leestijd",
+    "by": "door {author}",
+    "published": "Gepubliceerd op {date}",
+    "updated": "Bijgewerkt op {date}",
+    "featured": "Uitgelicht",
+    "readArticle": "Lees het artikel",
+    "toc": "In dit artikel",
+    "share": "Delen",
+    "copyLink": "Link kopiëren",
+    "copied": "Link gekopieerd",
+    "shareLinkedin": "Delen op LinkedIn",
+    "shareEmail": "Per e-mail versturen",
+    "shareNative": "Delen…",
+    "anchorCopy": "Kopieer de link naar deze sectie",
+    "related": "Lees verder",
+    "backToBlog": "Alle artikelen",
+    "englishNote": "Deze artikelen zijn in het Engels geschreven.",
+    "rss": "RSS-feed",
+    "breadcrumb": "Kruimelpad",
+    "home": "Home",
+    "ctaTitle": "Wilt u een mening over uw eigen website?",
+    "ctaDesc": "We bekijken samen uw belangrijkste pagina en vertellen u wat we als eerste zouden aanpassen.",
+    "ctaButton": "Laten we praten",
+    "examplesTitle": "Bekijk de voor-en-navoorbeelden",
+    "examplesButton": "Open de voorbeelden"
+  },
+  "examples": {
+    "kicker": "Designvoorbeelden",
+    "title": "Voor en na: zie het verschil, meet het, probeer het.",
+    "subtitle": "Drie interactieve voorbeelden vergelijken een “traditionele” website met dezelfde inhoud, ontworpen zoals wij dat doen. Geen verzonnen cijfers: de metingen gebeuren live, in uw browser.",
+    "disclaimer": "De voorbeelden zijn mockups die we hebben gebouwd om de meest voorkomende fouten te illustreren: het zijn geen sites van echte bedrijven en ze vertegenwoordigen geen enkele concurrent.",
+    "caseOf": "Voorbeeld {n} van {total}",
+    "before": "Voor",
+    "after": "Na",
+    "traditional": "Traditionele site",
+    "core829": "CORE829-design",
+    "modeLabel": "Vergelijkingsmodus",
+    "modeSlider": "Schuifbalk",
+    "modeSide": "Naast elkaar",
+    "deviceLabel": "Apparaat",
+    "desktop": "Desktop",
+    "mobile": "Telefoon",
+    "sliderLabel": "Vergelijking voor en na: verplaats de handgreep",
+    "sliderHelp": "Sleep de handgreep of gebruik de pijltoetsen van het toetsenbord.",
+    "pinsTitle": "Waarom het zo is opgebouwd",
+    "pinsHelp": "Tik op de nummers in het “Na”-ontwerp om de ontwerpkeuze te lezen.",
+    "pinLabel": "Ontwerpkeuze {n}: {title}",
+    "auditTitle": "Live gemeten",
+    "auditHelp": "Waarden uitgelezen uit de code van de twee mockups, hier in uw browser. Referenties: WCAG 2.2 en de richtlijnen van Apple (aanraakdoel).",
+    "metric": "Meetwaarde",
+    "threshold": "Referentie",
+    "pass": "Voldoet",
+    "fail": "Voldoet niet",
+    "mContrast": "Laagste tekstcontrast",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Kleinste aanraakdoel",
+    "mTapRef": "≥ 44 px (Apple), minimaal 24 px (WCAG 2.5.8)",
+    "mFont": "Kleinste tekst",
+    "mFontRef": "≥ 14 px aanbevolen",
+    "mCta": "Concurrerende hoofdacties boven de vouw",
+    "mCtaRef": "1 (één hoofdactie)",
+    "mFields": "In te vullen velden",
+    "mFieldsRef": "Alleen wat nodig is (≤ 4)",
+    "mCols": "Gegevenskolommen in de tabel",
+    "mColsRef": "Alleen de essentiële (≤ 4)",
+    "testTitle": "Probeer het zelf: een kliktest",
+    "testIntro": "U krijgt één taak op twee versies (in willekeurige volgorde). We meten hoe lang het duurt en hoeveel verkeerde klikken u maakt. De test blijft op uw apparaat: er wordt niets verzonden.",
+    "testTask": "Uw taak",
+    "testStart": "Start de test",
+    "testAgain": "Test opnieuw doen",
+    "testStep": "Versie {n} van 2: klik zo snel mogelijk op de juiste knop.",
+    "testGo": "Start",
+    "testRunning": "De timer loopt. Klik op de juiste knop.",
+    "testResultsTitle": "Uw resultaat",
+    "testTime": "Tijd",
+    "testMisses": "Verkeerde klikken",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Met het CORE829-design was u sneller ({a} s tegenover {b} s) met evenveel of minder fouten.",
+    "testVerdictSlower": "Deze keer vielen de tijden anders uit ({a} s tegenover {b} s): één test is geen statistiek en u kende de taak al. Doe de test opnieuw of bekijk de metingen hierboven.",
+    "testCaveat": "Eén test is geen statistiek: op uw site meten we met echte mensen, op echte apparaten.",
+    "textAlt": "Beschrijving in woorden",
+    "ctaTitle": "Wilt u deze vergelijking voor uw eigen site?",
+    "ctaDesc": "We analyseren uw belangrijkste pagina en laten u met metingen en een voor-en-na zien wat er zou veranderen.",
+    "ctaButton": "Analyse aanvragen",
+    "embedOpen": "Alle voorbeelden openen",
+    "cases": {
+      "home": {
+        "title": "Homepage van een dienstverlenend bedrijf",
+        "summary": "Dezelfde inhoud, twee ontwerpen: links een “traditionele” homepage met de meest voorkomende gebreken, rechts dezelfde pagina opnieuw ontworpen.",
+        "goal": "Offerte aanvragen",
+        "task": "Zoek de knop om een offerte aan te vragen en klik erop.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Een kort menu",
+            "d": "Vier items in plaats van acht: minder keuzes, snellere beslissingen. De offerteaanvraag is altijd binnen handbereik."
+          },
+          {
+            "id": "headline",
+            "t": "Een kop over de klant",
+            "d": "Hij zegt wat de lezer krijgt en hoe snel, niet hoeveel jaar het bedrijf bestaat. Zeer hoog contrast, groot formaat."
+          },
+          {
+            "id": "cta",
+            "t": "Eén hoofdactie",
+            "d": "Eén stevige, grote knop; het alternatief is een tekstlink. Bij twee keuzes is de juiste meteen duidelijk."
+          },
+          {
+            "id": "proof",
+            "t": "Bewijs, geen slogans",
+            "d": "Drie concrete, controleerbare beloften in plaats van algemene frasen. Elk blok heeft een royaal aanraakvlak."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Home",
+              "Over ons",
+              "Geschiedenis",
+              "Diensten",
+              "Sectoren",
+              "Klanten",
+              "Nieuws",
+              "Contact"
+            ],
+            "headline": "Al sinds 1998 in dienst van bedrijven",
+            "sub": "Geïntegreerde oplossingen voor elke zakelijke behoefte, met professionaliteit en passie",
+            "ctas": [
+              "Bel ons",
+              "Download de catalogus",
+              "Schrijf u in voor de nieuwsbrief",
+              "Offerte aanvragen",
+              "Ledengedeelte"
+            ],
+            "news": "Laatste nieuws",
+            "items": [
+              "Nieuw operatiecentrum!",
+              "Wij staan op de vakbeurs 2026",
+              "Fijne feestdagen"
+            ],
+            "follow": "Volg ons op",
+            "slide": "Dia 1 van 5"
+          },
+          "after": {
+            "menu": [
+              "Diensten",
+              "Cases",
+              "Werkwijze",
+              "Contact"
+            ],
+            "navCta": "Offerte aanvragen",
+            "kicker": "Digitale diensten voor bedrijven",
+            "headline": "Een heldere offerte, zonder omwegen",
+            "sub": "Wij ontwerpen en beheren de digitale diensten van uw bedrijf. Vertel ons wat u nodig hebt en we antwoorden schriftelijk.",
+            "cta": "Offerte aanvragen",
+            "secondary": "Zie hoe we werken",
+            "proof": [
+              {
+                "t": "Schriftelijke offerte",
+                "d": "Duidelijke onderdelen, planning en kosten vóór we beginnen."
+              },
+              {
+                "t": "Eén aanspreekpunt",
+                "d": "Iemand die uw project kent."
+              },
+              {
+                "t": "Geen verborgen kosten",
+                "d": "Wat u leest, is wat u betaalt."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Een consult boeken",
+        "summary": "Een boekingsformulier is waar de meeste aanvragen verloren gaan. Links een traditioneel formulier, rechts hetzelfde formulier opnieuw ontworpen.",
+        "goal": "De boeking bevestigen",
+        "task": "Vul de boeking in en klik op de laatste knop om te bevestigen.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Altijd zichtbare labels",
+            "d": "De veldnaam blijft boven het veld staan, ook tijdens het typen. In het traditionele formulier verdwijnt hij zodra u begint (het was een grijze placeholder)."
+          },
+          {
+            "id": "chips",
+            "t": "Kies met één tik",
+            "d": "Datum en tijd zijn grote knoppen in plaats van keuzelijsten die u moet openen en doorscrollen. Op een telefoon werkt het met de duim."
+          },
+          {
+            "id": "button",
+            "t": "Een knop die u ziet",
+            "d": "Minstens 48 px hoog, met tekst die zegt wat er gebeurt (“Boeking bevestigen”) in plaats van “Verzenden”."
+          },
+          {
+            "id": "reassure",
+            "t": "Wat er daarna gebeurt",
+            "d": "Eén regel die de onzekerheid wegneemt: u krijgt direct een bevestiging en kunt de boeking wijzigen of annuleren."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "AFSPRAAKAANVRAAG",
+            "intro": "Vul alle velden zorgvuldig in. Velden met * zijn wettelijk verplicht.",
+            "fields": [
+              "Voornaam *",
+              "Achternaam *",
+              "Adres *",
+              "Postcode *",
+              "Plaats *",
+              "Provincie *",
+              "Telefoon *",
+              "E-mail *",
+              "E-mail bevestigen *",
+              "Bedrijf",
+              "Btw-nummer",
+              "Opmerkingen"
+            ],
+            "privacy": "Ik verklaar de informatie conform EU-Verordening 2016/679 te hebben gelezen",
+            "submit": "Verzenden",
+            "legal": "Gegevens worden verwerkt volgens de geldende regelgeving."
+          },
+          "after": {
+            "title": "Een consult boeken",
+            "steps": [
+              "Kiezen",
+              "Uw gegevens",
+              "Bevestigen"
+            ],
+            "dayLabel": "Dag",
+            "days": [
+              "Ma 8",
+              "Di 9",
+              "Wo 10",
+              "Do 11"
+            ],
+            "timeLabel": "Tijd",
+            "times": [
+              "9:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Naam",
+            "emailLabel": "E-mail",
+            "consent": "Ik ga ermee akkoord dat er contact met mij wordt opgenomen over deze aanvraag",
+            "submit": "Boeking bevestigen",
+            "reassure": "U ontvangt direct een bevestigingsmail met een link om te wijzigen of te annuleren."
+          }
+        }
+      },
+      "dash": {
+        "title": "Klantomgeving: uw projecten volgen",
+        "summary": "Een dashboard bestaat om in enkele seconden “waar staan we?” te beantwoorden. Links een traditionele tabel, rechts dezelfde informatie opnieuw ontworpen.",
+        "goal": "De oplevering goedkeuren",
+        "task": "Zoek het project dat op goedkeuring wacht en klik op de knop om het goed te keuren.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Eerst het antwoord",
+            "d": "Drie cijfers bovenaan beantwoorden meteen “waar staan we?”. De details blijven eronder beschikbaar, in plaats van het antwoord te vervangen."
+          },
+          {
+            "id": "status",
+            "t": "Statussen die u kunt lezen",
+            "d": "Een label met tekst en kleur (nooit alleen kleur) in plaats van codes en cellen die u moet ontcijferen."
+          },
+          {
+            "id": "action",
+            "t": "De actie staat waar u hem nodig hebt",
+            "d": "“Oplevering goedkeuren” verschijnt naast het project dat erom vraagt, groot en met duidelijke tekst."
+          },
+          {
+            "id": "density",
+            "t": "Minder kolommen, meer ruimte",
+            "d": "Negen kolommen worden de drie die er echt toe doen; de rest opent op verzoek. Tekst wordt nooit kleiner dan 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projectlijst",
+            "tabs": [
+              "Alle",
+              "Actief",
+              "Afgesloten",
+              "Archief"
+            ],
+            "cols": [
+              "ID",
+              "Klant",
+              "Ref.",
+              "Status",
+              "Start",
+              "Einde",
+              "Uren",
+              "Kosten",
+              "Act."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "IN UITV.",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3.360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1.440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "GELEV.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5.280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "IN UITV.",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "PAUZE",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hallo, Marco",
+            "sub": "Zo staan uw projecten ervoor.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Actieve projecten"
+              },
+              {
+                "n": "1",
+                "l": "Wacht op u"
+              },
+              {
+                "n": "15 dec",
+                "l": "Volgende deadline"
+              }
+            ],
+            "listTitle": "Uw projecten",
+            "items": [
+              {
+                "t": "Showcasewebsite",
+                "s": "In uitvoering",
+                "k": "progress"
+              },
+              {
+                "t": "Boekingsapp",
+                "s": "Goed te keuren",
+                "k": "review"
+              },
+              {
+                "t": "Nieuwsbriefcampagne",
+                "s": "Opgeleverd",
+                "k": "done"
+              }
+            ],
+            "approve": "Oplevering goedkeuren",
+            "details": "Details"
+          }
+        }
+      }
+    }
   }
 }

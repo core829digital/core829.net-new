@@ -25,7 +25,10 @@
     "pricing": "Priser",
     "informazioni": "Information",
     "clientArea": "Kundområde",
-    "internalArea": "Privat område"
+    "internalArea": "Privat område",
+    "resources": "Resurser",
+    "examples": "Designexempel",
+    "newsletter": "Nyhetsbrev"
   },
   "hero": {
     "badge": "Nyhet: Anpassade servrar med Intel- och NVIDIA-partners",
@@ -404,52 +407,60 @@
   },
   "privacy": {
     "title": "Integritetspolicy",
-    "updated": "Last updated: {date}",
-    "intro": "Denna integritetspolicy förklarar hur CORE829 SRL samlar in, använder och skyddar personuppgifter, i full överensstämmelse med GDPR (EU-förordning 2016/679) och rumänsk lag nr. 190/2018 om skydd av personuppgifter. Policyn gäller för webbplatsen core829.net och för alla tjänster som erbjuds av CORE829 SRL.",
+    "updated": "Senast uppdaterad: {date}",
+    "intro": "Denna integritetspolicy förklarar hur CORE829 SRL samlar in, använder och skyddar personuppgifter när du använder webbplatsen core829.net, i full överensstämmelse med GDPR (förordning (EU) 2016/679) och rumänsk lag nr 190/2018. Den omfattar även de tjänster som är länkade från webbplatsen: bokningssystemet på bookings.core829.net och kundportalen på portal.core829.net.",
     "sections": [
       {
         "title": "1. Personuppgiftsansvarig",
-        "body": "CORE829 SRL, med registrerat säte vid Str. Mihai Eminescu, 10, Roman, Rumänien, registrerad i handelsregistret under nr. J2026029428009, CUI/CIF 54616345, är personuppgiftsansvarig för de personuppgifter som behandlas via denna webbplats och via dess tjänster, i enlighet med art. 4.7 GDPR.\nDu kan kontakta den personuppgiftsansvarige via e-post till hello@core829.net eller per telefon på +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, med säte på Str. Mihai Eminescu, 10, Roman, Rumänien, registrerat i handelsregistret under nr J2026029428009, CUI/CIF 54616345, är personuppgiftsansvarig för de personuppgifter som behandlas via denna webbplats och dess tjänster, enligt artikel 4.7 i GDPR.\nDu kan kontakta den personuppgiftsansvarige via e-post på hello@core829.net eller per telefon på +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Uppgifter vi samlar in",
-        "body": "Vi samlar endast in de uppgifter som är strängt nödvändiga för de ändamål som beskrivs nedan:\n- uppgifter som du frivilligt lämnar via kontakt-, offert- och rådgivningsformulären: namn, e-postadress, företag, önskad tjänst, beräknad budget och innehållet i ditt meddelande;\n- uppgifter som du lämnar inom ramen för en avtalsrelation: faktureringsuppgifter, faktureringsadress, momsregistreringsnummer, kontaktuppgifter;\n- minimala tekniska uppgifter som samlas in automatiskt: IP-adress, webbläsartyp och -version, enhetstyp, besökta sidor och tidsstämplar, som uteslutande används för webbplatsens säkerhet och korrekta funktion."
+        "body": "Vi samlar endast in de uppgifter som är absolut nödvändiga för de ändamål som beskrivs nedan:\n- kontakt-, offert- och konsultationsformulär: namn, e-postadress, företag, tjänst du är intresserad av (inklusive alternativet ”skräddarsydd analys”), preliminär budget, innehållet i ditt meddelande och språket på den sida du använde;\n- nyhetsbrev: e-postadress, språk, den sida eller det block där du anmälde dig och datumet då du bekräftade;\n- bokningar som görs på bookings.core829.net: namn, e-postadress, vald tidslucka, tidszon och eventuella anteckningar som du lägger till;\n- avtalsförhållande: faktureringsuppgifter, fakturaadress, momsregistreringsnummer, kontaktuppgifter;\n- minimala tekniska uppgifter som vår webbhotell-leverantör samlar in automatiskt: IP-adress, webbläsartyp och version, enhetstyp, besökta sidor och tidsstämplar, som endast används för säkerhet och för webbplatsens korrekta funktion;\n- statistik, endast om du godkänner analyskakor: användningsdata som samlas in via Google Analytics och anonyma dagliga sidvisningsräknare i vårt back office, som inte innehåller någon IP-adress eller något identifierare för besökaren.\nDe interaktiva designexemplen på webbplatsen körs helt i din webbläsare: mätningarna och klicktestet skickas inte till oss."
       },
       {
         "title": "3. Ändamål med behandlingen",
-        "body": "Dina personuppgifter behandlas för följande ändamål:\n- att besvara kontakt- och offertförfrågningar och hantera den avtalsförberedande relationen;\n- att tillhandahålla och hantera de begärda tjänsterna (Custom Servers, B2B-automatiseringar, Webbdesign, Webbapplikationer, Körbar programvara, SEO-indexering, 360°-marknadsföring Organic & Paid);\n- fakturering, bokföring och uppfyllande av rättsliga skyldigheter;\n- säkerhet och förbättring av webbplatsen och tjänsterna;\n- att skicka kommersiella meddelanden endast när du har lämnat ditt uttryckliga samtycke.\nVi säljer eller hyr aldrig ut dina personuppgifter till tredje part."
+        "body": "Dina personuppgifter behandlas för följande ändamål:\n- besvara kontakt- och offertförfrågningar och hantera det förkontraktuella förhållandet;\n- tillhandahålla och hantera de tjänster du begär (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto och video för evenemang);\n- skicka nyhetsbrevet, endast till personer som har prenumererat och bekräftat sin adress;\n- hantera bokningar och skicka bekräftelse- och påminnelsemejl;\n- fakturering, bokföring och uppfyllande av rättsliga skyldigheter;\n- webbplatsens säkerhet och, endast med ditt samtycke, mätning och förbättring av den.\nVi säljer aldrig dina personuppgifter och lämnar dem inte till tredje part för deras egna ändamål."
       },
       {
         "title": "4. Rättslig grund",
-        "body": "Behandlingen av personuppgifter baseras på följande rättsliga grunder:\n- det samtycke du lämnar när du skickar in ett formulär eller prenumererar på meddelanden (art. 6.1 a GDPR);\n- fullgörande av ett avtal eller åtgärder före avtalets ingående på din begäran (art. 6.1 b GDPR);\n- uppfyllande av en rättslig skyldighet som åligger den personuppgiftsansvarige (art. 6.1 c GDPR), till exempel bokförings- och skatteskyldigheter;\n- den personuppgiftsansvariges berättigade intresse av att besvara affärsförfrågningar och säkerställa webbplatsens säkerhet (art. 6.1 f GDPR)."
+        "body": "Behandlingen grundar sig på följande rättsliga grunder:\n- ditt samtycke: när du prenumererar på nyhetsbrevet (dubbel opt-in: vi behandlar din adress först efter att du har bekräftat den via den länk vi skickar till dig) och när du godkänner analyskakor (artikel 6.1 a GDPR);\n- fullgörande av avtal eller åtgärder före avtalets ingående på din begäran, inklusive att besvara dina förfrågningar och hantera bokningar (artikel 6.1 b GDPR);\n- fullgörande av en rättslig förpliktelse, såsom bokförings- och skatteregler (artikel 6.1 c GDPR);\n- den personuppgiftsansvariges berättigade intresse av att besvara affärsförfrågningar och upprätthålla webbplatsens säkerhet (artikel 6.1 f GDPR)."
       },
       {
-        "title": "5. Mottagare och personuppgiftsbiträden",
-        "body": "Dina personuppgifter kan, endast när det är nödvändigt och i minsta nödvändiga omfattning, lämnas ut till:\n- leverantörer av hosting-, e-post- och kommunikationstjänster;\n- betalnings- och faktureringsleverantörer;\n- professionella rådgivare (juridiska, redovisningsmässiga) som är bundna av tystnadsplikt;\n- behöriga offentliga myndigheter, där lagen kräver det.\nAlla personuppgiftsbiträden är bundna av personuppgiftsbiträdesavtal (DPA) och får endast behandla uppgifterna i enlighet med våra dokumenterade instruktioner."
+        "title": "5. Nyhetsbrev",
+        "body": "Du får nyhetsbrevet endast om du anger din adress i anmälningsformuläret och bekräftar den genom att klicka på knappen i det e-postmeddelande vi skickar till dig. Utan bekräftelse är du inte prenumerant och adressen lagras inte i prenumerantlistan.\nVarje nyhetsbrev innehåller en länk för att avsluta prenumerationen med ett klick; du kan också skriva till hello@core829.net. Efter att du har avslutat prenumerationen behåller vi din adress markerad som avregistrerad, enbart för att säkerställa att vi inte kontaktar dig igen.\nPrenumeranter hanteras via vår e-postleverantör Resend och en kopia av listan finns i vårt back office."
       },
       {
-        "title": "6. Internationella överföringar",
-        "body": "Vi överför inte dina personuppgifter utanför Europeiska ekonomiska samarbetsområdet (EES). När tredjepartsleverantörer behandlar uppgifter för vår räkning är de bundna av lämpliga personuppgiftsbiträdesavtal och, om en överföring sker utanför EES, av lämpliga skyddsåtgärder enligt kapitel V i GDPR."
+        "title": "6. Kakor och analys",
+        "body": "Webbplatsen använder Google Consent Mode: tills du har gjort ett val nekas lagring för analys och marknadsföring och ingen analyskaka sätts. Du kan godkänna, avvisa eller anpassa ditt val i kakbannern. Endast med ditt samtycke till analys mäter vi besök via Google Analytics och räknar de sidor som visas i vårt back office.\nVissa sidor innehåller Trustpilots recensionswidget, en tredjepartstjänst som kan behandla tekniska uppgifter såsom din IP-adress enligt sin egen integritetspolicy. Närmare information om varje kaka finns i vår cookiepolicy."
       },
       {
-        "title": "7. Lagring av uppgifter",
-        "body": "Personuppgifter som samlas in via formulären lagras endast under den tid som krävs för att besvara förfrågningar och hantera eventuella avtalsrelationer, och i vilket fall som helst inte längre än vad lagen kräver.\nBokförings- och skatteuppgifter lagras under de perioder som gällande lagstiftning kräver. Vid utgången av lagringsperioden raderas eller anonymiseras uppgifterna på ett säkert sätt."
+        "title": "7. Mottagare och personuppgiftsbiträden",
+        "body": "Dina personuppgifter kan delas, endast när det är nödvändigt och i den minsta omfattning som krävs, med:\n- våra infrastruktur- och programvaruleverantörer: Vercel (webbhotell för webbplatsen), Convex (databas för vårt back office och vår kundportal), Resend (transaktionella e-postmeddelanden och nyhetsbrev), Google (analys, endast med ditt samtycke) och Trustpilot (recensionswidget);\n- våra interna aviserings- och kundrelationssystem, som används för att hantera dina förfrågningar;\n- leverantörer av betalnings- och faktureringstjänster;\n- professionella rådgivare (juridiska, redovisning) som är bundna av tystnadsplikt;\n- behöriga offentliga myndigheter, när det krävs enligt lag.\nAlla personuppgiftsbiträden är bundna av personuppgiftsbiträdesavtal (DPA) och får behandla uppgifter endast enligt våra dokumenterade instruktioner."
       },
       {
-        "title": "8. Dina rättigheter",
-        "body": "Enligt GDPR har du rätt att:\n- få tillgång till dina personuppgifter (art. 15);\n- få felaktiga uppgifter rättade (art. 16);\n- få dina uppgifter raderade (art. 17);\n- få behandlingen begränsad (art. 18);\n- få dataportabilitet (art. 20);\n- göra invändningar mot behandlingen (art. 21);\n- när som helst återkalla ditt samtycke, utan att det påverkar lagligheten av den behandling som grundats på samtycket och utförts före återkallandet.\nDu kan utöva dessa rättigheter genom att skriva till hello@core829.net. Vi svarar inom 30 dagar."
+        "title": "8. Internationella överföringar",
+        "body": "Vissa av våra leverantörer är etablerade eller använder infrastruktur utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA. I dessa fall sker överföringen endast på grundval av ett beslut av Europeiska kommissionen om adekvat skyddsnivå (såsom EU-US Data Privacy Framework) eller standardavtalsklausuler enligt kapitel V i GDPR, tillsammans med lämpliga kompletterande skyddsåtgärder när det behövs."
       },
       {
-        "title": "9. Datasäkerhet",
-        "body": "Vi genomför lämpliga tekniska och organisatoriska åtgärder för att skydda dina personuppgifter mot obehörig åtkomst, ändring, utlämnande eller förstörelse, i enlighet med art. 32 GDPR. Dessa åtgärder omfattar säker kommunikation (HTTPS), åtkomstkontroller och regelbundna översyner av våra säkerhetsrutiner."
+        "title": "9. Lagring av uppgifter",
+        "body": "Förfrågningar som skickas via formulären sparas så länge som det behövs för att besvara dem och för att hantera eventuella avtal som följer av dem, och i vilket fall inte längre än 24 månader efter den senaste kontakten, om inte en längre period krävs enligt lag eller för att försvara ett rättsligt anspråk.\nNyhetsbrevsuppgifter sparas tills du avslutar din prenumeration; den ovan beskrivna markeringen om avregistrering sparas för att undvika att skicka fler meddelanden till dig. Bokningsuppgifter sparas under den tid som behövs för att genomföra mötet och för den uppföljning det ger upphov till.\nBokförings- och skatteuppgifter sparas under de perioder som krävs enligt lag. Vid utgången av lagringstiden raderas eller anonymiseras uppgifterna på ett säkert sätt."
       },
       {
-        "title": "10. Ändringar i denna policy",
-        "body": "Denna integritetspolicy kan uppdateras då och då. Alla ändringar publiceras på denna sida med uppdaterat datum. Vi uppmanar dig att regelbundet granska denna sida."
+        "title": "10. Dina rättigheter",
+        "body": "Enligt GDPR har du rätt att:\n- få tillgång till dina personuppgifter (artikel 15);\n- få felaktiga uppgifter rättade (artikel 16);\n- få dina uppgifter raderade (artikel 17);\n- begränsa behandlingen (artikel 18);\n- dataportabilitet (artikel 20);\n- invända mot behandlingen (artikel 21);\n- när som helst återkalla ditt samtycke, utan att detta påverkar lagligheten av den behandling som grundats på samtycke innan det återkallades; du kan ändra dina kakval i kakbannern och avsluta prenumerationen på nyhetsbrevet via länken i varje e-postmeddelande.\nDu kan utöva dessa rättigheter genom att skriva till hello@core829.net. Vi svarar inom 30 dagar."
       },
       {
-        "title": "11. Klagomål",
-        "body": "Om du anser att behandlingen av dina personuppgifter strider mot GDPR har du rätt att lämna in ett klagomål till Rumäniens nationella tillsynsmyndighet för behandling av personuppgifter (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, eller till tillsynsmyndigheten i det land där du är bosatt."
+        "title": "11. Datasäkerhet",
+        "body": "Vi vidtar lämpliga tekniska och organisatoriska åtgärder för att skydda dina personuppgifter mot obehörig åtkomst, ändring, avslöjande eller förstörelse, enligt artikel 32 i GDPR. Dessa åtgärder omfattar krypterad kommunikation (HTTPS), digitalt signerad kommunikation mellan webbplatsen och vårt back office, åtkomstkontroller som är förbehållna behörig personal samt regelbundna översyner av våra säkerhetsrutiner."
+      },
+      {
+        "title": "12. Ändringar av denna policy",
+        "body": "Denna integritetspolicy kan uppdateras från tid till annan. Varje ändring publiceras på denna sida tillsammans med datumet för uppdateringen. Vi uppmanar dig att regelbundet läsa denna sida."
+      },
+      {
+        "title": "13. Klagomål",
+        "body": "Om du anser att behandlingen av dina personuppgifter strider mot GDPR har du rätt att lämna in ett klagomål till den rumänska nationella tillsynsmyndigheten för behandling av personuppgifter (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Rumänien, eller till tillsynsmyndigheten på din hemort."
       }
     ]
   },
@@ -958,7 +969,10 @@
     "errorDesc": "Försök igen eller skriv direkt till hello@core829.net.",
     "errorMailCta": "Skicka e-post till oss",
     "validationRequired": "Detta fält är obligatoriskt",
-    "validationEmail": "Ange en giltig e-postadress"
+    "validationEmail": "Ange en giltig e-postadress",
+    "serviceAi": "AI för företag",
+    "serviceEvents": "Foto och video för evenemang",
+    "serviceCustom": "Skräddarsydd analys"
   },
   "errorPage": {
     "kicker": "Fel",
@@ -989,5 +1003,467 @@
         "d": "Inspelade i vår egen studio"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Nyhetsbrev",
+    "title": "Design, mjukvara och digital tillväxt. Då och då.",
+    "subtitle": "Artiklar skrivna av CORE829-teamet om det som faktiskt fungerar: design som konverterar, mjukvara som håller, automatiseringar som sparar tid. Ingen spam, inget utfyllnadsmaterial.",
+    "whatTitle": "Det här får du",
+    "points": [
+      {
+        "t": "En idé i taget",
+        "d": "Varje utgåva utgår från ett konkret problem och slutar med något du kan använda direkt."
+      },
+      {
+        "t": "Före och efter",
+        "d": "Designexempel som analyseras i detalj: vad som förändras, varför och hur det mäts."
+      },
+      {
+        "t": "Bakom kulisserna",
+        "d": "Metoden, verktygen och de tekniska valen vi arbetar med, utan onödig jargong."
+      }
+    ],
+    "frequency": "Frekvens: högst två e-postmeddelanden i månaden. Avsluta prenumerationen med ett klick när som helst.",
+    "formLabel": "Prenumeration på nyhetsbrev",
+    "emailLabel": "Din e-postadress",
+    "emailPlaceholder": "namn@foretag.se",
+    "consent": "Jag samtycker till att få CORE829 SRL:s nyhetsbrev via e-post. Jag har läst <privacy>integritetspolicyn</privacy> och kan när som helst återkalla mitt samtycke.",
+    "submit": "Prenumerera",
+    "submitting": "Skickar…",
+    "successTitle": "Kolla din inkorg",
+    "successDesc": "Vi har skickat ett e-postmeddelande till {email}. Klicka på knappen i det för att bekräfta din prenumeration: tills du bekräftar skriver vi inte till dig.",
+    "errorInvalid": "Kontrollera e-postadressen: den verkar inte vara giltig.",
+    "errorRate": "För många försök i rad. Försök igen om en minut.",
+    "errorConfig": "Tjänsten är inte tillgänglig just nu. Skriv till oss på",
+    "errorGeneric": "Vi kunde inte slutföra prenumerationen. Försök igen eller skriv till oss på",
+    "confirmTitle": "Bekräfta din prenumeration",
+    "confirmDesc": "Ett sista steg: bekräfta att du vill få CORE829:s nyhetsbrev.",
+    "confirmButton": "Bekräfta prenumeration",
+    "confirmDone": "Prenumerationen är bekräftad",
+    "confirmDoneDesc": "Tack! Du får nästa utgåva. Under tiden finns de senaste artiklarna här.",
+    "unsubTitle": "Vill du avsluta prenumerationen?",
+    "unsubDesc": "Du slutar få CORE829:s nyhetsbrev. Du kan prenumerera igen när du vill.",
+    "unsubButton": "Avsluta min prenumeration",
+    "unsubDone": "Prenumerationen är avslutad",
+    "unsubDoneDesc": "Du får inte längre nyhetsbrevet. Vi beklagar att du lämnar oss: vill du berätta varför är du välkommen att skriva till oss.",
+    "invalidTitle": "Länken är ogiltig eller har gått ut",
+    "invalidDesc": "Länken är inte längre giltig (bekräftelser gäller i 7 dagar). Du kan prenumerera igen från nyhetsbrevssidan.",
+    "tryAgain": "Tillbaka till nyhetsbrevet",
+    "goBlog": "Läs bloggen",
+    "footerTitle": "Nyhetsbrev",
+    "footerDesc": "Ett e-postmeddelande i månaden om design, mjukvara och tillväxt.",
+    "postCtaTitle": "Var det här användbart?",
+    "postCtaDesc": "Få nya artiklar direkt i din inkorg."
+  },
+  "blog": {
+    "kicker": "Blogg",
+    "title": "Idéer som fungerar, väl förklarade.",
+    "subtitle": "Design, mjukvara och digital tillväxt: praktiska artiklar skrivna av CORE829-teamet, med exempel du kan testa själv.",
+    "searchLabel": "Sök i artiklarna",
+    "searchPlaceholder": "Sök efter ett ämne…",
+    "tagsLabel": "Filtrera efter ämne",
+    "allTags": "Alla",
+    "results": "{count, plural, =0 {Inga artiklar} one {# artikel} other {# artiklar}}",
+    "noResults": "Ingen artikel matchar din sökning. Prova en annan term eller välj ”Alla”.",
+    "clear": "Rensa filter",
+    "readMinutes": "{min} min läsning",
+    "by": "av {author}",
+    "published": "Publicerad {date}",
+    "updated": "Uppdaterad {date}",
+    "featured": "Utvald",
+    "readArticle": "Läs artikeln",
+    "toc": "I den här artikeln",
+    "share": "Dela",
+    "copyLink": "Kopiera länk",
+    "copied": "Länken kopierad",
+    "shareLinkedin": "Dela på LinkedIn",
+    "shareEmail": "Skicka via e-post",
+    "shareNative": "Dela…",
+    "anchorCopy": "Kopiera länken till det här avsnittet",
+    "related": "Fortsätt läsa",
+    "backToBlog": "Alla artiklar",
+    "englishNote": "Artiklarna är skrivna på engelska.",
+    "rss": "RSS-flöde",
+    "breadcrumb": "Sökväg",
+    "home": "Startsida",
+    "ctaTitle": "Vill du ha en bedömning av din egen webbplats?",
+    "ctaDesc": "Vi går igenom din viktigaste sida tillsammans med dig och berättar vad vi skulle ändra först.",
+    "ctaButton": "Kontakta oss",
+    "examplesTitle": "Se exemplen före/efter",
+    "examplesButton": "Öppna exemplen"
+  },
+  "examples": {
+    "kicker": "Designexempel",
+    "title": "Före och efter: se skillnaden, mät den, testa den.",
+    "subtitle": "Tre interaktiva exempel jämför en ”traditionell” webbplats med samma innehåll formgivet på det sätt vi arbetar. Inga påhittade siffror: mätningarna görs live, i din webbläsare.",
+    "disclaimer": "Exemplen är mockups som vi har byggt för att illustrera de vanligaste misstagen: de är inte riktiga företags webbplatser och representerar ingen konkurrent.",
+    "caseOf": "Exempel {n} av {total}",
+    "before": "Före",
+    "after": "Efter",
+    "traditional": "Traditionell webbplats",
+    "core829": "CORE829-design",
+    "modeLabel": "Jämförelseläge",
+    "modeSlider": "Reglage",
+    "modeSide": "Sida vid sida",
+    "deviceLabel": "Enhet",
+    "desktop": "Dator",
+    "mobile": "Mobil",
+    "sliderLabel": "Jämförelse före och efter: flytta handtaget",
+    "sliderHelp": "Dra i handtaget eller använd tangentbordets piltangenter.",
+    "pinsTitle": "Varför det är byggt så här",
+    "pinsHelp": "Tryck på siffrorna i designen ”Efter” för att läsa designbeslutet.",
+    "pinLabel": "Designbeslut {n}: {title}",
+    "auditTitle": "Mätt live",
+    "auditHelp": "Värden som läses från koden i de två mockuparna, direkt i din webbläsare. Referenser: WCAG 2.2 och Apples riktlinjer (tryckyta).",
+    "metric": "Mått",
+    "threshold": "Referens",
+    "pass": "Uppfyller",
+    "fail": "Uppfyller inte",
+    "mContrast": "Lägsta textkontrast",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Minsta tryckyta",
+    "mTapRef": "≥ 44 px (Apple), minst 24 px (WCAG 2.5.8)",
+    "mFont": "Minsta text",
+    "mFontRef": "≥ 14 px rekommenderas",
+    "mCta": "Konkurrerande huvudåtgärder ovanför vecket",
+    "mCtaRef": "1 (en enda huvudåtgärd)",
+    "mFields": "Fält att fylla i",
+    "mFieldsRef": "Bara det som behövs (≤ 4)",
+    "mCols": "Datakolumner i tabellen",
+    "mColsRef": "Bara de viktigaste (≤ 4)",
+    "testTitle": "Testa själv: ett klicktest",
+    "testIntro": "Du har en uppgift att utföra i två versioner (i slumpmässig ordning). Vi mäter hur lång tid det tar och hur många felklick du gör. Testet stannar på din enhet: ingenting skickas någonstans.",
+    "testTask": "Din uppgift",
+    "testStart": "Starta testet",
+    "testAgain": "Gör om testet",
+    "testStep": "Version {n} av 2: klicka på rätt knapp så snabbt du kan.",
+    "testGo": "Kör",
+    "testRunning": "Tiden går. Klicka på rätt knapp.",
+    "testResultsTitle": "Ditt resultat",
+    "testTime": "Tid",
+    "testMisses": "Felklick",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Med CORE829-designen var du snabbare ({a} s mot {b} s) med lika många eller färre misstag.",
+    "testVerdictSlower": "Den här gången blev tiderna annorlunda ({a} s mot {b} s): ett enda test är ingen statistik, och du kände redan till uppgiften. Gör om testet eller titta på mätningarna ovan.",
+    "testCaveat": "Ett enda test är ingen statistik: på din webbplats mäter vi med riktiga människor, på riktiga enheter.",
+    "textAlt": "Beskrivning i ord",
+    "ctaTitle": "Vill du ha den här jämförelsen för din egen webbplats?",
+    "ctaDesc": "Vi analyserar din viktigaste sida och visar dig, med mätningar och en före/efter-jämförelse, vad som skulle förändras.",
+    "ctaButton": "Begär en analys",
+    "embedOpen": "Öppna alla exempel",
+    "cases": {
+      "home": {
+        "title": "Startsida för ett tjänsteföretag",
+        "summary": "Samma innehåll, två designer: till vänster en ”traditionell” startsida med de vanligaste bristerna, till höger samma sida omarbetad.",
+        "goal": "Begär offert",
+        "task": "Hitta och klicka på knappen för att begära en offert.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "En kort meny",
+            "d": "Fyra alternativ i stället för åtta: färre val, snabbare beslut. Offertförfrågan finns alltid till hands."
+          },
+          {
+            "id": "headline",
+            "t": "En rubrik om kunden",
+            "d": "Den berättar vad läsaren får och hur snabbt, inte hur många år företaget har funnits. Mycket hög kontrast, stor storlek."
+          },
+          {
+            "id": "cta",
+            "t": "En huvudåtgärd",
+            "d": "En enda fylld, stor knapp; alternativet är en textlänk. När det finns två val är det rätta uppenbart."
+          },
+          {
+            "id": "proof",
+            "t": "Bevis, inte slagord",
+            "d": "Tre konkreta, kontrollerbara löften i stället för generiska fraser. Varje block har en generös tryckyta."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Hem",
+              "Om oss",
+              "Historia",
+              "Tjänster",
+              "Branscher",
+              "Kunder",
+              "Nyheter",
+              "Kontakt"
+            ],
+            "headline": "Vi tjänar företag sedan 1998",
+            "sub": "Integrerade lösningar för varje affärsbehov, med professionalism och passion",
+            "ctas": [
+              "Ring oss",
+              "Ladda ner katalogen",
+              "Prenumerera på nyhetsbrevet",
+              "Begär offert",
+              "Medlemsområde"
+            ],
+            "news": "Senaste nytt",
+            "items": [
+              "Nytt driftcenter!",
+              "Vi är på 2026 års mässa",
+              "God jul och gott nytt år"
+            ],
+            "follow": "Följ oss på",
+            "slide": "Bild 1 av 5"
+          },
+          "after": {
+            "menu": [
+              "Tjänster",
+              "Referenser",
+              "Metod",
+              "Kontakt"
+            ],
+            "navCta": "Få offert",
+            "kicker": "Digitala tjänster för företag",
+            "headline": "En tydlig offert, utan omskrivningar",
+            "sub": "Vi utformar och driver ditt företags digitala tjänster. Berätta vad du behöver så svarar vi skriftligen.",
+            "cta": "Begär offert",
+            "secondary": "Se hur vi arbetar",
+            "proof": [
+              {
+                "t": "Skriftlig offert",
+                "d": "Tydliga poster, tidsplan och kostnader innan vi börjar."
+              },
+              {
+                "t": "En kontaktperson",
+                "d": "En person som känner till ditt projekt."
+              },
+              {
+                "t": "Inga dolda kostnader",
+                "d": "Det du läser är det du betalar."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Boka en rådgivning",
+        "summary": "Ett bokningsformulär är den plats där de flesta förfrågningar går förlorade. Till vänster ett traditionellt, till höger samma formulär omarbetat.",
+        "goal": "Bekräfta bokningen",
+        "task": "Fyll i bokningen och klicka på den sista knappen för att bekräfta.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Etiketter som alltid syns",
+            "d": "Fältets namn står kvar ovanför fältet även medan du skriver. I det traditionella formuläret försvinner det så fort du börjar (det var en grå platshållartext)."
+          },
+          {
+            "id": "chips",
+            "t": "Välj med ett tryck",
+            "d": "Datum och tid är stora knappar i stället för rullistor som måste öppnas och bläddras i. På mobilen fungerar det med tummen."
+          },
+          {
+            "id": "button",
+            "t": "En knapp du ser",
+            "d": "Minst 48 px hög, med en text som säger vad som händer (”Bekräfta bokning”) i stället för ”Skicka”."
+          },
+          {
+            "id": "reassure",
+            "t": "Vad som händer sedan",
+            "d": "En rad som tar bort osäkerheten: en bekräftelse kommer direkt och bokningen kan ändras eller avbokas."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "BEGÄRAN OM TID",
+            "intro": "Fyll i alla fält noggrant. Fält markerade med * är obligatoriska enligt lag.",
+            "fields": [
+              "Förnamn *",
+              "Efternamn *",
+              "Adress *",
+              "Postnummer *",
+              "Ort *",
+              "Län *",
+              "Telefon *",
+              "E-post *",
+              "Bekräfta e-post *",
+              "Företag",
+              "Momsnummer",
+              "Anteckningar"
+            ],
+            "privacy": "Jag intygar att jag har läst informationen enligt EU-förordning 2016/679",
+            "submit": "Skicka",
+            "legal": "Uppgifterna behandlas i enlighet med gällande lagstiftning."
+          },
+          "after": {
+            "title": "Boka en rådgivning",
+            "steps": [
+              "Välj",
+              "Dina uppgifter",
+              "Bekräfta"
+            ],
+            "dayLabel": "Dag",
+            "days": [
+              "Mån 8",
+              "Tis 9",
+              "Ons 10",
+              "Tors 11"
+            ],
+            "timeLabel": "Tid",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Namn",
+            "emailLabel": "E-post",
+            "consent": "Jag samtycker till att bli kontaktad om den här förfrågan",
+            "submit": "Bekräfta bokning",
+            "reassure": "Du får en bekräftelse via e-post direkt, med en länk för att ändra eller avboka."
+          }
+        }
+      },
+      "dash": {
+        "title": "Kundområde: följ dina projekt",
+        "summary": "En översikt finns för att svara på ”hur långt har vi kommit?” på några sekunder. Till vänster en traditionell tabell, till höger samma information omarbetad.",
+        "goal": "Godkänn leveransen",
+        "task": "Hitta projektet som väntar på godkännande och klicka på knappen för att godkänna det.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Svaret först",
+            "d": "Tre siffror högst upp svarar direkt på ”hur långt har vi kommit?”. Detaljerna finns kvar nedanför, i stället för att ersätta svaret."
+          },
+          {
+            "id": "status",
+            "t": "Statusar som går att läsa",
+            "d": "En etikett med text och färg (aldrig bara färg) i stället för koder och celler som måste tydas."
+          },
+          {
+            "id": "action",
+            "t": "Åtgärden finns där du behöver den",
+            "d": "”Godkänn leverans” visas bredvid projektet som kräver det, stor och med tydlig text."
+          },
+          {
+            "id": "density",
+            "t": "Färre kolumner, mer utrymme",
+            "d": "Nio kolumner blir de tre som verkligen spelar roll; resten öppnas vid behov. Texten går aldrig under 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektlista",
+            "tabs": [
+              "Alla",
+              "Aktiva",
+              "Avslutade",
+              "Arkiv"
+            ],
+            "cols": [
+              "ID",
+              "Kund",
+              "Ref.",
+              "Status",
+              "Start",
+              "Slut",
+              "Tim",
+              "Kostnad",
+              "Åtg."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "PÅGÅR",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3 360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1 440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "LEVER.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5 280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "PÅGÅR",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "PAUS",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hej Marco",
+            "sub": "Så här ligger dina projekt till.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktiva projekt"
+              },
+              {
+                "n": "1",
+                "l": "Väntar på dig"
+              },
+              {
+                "n": "15 dec",
+                "l": "Nästa deadline"
+              }
+            ],
+            "listTitle": "Dina projekt",
+            "items": [
+              {
+                "t": "Webbplats för verksamheten",
+                "s": "Pågår",
+                "k": "progress"
+              },
+              {
+                "t": "Bokningsapp",
+                "s": "Att godkänna",
+                "k": "review"
+              },
+              {
+                "t": "Nyhetsbrevskampanj",
+                "s": "Levererad",
+                "k": "done"
+              }
+            ],
+            "approve": "Godkänn leverans",
+            "details": "Detaljer"
+          }
+        }
+      }
+    }
   }
 }

@@ -33,7 +33,10 @@
     "bookCta": "Book a call",
     "informazioni": "Information",
     "clientArea": "Client area",
-    "internalArea": "Reserved area"
+    "internalArea": "Reserved area",
+    "resources": "Resources",
+    "examples": "Design examples",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "New: Custom Servers built with Intel and NVIDIA partners",
@@ -675,50 +678,58 @@
   "privacy": {
     "title": "Privacy Policy",
     "updated": "Last updated: {date}",
-    "intro": "This Privacy Policy explains how CORE829 SRL collects, uses and protects personal data, in full compliance with the GDPR (EU Regulation 2016/679) and Romanian Law no. 190/2018 on personal data protection. This policy applies to the website core829.net and to all services offered by CORE829 SRL.",
+    "intro": "This Privacy Policy explains how CORE829 SRL collects, uses and protects personal data when you use the website core829.net, fully in line with the GDPR (Regulation (EU) 2016/679) and Romanian Law No. 190/2018. It also covers the services linked from the site: the booking system at bookings.core829.net and the client portal at portal.core829.net.",
     "sections": [
       {
-        "title": "1. Data Controller",
-        "body": "CORE829 SRL, with registered office at Str. Mihai Eminescu, 10, Roman, Romania, registered with the Trade Register under no. J2026029428009, CUI/CIF 54616345, is the data controller for the personal data processed through this website and through its services, in accordance with Art. 4(7) GDPR.\nYou can contact the controller by email at hello@core829.net or by telephone at +40 766 668 482 / +39 375 946 8881."
+        "title": "1. Data controller",
+        "body": "CORE829 SRL, registered office at Str. Mihai Eminescu, 10, Roman, Romania, registered with the Trade Register under no. J2026029428009, CUI/CIF 54616345, is the controller of the personal data processed through this website and its services, under Art. 4(7) GDPR.\nYou can contact the controller by email at hello@core829.net or by phone on +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Data we collect",
-        "body": "We collect only the data strictly necessary for the purposes described below:\n- data you provide voluntarily through the contact, quote request and consultation forms: name, email address, company, service of interest, estimated budget and the content of your message;\n- data you provide in the context of a contractual relationship: invoicing details, billing address, VAT number, contact data;\n- minimal technical data collected automatically: IP address, browser type and version, device type, pages visited and timestamps, used exclusively for the security and correct operation of the website."
+        "body": "We collect only the data strictly necessary for the purposes described below:\n- contact, quote and consultation forms: name, email, company, service of interest (including the \"custom analysis\" option), indicative budget, the content of your message and the language of the page you used;\n- newsletter: email address, language, the page or block where you signed up and the date you confirmed;\n- bookings made at bookings.core829.net: name, email, chosen time slot, time zone and any notes you add;\n- contractual relationship: billing details, billing address, VAT number, contact details;\n- minimal technical data collected automatically by our hosting provider: IP address, browser type and version, device type, pages visited and timestamps, used only for security and for the correct operation of the site;\n- statistics, only if you accept analytics cookies: usage data collected through Google Analytics and anonymous daily page-view counters in our back office, which contain no IP address and no identifier of the visitor.\nThe interactive design examples on the site run entirely in your browser: the measurements and the click test are not sent to us."
       },
       {
         "title": "3. Purposes of processing",
-        "body": "Your personal data is processed for the following purposes:\n- responding to contact and quote requests and managing the pre-contractual relationship;\n- providing and managing the requested services (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- invoicing, accounting and compliance with legal obligations;\n- security and improvement of the website and services;\n- sending commercial communications only where you have given your explicit consent.\nWe never sell or rent your personal data to third parties."
+        "body": "Your personal data is processed for the following purposes:\n- replying to contact and quote requests and handling the pre-contractual relationship;\n- providing and managing the services you request (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, photo and video for events);\n- sending the newsletter, only to people who subscribed and confirmed their address;\n- managing bookings and sending confirmation and reminder emails;\n- billing, accounting and compliance with legal obligations;\n- security of the site and, only with your consent, measuring and improving it.\nWe never sell your personal data or pass it to third parties for their own purposes."
       },
       {
         "title": "4. Legal basis",
-        "body": "The processing of personal data is based on the following legal bases:\n- the consent you give when submitting a form or subscribing to communications (Art. 6(1)(a) GDPR);\n- the performance of a contract or pre-contractual measures taken at your request (Art. 6(1)(b) GDPR);\n- compliance with a legal obligation to which the controller is subject (Art. 6(1)(c) GDPR), for example accounting and tax obligations;\n- the legitimate interest of the controller in responding to business requests and ensuring the security of the website (Art. 6(1)(f) GDPR)."
+        "body": "Processing is based on the following legal grounds:\n- your consent: when you subscribe to the newsletter (double opt-in: we process your address only after you confirm it from the link we send you) and when you accept analytics cookies (Art. 6(1)(a) GDPR);\n- performance of a contract or pre-contractual measures taken at your request, including replying to your requests and managing bookings (Art. 6(1)(b) GDPR);\n- compliance with a legal obligation, such as accounting and tax rules (Art. 6(1)(c) GDPR);\n- the controller's legitimate interest in answering business requests and keeping the site secure (Art. 6(1)(f) GDPR)."
       },
       {
-        "title": "5. Recipients and data processors",
-        "body": "Your personal data may be communicated, only where necessary and to the minimum extent required, to:\n- providers of hosting, email and communication services;\n- payment and invoicing providers;\n- professional advisors (legal, accounting) bound by professional secrecy;\n- competent public authorities, where required by law.\nAll data processors are bound by data processing agreements (DPA) and may process the data only on our documented instructions."
+        "title": "5. Newsletter",
+        "body": "You receive the newsletter only if you enter your address in the sign-up form and confirm it by clicking the button in the email we send you. Without confirmation you are not subscribed and the address is not stored in the subscribers list.\nEvery newsletter contains a link to unsubscribe in one click; you can also write to hello@core829.net. After you unsubscribe we keep your address marked as unsubscribed, only to make sure we do not write to you again.\nSubscribers are managed through our email provider Resend and a copy of the list is kept in our back office."
       },
       {
-        "title": "6. International transfers",
-        "body": "We do not transfer your personal data outside the European Economic Area (EEA). Where third-party service providers process data on our behalf, they are bound by appropriate data processing agreements and, where a transfer outside the EEA occurs, by appropriate safeguards under Chapter V of the GDPR."
+        "title": "6. Cookies and analytics",
+        "body": "The site uses Google Consent Mode: until you choose, analytics and marketing storage is denied and no analytics cookie is set. You can accept, refuse or customise your choice in the cookie banner. Only with your consent for analytics do we measure visits through Google Analytics and count the pages viewed in our back office.\nSome pages include the Trustpilot review widget, a third-party service that may process technical data such as your IP address according to its own privacy policy. Details on each cookie are in our Cookie Policy."
       },
       {
-        "title": "7. Data retention",
-        "body": "Personal data collected through the forms is retained only for the time necessary to respond to requests and manage any contractual relationship, and in any case no longer than required by law.\nAccounting and fiscal data are retained for the periods required by applicable law. At the end of the retention period, the data is securely deleted or anonymised."
+        "title": "7. Recipients and processors",
+        "body": "Your personal data may be shared, only where necessary and to the minimum extent required, with:\n- our infrastructure and software providers: Vercel (hosting of the site), Convex (database of our back office and client portal), Resend (transactional and newsletter email), Google (analytics, only with your consent) and Trustpilot (reviews widget);\n- our internal notification and customer relationship management systems, used to handle your requests;\n- payment and invoicing providers;\n- professional advisers (legal, accounting) bound by professional secrecy;\n- competent public authorities, where required by law.\nAll processors are bound by data processing agreements (DPAs) and may process data only on our documented instructions."
       },
       {
-        "title": "8. Your rights",
-        "body": "Under the GDPR you have the right to:\n- access your personal data (Art. 15);\n- rectify inaccurate data (Art. 16);\n- erase your data (Art. 17);\n- restrict processing (Art. 18);\n- data portability (Art. 20);\n- object to processing (Art. 21);\n- withdraw your consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal.\nYou can exercise these rights by writing to hello@core829.net. We will respond within 30 days."
+        "title": "8. International transfers",
+        "body": "Some of our providers are established or use infrastructure outside the European Economic Area, in particular in the United States. In these cases the transfer takes place only on the basis of an adequacy decision of the European Commission (such as the EU-US Data Privacy Framework) or of the Standard Contractual Clauses under Chapter V GDPR, together with appropriate additional safeguards where needed."
       },
       {
-        "title": "9. Data security",
-        "body": "We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure or destruction, in accordance with Art. 32 GDPR. These measures include secure communications (HTTPS), access controls and periodic reviews of our security practices."
+        "title": "9. Data retention",
+        "body": "Requests sent through the forms are kept for as long as needed to reply and to manage any resulting contract, and in any case no longer than 24 months after the last contact, unless a longer period is required by law or to defend a right.\nNewsletter data is kept until you unsubscribe; the unsubscribed marker described above is kept to avoid sending you further messages. Booking data is kept for the time needed to carry out the appointment and for the follow-up it generates.\nAccounting and tax data are kept for the periods required by law. At the end of the retention period data is securely deleted or anonymised."
       },
       {
-        "title": "10. Changes to this policy",
-        "body": "This Privacy Policy may be updated from time to time. Any change will be published on this page with the updated date. We invite you to review this page periodically."
+        "title": "10. Your rights",
+        "body": "Under the GDPR you have the right to:\n- access your personal data (Art. 15);\n- rectify inaccurate data (Art. 16);\n- obtain erasure of your data (Art. 17);\n- restrict processing (Art. 18);\n- data portability (Art. 20);\n- object to processing (Art. 21);\n- withdraw your consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal; you can change your cookie choices from the cookie banner and unsubscribe from the newsletter with the link in every email.\nYou can exercise these rights by writing to hello@core829.net. We will reply within 30 days."
       },
       {
-        "title": "11. Complaints",
+        "title": "11. Data security",
+        "body": "We adopt appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure or destruction, under Art. 32 GDPR. These measures include encrypted communications (HTTPS), digitally signed communication between the website and our back office, access controls reserved to authorised staff and periodic reviews of our security practices."
+      },
+      {
+        "title": "12. Changes to this policy",
+        "body": "This Privacy Policy may be updated from time to time. Any change will be published on this page with the date of the update. We invite you to check this page periodically."
+      },
+      {
+        "title": "13. Complaints",
         "body": "If you believe that the processing of your personal data violates the GDPR, you have the right to lodge a complaint with the Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bucharest, Romania, or with the supervisory authority of your place of residence."
       }
     ]
@@ -1243,7 +1254,10 @@
     "errorDesc": "Please try again, or write to us directly at hello@core829.net.",
     "errorMailCta": "Email us instead",
     "validationRequired": "This field is required",
-    "validationEmail": "Enter a valid email address"
+    "validationEmail": "Enter a valid email address",
+    "serviceAi": "AI for businesses",
+    "serviceEvents": "Photo & video for events",
+    "serviceCustom": "Custom analysis"
   },
   "errorPage": {
     "kicker": "Error",
@@ -1490,5 +1504,467 @@
       }
     ],
     "cta": "Discover custom servers"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, software and digital growth. Once in a while.",
+    "subtitle": "Articles written by the CORE829 team about what actually works: design that converts, software that holds up, automations that save time. No spam, no filler.",
+    "whatTitle": "What you'll get",
+    "points": [
+      {
+        "t": "One idea at a time",
+        "d": "Every issue starts from a concrete problem and ends with something you can apply right away."
+      },
+      {
+        "t": "Before and after",
+        "d": "Design examples analysed in detail: what changes, why, and how it is measured."
+      },
+      {
+        "t": "Behind the scenes",
+        "d": "The method, tools and technical choices we work with, without needless jargon."
+      }
+    ],
+    "frequency": "Frequency: two emails a month at most. Unsubscribe with one click, any time.",
+    "formLabel": "Newsletter subscription",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "name@company.com",
+    "consent": "I agree to receive the CORE829 SRL newsletter by email. I have read the <privacy>privacy policy</privacy>: I can withdraw my consent at any time.",
+    "submit": "Subscribe",
+    "submitting": "Sending…",
+    "successTitle": "Check your inbox",
+    "successDesc": "We sent an email to {email}. Click the button in it to confirm your subscription: until you confirm, we won't write to you.",
+    "errorInvalid": "Please check the email address: it doesn't look valid.",
+    "errorRate": "Too many attempts in a row. Try again in a minute.",
+    "errorConfig": "The service is unavailable right now. Write to us at",
+    "errorGeneric": "We couldn't complete the subscription. Try again or write to us at",
+    "confirmTitle": "Confirm your subscription",
+    "confirmDesc": "One last step: confirm that you want to receive the CORE829 newsletter.",
+    "confirmButton": "Confirm subscription",
+    "confirmDone": "Subscription confirmed",
+    "confirmDoneDesc": "Thank you! You'll get the next issue. In the meantime, here are the latest articles.",
+    "unsubTitle": "Want to unsubscribe?",
+    "unsubDesc": "You will stop receiving the CORE829 newsletter. You can subscribe again whenever you like.",
+    "unsubButton": "Unsubscribe me",
+    "unsubDone": "You're unsubscribed",
+    "unsubDoneDesc": "You won't receive the newsletter anymore. We're sorry to see you go: if you'd like to tell us why, write to us.",
+    "invalidTitle": "Link not valid or expired",
+    "invalidDesc": "The link is no longer valid (confirmations last 7 days). You can subscribe again from the newsletter page.",
+    "tryAgain": "Back to the newsletter",
+    "goBlog": "Read the blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "One email a month on design, software and growth.",
+    "postCtaTitle": "Found this useful?",
+    "postCtaDesc": "Get new articles straight to your inbox."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ideas that work, explained well.",
+    "subtitle": "Design, software and digital growth: practical articles written by the CORE829 team, with examples you can try.",
+    "searchLabel": "Search the articles",
+    "searchPlaceholder": "Search for a topic…",
+    "tagsLabel": "Filter by topic",
+    "allTags": "All",
+    "results": "{count, plural, =0 {No articles} one {# article} other {# articles}}",
+    "noResults": "No article matches your search. Try another term or choose “All”.",
+    "clear": "Clear filters",
+    "readMinutes": "{min} min read",
+    "by": "by {author}",
+    "published": "Published on {date}",
+    "updated": "Updated on {date}",
+    "featured": "Featured",
+    "readArticle": "Read the article",
+    "toc": "In this article",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "shareLinkedin": "Share on LinkedIn",
+    "shareEmail": "Send by email",
+    "shareNative": "Share…",
+    "anchorCopy": "Copy the link to this section",
+    "related": "Keep reading",
+    "backToBlog": "All articles",
+    "englishNote": "These articles are written in English.",
+    "rss": "RSS feed",
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "ctaTitle": "Want a view on your own website?",
+    "ctaDesc": "We'll look at your most important page together and tell you what we would change first.",
+    "ctaButton": "Let's talk",
+    "examplesTitle": "See the before/after examples",
+    "examplesButton": "Open the examples"
+  },
+  "examples": {
+    "kicker": "Design examples",
+    "title": "Before and after: see the difference, measure it, try it.",
+    "subtitle": "Three interactive examples compare a “traditional” website with the same content designed the way we design it. No invented numbers: the measurements are taken live, in your browser.",
+    "disclaimer": "The examples are mockups we built to illustrate the most common mistakes: they are not real companies' sites and do not represent any competitor.",
+    "caseOf": "Example {n} of {total}",
+    "before": "Before",
+    "after": "After",
+    "traditional": "Traditional site",
+    "core829": "CORE829 design",
+    "modeLabel": "Comparison mode",
+    "modeSlider": "Slider",
+    "modeSide": "Side by side",
+    "deviceLabel": "Device",
+    "desktop": "Desktop",
+    "mobile": "Phone",
+    "sliderLabel": "Before and after comparison: move the handle",
+    "sliderHelp": "Drag the handle, or use the keyboard arrow keys.",
+    "pinsTitle": "Why it's built this way",
+    "pinsHelp": "Tap the numbers on the “After” design to read the design decision.",
+    "pinLabel": "Design decision {n}: {title}",
+    "auditTitle": "Measured live",
+    "auditHelp": "Values read from the code of the two mockups, right here in your browser. References: WCAG 2.2 and Apple guidelines (touch target).",
+    "metric": "Metric",
+    "threshold": "Reference",
+    "pass": "Meets",
+    "fail": "Doesn't meet",
+    "mContrast": "Lowest text contrast",
+    "mContrastRef": "≥ 4.5:1 (WCAG 1.4.3)",
+    "mTap": "Smallest touch target",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Smallest text",
+    "mFontRef": "≥ 14 px recommended",
+    "mCta": "Competing main actions above the fold",
+    "mCtaRef": "1 (a single main action)",
+    "mFields": "Fields to fill in",
+    "mFieldsRef": "Only what's needed (≤ 4)",
+    "mCols": "Data columns in the table",
+    "mColsRef": "Only the essential ones (≤ 4)",
+    "testTitle": "Try it yourself: a click test",
+    "testIntro": "You have one task to do on two versions (in random order). We measure how long it takes and how many wrong clicks you make. The test stays on your device: nothing is sent anywhere.",
+    "testTask": "Your task",
+    "testStart": "Start the test",
+    "testAgain": "Retake the test",
+    "testStep": "Version {n} of 2: click the right button as quickly as you can.",
+    "testGo": "Go",
+    "testRunning": "The timer is running. Click the right button.",
+    "testResultsTitle": "Your result",
+    "testTime": "Time",
+    "testMisses": "Wrong clicks",
+    "seconds": "{s} s",
+    "testVerdictFaster": "With the CORE829 design you were faster ({a} s versus {b} s) with the same number of mistakes or fewer.",
+    "testVerdictSlower": "This time the times went differently ({a} s versus {b} s): a single test isn't a statistic, and you already knew the task. Retake it or look at the measurements above.",
+    "testCaveat": "A single test isn't a statistic: on your site we measure with real people, on real devices.",
+    "textAlt": "Description in words",
+    "ctaTitle": "Want this comparison on your own site?",
+    "ctaDesc": "We analyse your most important page and show you, with measurements and a before/after, what would change.",
+    "ctaButton": "Request an analysis",
+    "embedOpen": "Open all examples",
+    "cases": {
+      "home": {
+        "title": "Home page of a services company",
+        "summary": "The same content, two designs: on the left a “traditional” home page with the most common flaws, on the right the same page redesigned.",
+        "goal": "Request a quote",
+        "task": "Find and click the button to request a quote.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "A short menu",
+            "d": "Four items instead of eight: fewer choices, faster decisions. The quote request is always within reach."
+          },
+          {
+            "id": "headline",
+            "t": "A headline about the customer",
+            "d": "It says what the reader gets and how fast, not how many years the company has existed. Very high contrast, large size."
+          },
+          {
+            "id": "cta",
+            "t": "One main action",
+            "d": "One solid, large button; the alternative is a text link. When there are two choices, the right one is obvious."
+          },
+          {
+            "id": "proof",
+            "t": "Proof, not slogans",
+            "d": "Three concrete, checkable promises instead of generic phrases. Every block has a generous touch area."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Home",
+              "About us",
+              "History",
+              "Services",
+              "Sectors",
+              "Clients",
+              "News",
+              "Contacts"
+            ],
+            "headline": "Serving businesses since 1998",
+            "sub": "Integrated solutions for every business need, with professionalism and passion",
+            "ctas": [
+              "Call us",
+              "Download the catalogue",
+              "Subscribe to the newsletter",
+              "Request a quote",
+              "Members area"
+            ],
+            "news": "Latest news",
+            "items": [
+              "New operations centre!",
+              "We're at the 2026 Trade Fair",
+              "Season's greetings"
+            ],
+            "follow": "Follow us on",
+            "slide": "Slide 1 of 5"
+          },
+          "after": {
+            "menu": [
+              "Services",
+              "Cases",
+              "Method",
+              "Contact"
+            ],
+            "navCta": "Get a quote",
+            "kicker": "Digital services for businesses",
+            "headline": "A clear quote, no beating about the bush",
+            "sub": "We design and run your company's digital services. Tell us what you need and we'll reply in writing.",
+            "cta": "Request a quote",
+            "secondary": "See how we work",
+            "proof": [
+              {
+                "t": "Written quote",
+                "d": "Clear items, timing and costs before we start."
+              },
+              {
+                "t": "One point of contact",
+                "d": "A person who knows your project."
+              },
+              {
+                "t": "No hidden costs",
+                "d": "What you read is what you pay."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Booking a consultation",
+        "summary": "A booking form is where most enquiries are lost. On the left a traditional one, on the right the same one redesigned.",
+        "goal": "Confirm the booking",
+        "task": "Fill in the booking and click the final button to confirm it.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Always-visible labels",
+            "d": "The field name stays above the field even while you type. In the traditional form it disappears as soon as you start (it was a grey placeholder)."
+          },
+          {
+            "id": "chips",
+            "t": "Choose with one tap",
+            "d": "Date and time are large buttons instead of drop-downs to open and scroll. On a phone it works with a thumb."
+          },
+          {
+            "id": "button",
+            "t": "A button you can see",
+            "d": "At least 48 px tall, with text that says what happens (“Confirm booking”) instead of “Send”."
+          },
+          {
+            "id": "reassure",
+            "t": "What happens next",
+            "d": "One line that removes the uncertainty: a confirmation arrives straight away and it can be changed or cancelled."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "APPOINTMENT REQUEST",
+            "intro": "Please fill in all fields carefully. Fields marked * are mandatory by law.",
+            "fields": [
+              "First name *",
+              "Last name *",
+              "Address *",
+              "ZIP *",
+              "City *",
+              "Province *",
+              "Phone *",
+              "Email *",
+              "Confirm email *",
+              "Company",
+              "VAT number",
+              "Notes"
+            ],
+            "privacy": "I declare I have read the notice under EU Reg. 2016/679",
+            "submit": "Send",
+            "legal": "Data will be processed according to current regulations."
+          },
+          "after": {
+            "title": "Book a consultation",
+            "steps": [
+              "Choose",
+              "Your details",
+              "Confirm"
+            ],
+            "dayLabel": "Day",
+            "days": [
+              "Mon 8",
+              "Tue 9",
+              "Wed 10",
+              "Thu 11"
+            ],
+            "timeLabel": "Time",
+            "times": [
+              "9:30 am",
+              "11:00 am",
+              "3:00 pm"
+            ],
+            "nameLabel": "Name",
+            "emailLabel": "Email",
+            "consent": "I agree to be contacted about this request",
+            "submit": "Confirm booking",
+            "reassure": "You'll get a confirmation email straight away, with a link to change or cancel."
+          }
+        }
+      },
+      "dash": {
+        "title": "Client area: following your projects",
+        "summary": "A dashboard exists to answer “where are we?” in a few seconds. On the left a traditional table, on the right the same information redesigned.",
+        "goal": "Approve the delivery",
+        "task": "Find the project waiting for approval and click the button to approve it.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "The answer first",
+            "d": "Three numbers at the top answer “where are we?” straight away. The details stay available below, instead of replacing the answer."
+          },
+          {
+            "id": "status",
+            "t": "Statuses you can read",
+            "d": "A label with text and colour (never colour alone) instead of codes and cells to decipher."
+          },
+          {
+            "id": "action",
+            "t": "The action is where you need it",
+            "d": "“Approve delivery” appears next to the project that needs it, large and with explicit text."
+          },
+          {
+            "id": "density",
+            "t": "Fewer columns, more room",
+            "d": "Nine columns become the three that really matter; the rest opens on demand. Text never goes below 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Project list",
+            "tabs": [
+              "All",
+              "Active",
+              "Closed",
+              "Archive"
+            ],
+            "cols": [
+              "ID",
+              "Client",
+              "Ref.",
+              "Status",
+              "Start",
+              "End",
+              "Hrs",
+              "Cost",
+              "Act."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "IN PROG.",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3,360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1,440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "DELIV.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5,280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "IN PROG.",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "HOLD",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hi, Marco",
+            "sub": "Here is where your projects stand.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Active projects"
+              },
+              {
+                "n": "1",
+                "l": "Waiting for you"
+              },
+              {
+                "n": "Dec 15",
+                "l": "Next deadline"
+              }
+            ],
+            "listTitle": "Your projects",
+            "items": [
+              {
+                "t": "Showcase website",
+                "s": "In progress",
+                "k": "progress"
+              },
+              {
+                "t": "Booking app",
+                "s": "To approve",
+                "k": "review"
+              },
+              {
+                "t": "Newsletter campaign",
+                "s": "Delivered",
+                "k": "done"
+              }
+            ],
+            "approve": "Approve delivery",
+            "details": "Details"
+          }
+        }
+      }
+    }
   }
 }

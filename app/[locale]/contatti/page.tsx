@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 import ContactForm from "@/components/forms/ContactForm";
 import { COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
 import { withSeoOverride } from "@/lib/seoOverride";
-import { buildAlternates, pageDescription } from "@/lib/seo";
+import { buildAlternates, pageDescription, ogDefaults } from "@/lib/seo";
 import { bookingUrl } from "@/lib/booking";
 
 async function baseMetadata({
@@ -23,7 +23,7 @@ async function baseMetadata({
     title: { absolute: title },
     description,
     alternates: buildAlternates(locale, "/contatti"),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

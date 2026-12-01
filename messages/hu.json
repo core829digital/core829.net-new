@@ -25,7 +25,10 @@
     "pricing": "Árak",
     "informazioni": "Információ",
     "clientArea": "Ügyfélfelület",
-    "internalArea": "Fenntartott terület"
+    "internalArea": "Fenntartott terület",
+    "resources": "Források",
+    "examples": "Dizájnpéldák",
+    "newsletter": "Hírlevél"
   },
   "hero": {
     "badge": "Újdonság: Egyedi szerverek Intel és NVIDIA partnerekkel",
@@ -403,53 +406,61 @@
     "back": "Back to home"
   },
   "privacy": {
-    "title": "Adatvédelmi szabályzat",
-    "updated": "Last updated: {date}",
-    "intro": "Ez az Adatvédelmi szabályzat elmagyarázza, hogyan gyűjti, használja és védi a CORE829 SRL a személyes adatokat, teljes összhangban a GDPR-ral (EU 2016/679 rendelet) és a személyes adatok védelméről szóló 190/2018. számú romániai törvénnyel. A szabályzat a core829.net weboldalra és a CORE829 SRL által kínált összes szolgáltatásra vonatkozik.",
+    "title": "Adatvédelmi tájékoztató",
+    "updated": "Utolsó frissítés: {date}",
+    "intro": "Ez az Adatvédelmi tájékoztató ismerteti, hogyan gyűjti, használja és védi a CORE829 SRL a személyes adatokat a core829.net weboldal használata során, teljes összhangban a GDPR-ral ((EU) 2016/679 rendelet) és a 190/2018. sz. román törvénnyel. Kiterjed az oldalról elérhető kapcsolódó szolgáltatásokra is: a bookings.core829.net foglalási rendszerre és a portal.core829.net ügyfélportálra.",
     "sections": [
       {
-        "title": "1. Adatkezelő",
-        "body": "A CORE829 SRL (székhely: Str. Mihai Eminescu, 10, Roman, Románia; cégjegyzékszám: J2026029428009; CUI/CIF: 54616345) az ezen weboldalon és szolgáltatásain keresztül kezelt személyes adatok adatkezelője, a GDPR 4. cikk (7) bekezdése szerint.\nAz adatkezelővel a hello@core829.net e-mail címen vagy a +40 766 668 482 / +39 375 946 8881 telefonszámon veheti fel a kapcsolatot."
+        "title": "1. Az adatkezelő",
+        "body": "A CORE829 SRL, székhelye: Str. Mihai Eminescu, 10, Roman, Románia, cégjegyzékszáma: J2026029428009, CUI/CIF: 54616345, a jelen weboldalon és szolgáltatásain keresztül kezelt személyes adatok adatkezelője a GDPR 4. cikk 7. pontja értelmében.\nAz adatkezelővel a hello@core829.net e-mail-címen vagy a +40 766 668 482 / +39 375 946 8881 telefonszámon veheti fel a kapcsolatot."
       },
       {
-        "title": "2. Az összegyűjtött adatok",
-        "body": "Csak az alább leírt célokhoz szigorúan szükséges adatokat gyűjtünk:\n- az Ön által önkéntesen megadott adatok a kapcsolatfelvételi, árajánlatkérési és konzultációs űrlapokon: név, e-mail cím, cég, érdeklődési kör, becsült költségkeret és üzenetének tartalma;\n- szerződéses kapcsolat keretében megadott adatok: számlázási adatok, számlázási cím, adószám, elérhetőségek;\n- automatikusan gyűjtött minimális technikai adatok: IP-cím, böngésző típusa és verziója, eszköz típusa, megtekintett oldalak és időbélyegek, kizárólag a weboldal biztonságához és megfelelő működéséhez."
+        "title": "2. Az általunk gyűjtött adatok",
+        "body": "Kizárólag az alább ismertetett célokhoz feltétlenül szükséges adatokat gyűjtjük:\n- kapcsolatfelvételi, ajánlatkérő és konzultációs űrlapok: név, e-mail-cím, cég, érdeklődési terület szerinti szolgáltatás (beleértve az „egyedi elemzés” lehetőséget), tájékoztató jellegű költségkeret, üzenetének tartalma és a használt oldal nyelve;\n- hírlevél: e-mail-cím, nyelv, az oldal vagy blokk, ahol feliratkozott, és a megerősítés időpontja;\n- a bookings.core829.net oldalon leadott foglalások: név, e-mail-cím, választott időpont, időzóna és az Ön által megadott esetleges megjegyzések;\n- szerződéses jogviszony: számlázási adatok, számlázási cím, adószám, elérhetőségi adatok;\n- tárhelyszolgáltatónk által automatikusan gyűjtött minimális technikai adatok: IP-cím, böngésző típusa és verziója, eszköztípus, meglátogatott oldalak és időbélyegek, kizárólag az oldal biztonsága és megfelelő működése érdekében;\n- statisztika, kizárólag az analitikai sütik elfogadása esetén: a Google Analytics által gyűjtött használati adatok és a back office rendszerünkben található, névtelen napi oldalmegtekintés-számlálók, amelyek nem tartalmaznak IP-címet és a látogató azonosítóját sem.\nAz oldalon található interaktív dizájnpéldák teljes egészében az Ön böngészőjében futnak: a mérések és a kattintási teszt eredménye nem kerül elküldésre számunkra."
       },
       {
         "title": "3. Az adatkezelés céljai",
-        "body": "Személyes adatait a következő célokra kezeljük:\n- kapcsolatfelvételi és árajánlatkérési megkeresések megválaszolása, a szerződéskötést megelőző kapcsolat kezelése;\n- a kért szolgáltatások nyújtása és kezelése (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- számlázás, könyvelés és jogi kötelezettségek teljesítése;\n- a weboldal és a szolgáltatások biztonsága és fejlesztése;\n- kereskedelmi kommunikáció küldése kizárólag az Ön kifejezett hozzájárulása esetén.\nSzemélyes adatait soha nem adjuk el és nem bocsátjuk bérbe harmadik feleknek."
+        "body": "Személyes adatait a következő célokból kezeljük:\n- a kapcsolatfelvételi és ajánlatkérések megválaszolása, valamint a szerződéskötést megelőző jogviszony kezelése;\n- az Ön által kért szolgáltatások nyújtása és kezelése (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, fotó és videó rendezvényekhez);\n- hírlevél küldése, kizárólag azoknak, akik feliratkoztak és megerősítették e-mail-címüket;\n- a foglalások kezelése, valamint visszaigazoló és emlékeztető e-mailek küldése;\n- számlázás, könyvelés és jogszabályi kötelezettségek teljesítése;\n- az oldal biztonsága, valamint kizárólag az Ön hozzájárulásával annak mérése és fejlesztése.\nSzemélyes adatait soha nem adjuk el, és nem adjuk át harmadik feleknek saját céljaikra."
       },
       {
         "title": "4. Jogalap",
-        "body": "A személyes adatok kezelése a következő jogalapokon nyugszik:\n- az Ön hozzájárulása, amelyet egy űrlap kitöltésekor vagy kommunikációra való feliratkozáskor ad meg (GDPR 6. cikk (1) bekezdés a) pont);\n- szerződés teljesítése vagy az Ön kérésére tett szerződéskötést megelőző intézkedések (GDPR 6. cikk (1) bekezdés b) pont);\n- az adatkezelőre vonatkozó jogi kötelezettség teljesítése (GDPR 6. cikk (1) bekezdés c) pont), például számviteli és adózási kötelezettségek;\n- az adatkezelő jogos érdeke az üzleti megkeresésekre való válaszadásban és a weboldal biztonságának garantálásában (GDPR 6. cikk (1) bekezdés f) pont)."
+        "body": "Az adatkezelés a következő jogalapokon nyugszik:\n- az Ön hozzájárulása: amikor feliratkozik a hírlevélre (kettős opt-in: e-mail-címét csak azt követően kezeljük, hogy az általunk küldött hivatkozáson keresztül megerősítette), és amikor elfogadja az analitikai sütiket (GDPR 6. cikk (1) bekezdés a) pont);\n- szerződés teljesítése vagy az Ön kérésére a szerződéskötést megelőzően hozott lépések, beleértve a kérései megválaszolását és a foglalások kezelését (GDPR 6. cikk (1) bekezdés b) pont);\n- jogi kötelezettség teljesítése, például számviteli és adójogi szabályok (GDPR 6. cikk (1) bekezdés c) pont);\n- az adatkezelő jogos érdeke az üzleti megkeresések megválaszolásához és az oldal biztonságának fenntartásához (GDPR 6. cikk (1) bekezdés f) pont)."
       },
       {
-        "title": "5. Címzettek és adatfeldolgozók",
-        "body": "Személyes adatai kizárólag szükség esetén és a minimálisan szükséges mértékben kerülhetnek átadásra a következőknek:\n- tárhely-, e-mail- és kommunikációs szolgáltatók;\n- fizetési és számlázási szolgáltatók;\n- szakmai titoktartásra kötelezett szakértők (jogi, könyvelési);\n- illetékes hatóságok, ha a törvény úgy rendelkezik.\nMinden adatfeldolgozó adatfeldolgozási megállapodás (DPA) hatálya alatt áll, és kizárólag a dokumentált utasításaink szerint kezelheti az adatokat."
+        "title": "5. Hírlevél",
+        "body": "Hírlevelet csak akkor kap, ha megadja e-mail-címét a feliratkozási űrlapon, és megerősíti azt az általunk küldött e-mailben található gombra kattintva. Megerősítés nélkül nem iratkozik fel, és az e-mail-címet nem tároljuk az előfizetők listájában.\nMinden hírlevél tartalmaz egy egykattintásos leiratkozási hivatkozást; írhat nekünk a hello@core829.net címre is. A leiratkozás után e-mail-címét leiratkozottként megjelölve őrizzük, kizárólag annak biztosítására, hogy többé ne írjunk Önnek.\nAz előfizetőket e-mail-szolgáltatónk, a Resend útján kezeljük, a lista egy másolatát pedig a back office rendszerünkben tároljuk."
       },
       {
-        "title": "6. Nemzetközi adattovábbítás",
-        "body": "Személyes adatait nem továbbítjuk az Európai Gazdasági Térségen (EGT) kívülre. Amennyiben harmadik fél szolgáltatók dolgoznak fel adatokat a nevünkben, azokat megfelelő adatfeldolgozási megállapodások kötik, és az EGT-n kívüli továbbítás esetén a GDPR V. fejezete szerinti megfelelő garanciákat alkalmazunk."
+        "title": "6. Sütik és analitika",
+        "body": "Az oldal a Google Consent Mode szolgáltatást használja: amíg Ön nem választ, az analitikai és marketing célú tárolás tiltott, és nem kerül elhelyezésre analitikai süti. Döntését a sütisávban elfogadhatja, elutasíthatja vagy testreszabhatja. A látogatásokat a Google Analytics segítségével mérjük, a megtekintett oldalakat pedig a back office rendszerünkben számoljuk, kizárólag az analitikához adott hozzájárulása esetén.\nEgyes oldalak tartalmazzák a Trustpilot értékelési widgetet, amely harmadik fél szolgáltatása, és a saját adatvédelmi szabályzata szerint technikai adatokat, például az Ön IP-címét kezelheti. Az egyes sütikkel kapcsolatos részletek a Sütikre vonatkozó tájékoztatónkban találhatók."
       },
       {
-        "title": "7. Adatmegőrzés",
-        "body": "Az űrlapokon keresztül gyűjtött személyes adatokat csak a megkeresések megválaszolásához és az esetleges szerződéses kapcsolat kezeléséhez szükséges ideig őrizzük meg, és semmiképpen sem a törvény által előírt időtartamon túl.\nA számviteli és adózási adatokat a vonatkozó jogszabályok által előírt ideig őrizzük meg. A megőrzési idő végén az adatokat biztonságosan töröljük vagy anonimizáljuk."
+        "title": "7. Címzettek és adatfeldolgozók",
+        "body": "Személyes adatait csak szükség esetén és a feltétlenül szükséges mértékben oszthatjuk meg a következőkkel:\n- infrastruktúra- és szoftverszolgáltatóink: Vercel (az oldal tárhelye), Convex (a back office rendszerünk és az ügyfélportál adatbázisa), Resend (tranzakciós és hírlevél-e-mailek), Google (analitika, kizárólag az Ön hozzájárulásával) és Trustpilot (értékelési widget);\n- belső értesítési és ügyfélkapcsolat-kezelési rendszereink, amelyeket a kérései kezelésére használunk;\n- fizetési és számlázási szolgáltatók;\n- szakmai titoktartásra kötelezett szakmai tanácsadók (jogi, könyvelési);\n- az illetékes közhatalmi szervek, ha azt jogszabály előírja.\nValamennyi adatfeldolgozót adatfeldolgozási megállapodás (DPA) köti, és az adatokat kizárólag a dokumentált utasításaink alapján kezelhetik."
       },
       {
-        "title": "8. Az Ön jogai",
-        "body": "A GDPR alapján Önnek joga van:\n- hozzáférni a személyes adataihoz (15. cikk);\n- a pontatlan adatok helyesbítéséhez (16. cikk);\n- adatai törléséhez (17. cikk);\n- az adatkezelés korlátozásához (18. cikk);\n- az adathordozhatósághoz (20. cikk);\n- az adatkezelés elleni tiltakozáshoz (21. cikk);\n- hozzájárulásának bármikori visszavonásához, anélkül hogy ez érintené a visszavonás előtti hozzájáruláson alapuló adatkezelés jogszerűségét.\nJogait a hello@core829.net címre írt e-mailben gyakorolhatja. 30 napon belül válaszolunk."
+        "title": "8. Nemzetközi adattovábbítás",
+        "body": "Egyes szolgáltatóink az Európai Gazdasági Térségen kívül, különösen az Egyesült Államokban letelepedettek, vagy ott működtetnek infrastruktúrát. Ilyen esetekben az adattovábbítás kizárólag az Európai Bizottság megfelelőségi határozata (például az EU-US Data Privacy Framework) vagy a GDPR V. fejezete szerinti általános szerződési feltételek (standard szerződéses kikötések) alapján történik, szükség esetén megfelelő kiegészítő garanciák mellett."
       },
       {
-        "title": "9. Adatbiztonság",
-        "body": "Megfelelő technikai és szervezési intézkedéseket alkalmazunk személyes adatainak a jogosulatlan hozzáféréssel, megváltoztatással, nyilvánosságra hozatallal vagy megsemmisítéssel szembeni védelme érdekében, a GDPR 32. cikke szerint. Ezek az intézkedések közé tartozik a biztonságos kommunikáció (HTTPS), a hozzáférés-ellenőrzés és a biztonsági gyakorlataink rendszeres felülvizsgálata."
+        "title": "9. Adatmegőrzés",
+        "body": "Az űrlapokon keresztül küldött megkereséseket a megválaszoláshoz és az abból esetlegesen létrejövő szerződés kezeléséhez szükséges ideig őrizzük, de legfeljebb az utolsó kapcsolatfelvételtől számított 24 hónapig, kivéve, ha jogszabály vagy jogérvényesítés hosszabb időtartamot tesz szükségessé.\nA hírlevéladatokat a leiratkozásig őrizzük; a fentiekben ismertetett leiratkozási jelölést azért őrizzük, hogy további üzeneteket ne küldjünk Önnek. A foglalási adatokat az időpont lebonyolításához és az abból következő utókövetéshez szükséges ideig őrizzük.\nA számviteli és adóügyi adatokat a jogszabályban előírt ideig őrizzük. A megőrzési idő leteltével az adatokat biztonságosan töröljük vagy anonimizáljuk."
       },
       {
-        "title": "10. A szabályzat módosításai",
-        "body": "Ez az Adatvédelmi szabályzat időről időre frissülhet. Minden módosítás ezen az oldalon, a frissítés dátumával kerül közzétételre. Kérjük, időnként tekintse át ezt az oldalt."
+        "title": "10. Az Ön jogai",
+        "body": "A GDPR értelmében Önt megilleti a jog, hogy:\n- hozzáférjen személyes adataihoz (15. cikk);\n- kérje a pontatlan adatok helyesbítését (16. cikk);\n- kérje adatai törlését (17. cikk);\n- kérje az adatkezelés korlátozását (18. cikk);\n- adathordozhatóságra (20. cikk);\n- tiltakozzon az adatkezelés ellen (21. cikk);\n- hozzájárulását bármikor visszavonja, anélkül, hogy ez érintené a visszavonás előtt a hozzájáruláson alapuló adatkezelés jogszerűségét; sütibeállításait a sütisávban módosíthatja, a hírlevélről pedig minden e-mailben található hivatkozással iratkozhat le.\nEzeket a jogokat a hello@core829.net címre küldött levéllel gyakorolhatja. 30 napon belül válaszolunk."
       },
       {
-        "title": "11. Panaszok",
-        "body": "Ha úgy véli, hogy személyes adatainak kezelése sérti a GDPR-t, panaszt nyújthat be a Román Nemzeti Személyesadat-védelmi Hatóságnál (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Románia, vagy lakóhelye szerinti felügyeleti hatóságnál."
+        "title": "11. Adatbiztonság",
+        "body": "Megfelelő technikai és szervezési intézkedéseket alkalmazunk személyes adatai jogosulatlan hozzáférés, megváltoztatás, nyilvánosságra hozatal vagy megsemmisítés elleni védelme érdekében, a GDPR 32. cikkének megfelelően. Ezen intézkedések közé tartozik a titkosított kommunikáció (HTTPS), a weboldal és a back office rendszerünk közötti digitálisan aláírt kommunikáció, a jogosult személyzet számára fenntartott hozzáférés-szabályozás, valamint biztonsági gyakorlataink időszakos felülvizsgálata."
+      },
+      {
+        "title": "12. A tájékoztató módosításai",
+        "body": "Ez az Adatvédelmi tájékoztató időről időre frissülhet. Minden módosítást a frissítés dátumával közzéteszünk ezen az oldalon. Javasoljuk, hogy az oldalt rendszeresen tekintse meg."
+      },
+      {
+        "title": "13. Panaszok",
+        "body": "Ha úgy ítéli meg, hogy személyes adatainak kezelése sérti a GDPR-t, jogában áll panaszt benyújtani a Román Nemzeti Személyesadat-kezelési Felügyeleti Hatósághoz (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukarest, Románia, vagy a lakóhelye szerinti felügyeleti hatósághoz."
       }
     ]
   },
@@ -958,7 +969,10 @@
     "errorDesc": "Kérjük, próbálja újra, vagy írjon közvetlenül a hello@core829.net címre.",
     "errorMailCta": "Írjon nekünk e-mailt",
     "validationRequired": "Ez a mező kötelező",
-    "validationEmail": "Adjon meg egy érvényes e-mail-címet"
+    "validationEmail": "Adjon meg egy érvényes e-mail-címet",
+    "serviceAi": "MI vállalkozásoknak",
+    "serviceEvents": "Fotó és videó rendezvényekre",
+    "serviceCustom": "Egyedi elemzés"
   },
   "errorPage": {
     "kicker": "Hiba",
@@ -989,5 +1003,467 @@
         "d": "Saját stúdiónkban készítve"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Hírlevél",
+    "title": "Dizájn, szoftver és digitális növekedés. Időnként.",
+    "subtitle": "A CORE829 csapatának cikkei arról, ami valóban működik: konvertáló dizájn, tartós szoftver, időt spórolló automatizálás. Spam és töltelék nélkül.",
+    "whatTitle": "Mit kap tőlünk",
+    "points": [
+      {
+        "t": "Egyszerre egy ötlet",
+        "d": "Minden szám egy konkrét problémából indul ki, és olyasmivel zárul, amit azonnal alkalmazhat."
+      },
+      {
+        "t": "Előtte és utána",
+        "d": "Részletesen elemzett dizájnpéldák: mi változik, miért, és hogyan mérjük."
+      },
+      {
+        "t": "A színfalak mögött",
+        "d": "A módszer, az eszközök és a technikai döntések, amelyekkel dolgozunk, felesleges szakzsargon nélkül."
+      }
+    ],
+    "frequency": "Gyakoriság: havonta legfeljebb két e-mail. Bármikor, egyetlen kattintással leiratkozhat.",
+    "formLabel": "Feliratkozás a hírlevélre",
+    "emailLabel": "E-mail-címe",
+    "emailPlaceholder": "nev@cegnev.hu",
+    "consent": "Hozzájárulok, hogy a CORE829 SRL hírlevelét e-mailben megkapjam. Elolvastam az <privacy>adatvédelmi tájékoztatót</privacy>: a hozzájárulásomat bármikor visszavonhatom.",
+    "submit": "Feliratkozom",
+    "submitting": "Küldés…",
+    "successTitle": "Ellenőrizze a postafiókját",
+    "successDesc": "E-mailt küldtünk a(z) {email} címre. Kattintson benne a gombra a feliratkozás megerősítéséhez: amíg nem erősíti meg, nem írunk Önnek.",
+    "errorInvalid": "Kérjük, ellenőrizze az e-mail-címet: nem tűnik érvényesnek.",
+    "errorRate": "Túl sok próbálkozás egymás után. Próbálja újra egy perc múlva.",
+    "errorConfig": "A szolgáltatás jelenleg nem érhető el. Írjon nekünk ide:",
+    "errorGeneric": "A feliratkozást nem sikerült befejezni. Próbálja újra, vagy írjon nekünk ide:",
+    "confirmTitle": "Erősítse meg a feliratkozását",
+    "confirmDesc": "Még egy lépés: erősítse meg, hogy szeretné megkapni a CORE829 hírlevelét.",
+    "confirmButton": "Feliratkozás megerősítése",
+    "confirmDone": "Feliratkozás megerősítve",
+    "confirmDoneDesc": "Köszönjük! Megkapja a következő számot. Addig is itt vannak a legfrissebb cikkek.",
+    "unsubTitle": "Le szeretne iratkozni?",
+    "unsubDesc": "Nem fogja többé megkapni a CORE829 hírlevelét. Bármikor újra feliratkozhat.",
+    "unsubButton": "Leiratkozom",
+    "unsubDone": "Leiratkozott",
+    "unsubDoneDesc": "A hírlevelet többé nem kapja meg. Sajnáljuk, hogy elmegy: ha megírja az okát, hálásak vagyunk érte.",
+    "invalidTitle": "Érvénytelen vagy lejárt hivatkozás",
+    "invalidDesc": "A hivatkozás már nem érvényes (a megerősítések 7 napig élnek). Újra feliratkozhat a hírlevél oldalán.",
+    "tryAgain": "Vissza a hírlevélhez",
+    "goBlog": "Blog olvasása",
+    "footerTitle": "Hírlevél",
+    "footerDesc": "Havonta egy e-mail a dizájnról, a szoftverről és a növekedésről.",
+    "postCtaTitle": "Hasznosnak találta?",
+    "postCtaDesc": "Az új cikkeket közvetlenül a postaládájába küldjük."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ami működik, jól elmagyarázva.",
+    "subtitle": "Dizájn, szoftver és digitális növekedés: a CORE829 csapatának gyakorlati cikkei, kipróbálható példákkal.",
+    "searchLabel": "Keresés a cikkekben",
+    "searchPlaceholder": "Keressen egy témát…",
+    "tagsLabel": "Szűrés téma szerint",
+    "allTags": "Mind",
+    "results": "{count, plural, =0 {Nincs cikk} one {# cikk} other {# cikk}}",
+    "noResults": "Egyetlen cikk sem felel meg a keresésnek. Próbáljon másik kifejezést, vagy válassza a „Mind” lehetőséget.",
+    "clear": "Szűrők törlése",
+    "readMinutes": "{min} perc olvasás",
+    "by": "Szerző: {author}",
+    "published": "Megjelent: {date}",
+    "updated": "Frissítve: {date}",
+    "featured": "Kiemelt",
+    "readArticle": "Cikk elolvasása",
+    "toc": "Ebben a cikkben",
+    "share": "Megosztás",
+    "copyLink": "Hivatkozás másolása",
+    "copied": "Hivatkozás másolva",
+    "shareLinkedin": "Megosztás LinkedIn-en",
+    "shareEmail": "Küldés e-mailben",
+    "shareNative": "Megosztás…",
+    "anchorCopy": "A szakasz hivatkozásának másolása",
+    "related": "Olvasson tovább",
+    "backToBlog": "Minden cikk",
+    "englishNote": "Ezek a cikkek angol nyelven íródtak.",
+    "rss": "RSS-hírcsatorna",
+    "breadcrumb": "Navigációs útvonal",
+    "home": "Főoldal",
+    "ctaTitle": "Kíváncsi a véleményünkre a saját weboldaláról?",
+    "ctaDesc": "Közösen megnézzük a legfontosabb oldalát, és megmondjuk, mit változtatnánk meg először.",
+    "ctaButton": "Beszéljünk",
+    "examplesTitle": "Nézze meg az előtte/utána példákat",
+    "examplesButton": "Példák megnyitása"
+  },
+  "examples": {
+    "kicker": "Dizájnpéldák",
+    "title": "Előtte és utána: lássa a különbséget, mérje meg, próbálja ki.",
+    "subtitle": "Három interaktív példa hasonlít össze egy „hagyományos” weboldalt ugyanazzal a tartalommal, úgy megtervezve, ahogy mi tervezünk. Kitalált számok nélkül: a méréseket élőben, az Ön böngészőjében végezzük.",
+    "disclaimer": "A példák a leggyakoribb hibák szemléltetésére készített mockupok: nem valódi cégek oldalai, és nem jelenítenek meg egyetlen versenytársat sem.",
+    "caseOf": "{n}. példa / {total}",
+    "before": "Előtte",
+    "after": "Utána",
+    "traditional": "Hagyományos oldal",
+    "core829": "CORE829 dizájn",
+    "modeLabel": "Összehasonlítási mód",
+    "modeSlider": "Csúszka",
+    "modeSide": "Egymás mellett",
+    "deviceLabel": "Eszköz",
+    "desktop": "Asztali gép",
+    "mobile": "Telefon",
+    "sliderLabel": "Előtte/utána összehasonlítás: mozgassa a fogantyút",
+    "sliderHelp": "Húzza a fogantyút, vagy használja a billentyűzet nyílbillentyűit.",
+    "pinsTitle": "Miért így készült",
+    "pinsHelp": "Koppintson a számokra az „Utána” dizájnon, hogy elolvassa a tervezési döntést.",
+    "pinLabel": "{n}. tervezési döntés: {title}",
+    "auditTitle": "Élő mérés",
+    "auditHelp": "A két mockup kódjából, itt a böngészőjében kiolvasott értékek. Hivatkozások: WCAG 2.2 és az Apple irányelvei (érintési célpont).",
+    "metric": "Mérőszám",
+    "threshold": "Referencia",
+    "pass": "Megfelel",
+    "fail": "Nem felel meg",
+    "mContrast": "Legalacsonyabb szövegkontraszt",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Legkisebb érintési célpont",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Legkisebb szöveg",
+    "mFontRef": "≥ 14 px ajánlott",
+    "mCta": "Versengő fő műveletek az első képernyőn",
+    "mCtaRef": "1 (egyetlen fő művelet)",
+    "mFields": "Kitöltendő mezők",
+    "mFieldsRef": "Csak ami szükséges (≤ 4)",
+    "mCols": "Adatoszlopok a táblázatban",
+    "mColsRef": "Csak a lényegesek (≤ 4)",
+    "testTitle": "Próbálja ki maga: kattintási teszt",
+    "testIntro": "Egy feladata van két verzión (véletlen sorrendben). Mérjük, mennyi ideig tart, és hányszor kattint rosszra. A teszt az Ön eszközén marad: semmi sem kerül elküldésre.",
+    "testTask": "Az Ön feladata",
+    "testStart": "Teszt indítása",
+    "testAgain": "Teszt újra",
+    "testStep": "{n}. verzió a 2-ből: kattintson a helyes gombra a lehető leggyorsabban.",
+    "testGo": "Rajt",
+    "testRunning": "Az idő fut. Kattintson a helyes gombra.",
+    "testResultsTitle": "Az Ön eredménye",
+    "testTime": "Idő",
+    "testMisses": "Téves kattintások",
+    "seconds": "{s} s",
+    "testVerdictFaster": "A CORE829 dizájnnal gyorsabb volt ({a} s a(z) {b} s helyett), azonos vagy kevesebb hibával.",
+    "testVerdictSlower": "Ezúttal az idők másképp alakultak ({a} s a(z) {b} s ellenében): egyetlen teszt nem statisztika, és a feladatot már ismerte. Ismételje meg, vagy nézze meg a fenti méréseket.",
+    "testCaveat": "Egyetlen teszt nem statisztika: az Ön oldalán valós emberekkel, valós eszközökön mérünk.",
+    "textAlt": "Szöveges leírás",
+    "ctaTitle": "Szeretné ezt az összehasonlítást a saját oldalán?",
+    "ctaDesc": "Elemezzük a legfontosabb oldalát, és méréssel, valamint előtte/utána összevetéssel megmutatjuk, mi változna.",
+    "ctaButton": "Elemzést kérek",
+    "embedOpen": "Összes példa megnyitása",
+    "cases": {
+      "home": {
+        "title": "Egy szolgáltató cég főoldala",
+        "summary": "Ugyanaz a tartalom, két dizájn: balra egy „hagyományos” főoldal a leggyakoribb hibákkal, jobbra ugyanez az oldal átdolgozva.",
+        "goal": "Ajánlatkérés",
+        "task": "Keresse meg és kattintson az ajánlatkérés gombra.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Rövid menü",
+            "d": "Nyolc helyett négy elem: kevesebb választás, gyorsabb döntés. Az ajánlatkérés mindig kéznél van."
+          },
+          {
+            "id": "headline",
+            "t": "Az ügyfélről szóló főcím",
+            "d": "Azt mondja el, mit kap az olvasó és milyen gyorsan, nem azt, hogy a cég hány éve létezik. Nagyon magas kontraszt, nagy méret."
+          },
+          {
+            "id": "cta",
+            "t": "Egyetlen fő művelet",
+            "d": "Egy tömör, nagy gomb; az alternatíva egy szöveges hivatkozás. Ha két lehetőség van, a helyes egyértelmű."
+          },
+          {
+            "id": "proof",
+            "t": "Bizonyítékok, nem szlogenek",
+            "d": "Három konkrét, ellenőrizhető ígéret általános frázisok helyett. Minden blokknak bőséges érintési felülete van."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Főoldal",
+              "Rólunk",
+              "Történetünk",
+              "Szolgáltatások",
+              "Ágazatok",
+              "Ügyfelek",
+              "Hírek",
+              "Kapcsolat"
+            ],
+            "headline": "1998 óta a vállalkozások szolgálatában",
+            "sub": "Integrált megoldások minden üzleti igényre, szakértelemmel és szenvedéllyel",
+            "ctas": [
+              "Hívjon minket",
+              "Katalógus letöltése",
+              "Feliratkozás a hírlevélre",
+              "Ajánlatkérés",
+              "Tagi terület"
+            ],
+            "news": "Legfrissebb hírek",
+            "items": [
+              "Új működési központ!",
+              "Ott vagyunk a 2026-os szakkiállításon",
+              "Ünnepi üdvözlet"
+            ],
+            "follow": "Kövessen minket:",
+            "slide": "1. dia az 5-ből"
+          },
+          "after": {
+            "menu": [
+              "Szolgáltatások",
+              "Referenciák",
+              "Módszer",
+              "Kapcsolat"
+            ],
+            "navCta": "Ajánlatot kérek",
+            "kicker": "Digitális szolgáltatások vállalkozásoknak",
+            "headline": "Világos ajánlat, kertelés nélkül",
+            "sub": "Megtervezzük és működtetjük cége digitális szolgáltatásait. Mondja el, mire van szüksége, és írásban válaszolunk.",
+            "cta": "Ajánlatkérés",
+            "secondary": "Így dolgozunk",
+            "proof": [
+              {
+                "t": "Írásos ajánlat",
+                "d": "Világos tételek, határidők és költségek az indulás előtt."
+              },
+              {
+                "t": "Egy kapcsolattartó",
+                "d": "Valaki, aki ismeri az Ön projektjét."
+              },
+              {
+                "t": "Rejtett költségek nélkül",
+                "d": "Amit olvas, azt fizeti."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Konzultáció foglalása",
+        "summary": "A foglalási űrlapon vész el a legtöbb megkeresés. Balra egy hagyományos, jobbra ugyanez átdolgozva.",
+        "goal": "Foglalás megerősítése",
+        "task": "Töltse ki a foglalást, és az utolsó gombra kattintva erősítse meg.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Mindig látható címkék",
+            "d": "A mező neve gépelés közben is a mező felett marad. A hagyományos űrlapon eltűnik, amint elkezd gépelni (szürke helyőrző szöveg volt)."
+          },
+          {
+            "id": "chips",
+            "t": "Választás egyetlen koppintással",
+            "d": "A dátum és az időpont nagy gombok a legördülő listák helyett, amelyeket nyitni és görgetni kell. Telefonon hüvelykujjal is használható."
+          },
+          {
+            "id": "button",
+            "t": "Egy gomb, amit látni",
+            "d": "Legalább 48 px magas, és a szövege megmondja, mi történik („Foglalás megerősítése”) a „Küldés” helyett."
+          },
+          {
+            "id": "reassure",
+            "t": "Mi történik ezután",
+            "d": "Egyetlen sor, amely eloszlatja a bizonytalanságot: a visszaigazolás azonnal megérkezik, és módosítható vagy lemondható."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "IDŐPONTKÉRÉS",
+            "intro": "Kérjük, gondosan töltse ki az összes mezőt. A *-gal jelölt mezők törvény szerint kötelezők.",
+            "fields": [
+              "Keresztnév *",
+              "Vezetéknév *",
+              "Cím *",
+              "Irányítószám *",
+              "Város *",
+              "Megye *",
+              "Telefon *",
+              "E-mail *",
+              "E-mail megerősítése *",
+              "Cég",
+              "Adószám",
+              "Megjegyzések"
+            ],
+            "privacy": "Kijelentem, hogy elolvastam a 2016/679 EU-rendelet szerinti tájékoztatót",
+            "submit": "Küldés",
+            "legal": "Az adatok kezelése a hatályos jogszabályoknak megfelelően történik."
+          },
+          "after": {
+            "title": "Konzultáció foglalása",
+            "steps": [
+              "Választás",
+              "Adatai",
+              "Megerősítés"
+            ],
+            "dayLabel": "Nap",
+            "days": [
+              "H 8",
+              "K 9",
+              "Sze 10",
+              "Cs 11"
+            ],
+            "timeLabel": "Időpont",
+            "times": [
+              "9:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Név",
+            "emailLabel": "E-mail",
+            "consent": "Hozzájárulok, hogy a kérésemmel kapcsolatban felvegyék velem a kapcsolatot",
+            "submit": "Foglalás megerősítése",
+            "reassure": "Azonnal visszaigazoló e-mailt kap, módosításra vagy lemondásra szolgáló hivatkozással."
+          }
+        }
+      },
+      "dash": {
+        "title": "Ügyfélfelület: projektjeinek követése",
+        "summary": "Az irányítópult azért van, hogy néhány másodperc alatt megválaszolja a „hol tartunk?” kérdést. Balra egy hagyományos táblázat, jobbra ugyanezek az információk átdolgozva.",
+        "goal": "Szállítás jóváhagyása",
+        "task": "Keresse meg a jóváhagyásra váró projektet, és a gombra kattintva hagyja jóvá.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Először a válasz",
+            "d": "Felül három szám azonnal megválaszolja a „hol tartunk?” kérdést. A részletek lejjebb elérhetők, nem helyettesítik a választ."
+          },
+          {
+            "id": "status",
+            "t": "Olvasható állapotok",
+            "d": "Szöveges és színes címke (soha nem csak szín) a megfejtendő kódok és cellák helyett."
+          },
+          {
+            "id": "action",
+            "t": "A művelet ott van, ahol szükség van rá",
+            "d": "A „Szállítás jóváhagyása” annál a projektnél jelenik meg, amelyiknek szüksége van rá, nagy méretben, egyértelmű szöveggel."
+          },
+          {
+            "id": "density",
+            "t": "Kevesebb oszlop, több hely",
+            "d": "Kilenc oszlopból az a három lesz, amelyik valóban számít; a többi igény szerint nyílik meg. A szöveg soha nem megy 14 px alá."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektlista",
+            "tabs": [
+              "Mind",
+              "Aktív",
+              "Lezárt",
+              "Archívum"
+            ],
+            "cols": [
+              "Azon.",
+              "Ügyfél",
+              "Hiv.",
+              "Állapot",
+              "Kezdés",
+              "Vége",
+              "Óra",
+              "Költség",
+              "Műv."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Kft.",
+                "A-12",
+                "FOLYT.",
+                "11/03",
+                "12/20",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Zrt.",
+                "B-07",
+                "FELÜLV.",
+                "11/10",
+                "12/15",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri és Társa",
+                "A-14",
+                "SZÁLL.",
+                "10/01",
+                "11/30",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Kft.",
+                "C-02",
+                "FOLYT.",
+                "11/15",
+                "01/31",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Kft.",
+                "A-15",
+                "SZÜNET",
+                "10/20",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Üdvözöljük, Marco",
+            "sub": "Itt tartanak most a projektjei.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktív projekt"
+              },
+              {
+                "n": "1",
+                "l": "Önre vár"
+              },
+              {
+                "n": "dec. 15.",
+                "l": "Következő határidő"
+              }
+            ],
+            "listTitle": "Projektjei",
+            "items": [
+              {
+                "t": "Bemutatkozó weboldal",
+                "s": "Folyamatban",
+                "k": "progress"
+              },
+              {
+                "t": "Foglalási alkalmazás",
+                "s": "Jóváhagyásra vár",
+                "k": "review"
+              },
+              {
+                "t": "Hírlevélkampány",
+                "s": "Leszállítva",
+                "k": "done"
+              }
+            ],
+            "approve": "Szállítás jóváhagyása",
+            "details": "Részletek"
+          }
+        }
+      }
+    }
   }
 }

@@ -23,5 +23,5 @@ export async function generateMetadata({
 export default async function PrivacyPolicyPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <LegalDoc locale={locale} namespace="privacy" />;
+  return <LegalDoc locale={locale} namespace="privacy" updatedAt="2026-12-01" />;
 }

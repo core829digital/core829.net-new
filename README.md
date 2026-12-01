@@ -21,6 +21,7 @@ npm run typecheck
 > il JavaScript di pagina non parte. Per ogni verifica dinamica usare `build` + `start`.
 
 Variabili d'ambiente: `NEXT_PUBLIC_SITE_URL`, `RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_TO_EMAIL`.
+Portale e newsletter: `PORTAL_SITE_URL`, `SITE_BRIDGE_SECRET`, `NEWSLETTER_SECRET`, `NEWSLETTER_FROM_EMAIL`, `RESEND_NEWSLETTER_SEGMENT_ID` (vedi `.env.example`).
 
 ## Architettura in breve
 

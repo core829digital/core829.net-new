@@ -33,7 +33,10 @@
     "pricing": "Prețuri",
     "informazioni": "Informații",
     "clientArea": "Zona client",
-    "internalArea": "Zonă rezervată"
+    "internalArea": "Zonă rezervată",
+    "resources": "Resurse",
+    "examples": "Exemple de design",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Nou: Servere personalizate cu parteneri Intel și NVIDIA",
@@ -675,51 +678,59 @@
   "privacy": {
     "title": "Politica de confidențialitate",
     "updated": "Ultima actualizare: {date}",
-    "intro": "Prezenta politică de confidențialitate explică modul în care CORE829 SRL colectează, utilizează și protejează datele cu caracter personal, în deplină conformitate cu GDPR (Regulamentul UE 2016/679) și cu Legea română nr. 190/2018 privind protecția datelor cu caracter personal. Prezenta politică se aplică site-ului core829.net și tuturor serviciilor oferite de CORE829 SRL.",
+    "intro": "Prezenta Politică de confidențialitate explică modul în care CORE829 SRL colectează, utilizează și protejează datele cu caracter personal atunci când utilizați site-ul core829.net, în deplină conformitate cu RGPD (Regulamentul (UE) 2016/679) și cu Legea nr. 190/2018. Ea acoperă, de asemenea, serviciile accesibile prin link-uri de pe site: sistemul de rezervări de la bookings.core829.net și portalul clienților de la portal.core829.net.",
     "sections": [
       {
         "title": "1. Operatorul de date",
-        "body": "CORE829 SRL, cu sediul social în Str. Mihai Eminescu, 10, Roman, România, înregistrată la Registrul Comerțului sub nr. J2026029428009, CUI/CIF 54616345, este operatorul de date pentru datele cu caracter personal prelucrate prin intermediul acestui site web și al serviciilor sale, în conformitate cu art. 4 alin. (7) GDPR.\nNe puteți contacta prin e-mail la hello@core829.net sau telefonic la +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, cu sediul social în Str. Mihai Eminescu, nr. 10, Roman, România, înregistrată la Registrul Comerțului sub nr. J2026029428009, CUI/CIF 54616345, este operatorul datelor cu caracter personal prelucrate prin acest site și prin serviciile sale, în sensul art. 4 alin. (7) din RGPD.\nPuteți contacta operatorul prin e-mail la hello@core829.net sau telefonic la +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Datele pe care le colectăm",
-        "body": "Colectăm doar datele strict necesare pentru scopurile descrise mai jos:\n- datele pe care le furnizați în mod voluntar prin formularele de contact, de cerere de ofertă și de consultanță: nume, adresă de e-mail, companie, serviciu de interes, buget estimat și conținutul mesajului dumneavoastră;\n- datele pe care le furnizați în contextul unei relații contractuale: date de facturare, adresă de facturare, număr de TVA, date de contact;\n- date tehnice minime colectate automat: adresă IP, tip și versiune de browser, tip de dispozitiv, pagini vizitate și marcaje temporale, utilizate exclusiv pentru securitatea și funcționarea corectă a site-ului."
+        "body": "Colectăm numai datele strict necesare scopurilor descrise mai jos:\n- formularele de contact, de ofertă și de consultanță: nume, e-mail, companie, serviciul de interes (inclusiv opțiunea „analiză personalizată”), bugetul orientativ, conținutul mesajului dumneavoastră și limba paginii utilizate;\n- newsletter: adresa de e-mail, limba, pagina sau blocul în care v-ați înscris și data confirmării;\n- rezervările efectuate la bookings.core829.net: nume, e-mail, intervalul orar ales, fusul orar și eventualele observații adăugate de dumneavoastră;\n- raportul contractual: date de facturare, adresa de facturare, cod de TVA, date de contact;\n- date tehnice minime colectate automat de furnizorul nostru de găzduire: adresa IP, tipul și versiunea browserului, tipul dispozitivului, paginile vizitate și marcajele temporale, utilizate exclusiv pentru securitate și pentru buna funcționare a site-ului;\n- statistici, numai dacă acceptați cookie-urile de analiză: date de utilizare colectate prin Google Analytics și contoare zilnice anonime de vizualizări de pagini în back office-ul nostru, care nu conțin nicio adresă IP și niciun identificator al vizitatorului.\nExemplele interactive de design de pe site rulează integral în browserul dumneavoastră: măsurătorile și testul de clic nu ne sunt transmise."
       },
       {
         "title": "3. Scopurile prelucrării",
-        "body": "Datele dumneavoastră cu caracter personal sunt prelucrate în următoarele scopuri:\n- răspunsul la cererile de contact și de ofertă și gestionarea relației precontractuale;\n- furnizarea și gestionarea serviciilor solicitate (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- facturarea, contabilitatea și respectarea obligațiilor legale;\n- securitatea și îmbunătățirea site-ului și a serviciilor;\n- transmiterea de comunicări comerciale doar în cazul în care ne-ați acordat consimțământul explicit.\nNu vindem și nu închiriem niciodată datele dumneavoastră cu caracter personal către terți."
+        "body": "Datele dumneavoastră cu caracter personal sunt prelucrate în următoarele scopuri:\n- răspunsul la solicitările de contact și de ofertă și gestionarea relației precontractuale;\n- furnizarea și administrarea serviciilor solicitate de dumneavoastră (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto și video pentru evenimente);\n- trimiterea newsletterului, exclusiv persoanelor care s-au abonat și și-au confirmat adresa;\n- gestionarea rezervărilor și trimiterea e-mailurilor de confirmare și de memento;\n- facturarea, contabilitatea și respectarea obligațiilor legale;\n- securitatea site-ului și, numai cu consimțământul dumneavoastră, măsurarea și îmbunătățirea acestuia.\nNu vindem niciodată datele dumneavoastră cu caracter personal și nu le transmitem unor terți pentru scopurile proprii ale acestora."
       },
       {
         "title": "4. Temeiul juridic",
-        "body": "Prelucrarea datelor cu caracter personal se bazează pe următoarele temeiuri juridice:\n- consimțământul acordat la completarea unui formular sau la abonarea la comunicări (art. 6 alin. (1) lit. a) GDPR);\n- executarea unui contract sau măsuri precontractuale luate la cererea dumneavoastră (art. 6 alin. (1) lit. b) GDPR);\n- respectarea unei obligații legale la care este supus operatorul (art. 6 alin. (1) lit. c) GDPR), de exemplu obligațiile contabile și fiscale;\n- interesul legitim al operatorului de a răspunde cererilor de afaceri și de a asigura securitatea site-ului (art. 6 alin. (1) lit. f) GDPR)."
+        "body": "Prelucrarea se întemeiază pe următoarele temeiuri juridice:\n- consimțământul dumneavoastră: atunci când vă abonați la newsletter (dublă confirmare, „double opt-in”: prelucrăm adresa dumneavoastră numai după ce o confirmați prin link-ul pe care vi-l trimitem) și atunci când acceptați cookie-urile de analiză (art. 6 alin. (1) lit. (a) din RGPD);\n- executarea unui contract sau efectuarea unor demersuri precontractuale la cererea dumneavoastră, inclusiv răspunsul la solicitările dumneavoastră și gestionarea rezervărilor (art. 6 alin. (1) lit. (b) din RGPD);\n- respectarea unei obligații legale, cum sunt normele contabile și fiscale (art. 6 alin. (1) lit. (c) din RGPD);\n- interesul legitim al operatorului de a răspunde solicitărilor comerciale și de a menține securitatea site-ului (art. 6 alin. (1) lit. (f) din RGPD)."
       },
       {
-        "title": "5. Destinatarii și operatorii împuterniciți",
-        "body": "Datele dumneavoastră cu caracter personal pot fi comunicate, doar atunci când este necesar și în măsura minimă impusă, către:\n- furnizori de servicii de găzduire, e-mail și comunicații;\n- furnizori de servicii de plată și facturare;\n- consilieri profesionali (juridici, contabili) obligați la secretul profesional;\n- autorități publice competente, atunci când acest lucru este impus de lege.\nToți operatorii împuterniciți sunt obligați prin contracte de prelucrare a datelor (DPA) și pot prelucra datele doar în baza instrucțiunilor noastre documentate."
+        "title": "5. Newsletter",
+        "body": "Primiți newsletterul numai dacă introduceți adresa în formularul de înscriere și o confirmați făcând clic pe butonul din e-mailul pe care vi-l trimitem. Fără confirmare nu sunteți abonat, iar adresa nu este stocată în lista de abonați.\nFiecare newsletter conține un link de dezabonare dintr-un singur clic; puteți, de asemenea, să scrieți la hello@core829.net. După dezabonare, păstrăm adresa dumneavoastră marcată ca dezabonată, exclusiv pentru a ne asigura că nu vă mai scriem.\nAbonații sunt gestionați prin furnizorul nostru de servicii de e-mail Resend, iar o copie a listei este păstrată în back office-ul nostru."
       },
       {
-        "title": "6. Transferuri internaționale",
-        "body": "Nu transferăm datele dumneavoastră cu caracter personal în afara Spațiului Economic European (SEE). Atunci când furnizorii de servicii terți prelucrează date în numele nostru, aceștia sunt obligați prin contracte de prelucrare a datelor adecvate și, în cazul unui transfer în afara SEE, prin garanții adecvate în conformitate cu Capitolul V din GDPR."
+        "title": "6. Cookie-uri și analiză",
+        "body": "Site-ul utilizează Google Consent Mode: până când faceți o alegere, stocarea pentru analiză și marketing este refuzată și nu este setat niciun cookie de analiză. Puteți accepta, refuza sau personaliza alegerea în bannerul de cookie-uri. Numai cu consimțământul dumneavoastră pentru analiză măsurăm vizitele prin Google Analytics și numărăm paginile vizualizate în back office-ul nostru.\nUnele pagini includ widgetul de recenzii Trustpilot, un serviciu al unui terț care poate prelucra date tehnice, precum adresa dumneavoastră IP, conform propriei politici de confidențialitate. Detalii despre fiecare cookie se găsesc în Politica noastră privind cookie-urile."
       },
       {
-        "title": "7. Durata de păstrare a datelor",
-        "body": "Datele cu caracter personal colectate prin formulare sunt păstrate doar pe durata necesară pentru a răspunde cererilor și pentru a gestiona orice relație contractuală și, în orice caz, nu mai mult decât impune legea.\nDatele contabile și fiscale sunt păstrate pe perioadele impuse de legislația aplicabilă. La expirarea perioadei de păstrare, datele sunt șterse sau anonimizate în siguranță."
+        "title": "7. Destinatari și persoane împuternicite",
+        "body": "Datele dumneavoastră cu caracter personal pot fi comunicate, numai dacă este necesar și în măsura minimă strict necesară, către:\n- furnizorii noștri de infrastructură și software: Vercel (găzduirea site-ului), Convex (baza de date a back office-ului și a portalului clienților noștri), Resend (e-mail tranzacțional și newsletter), Google (analiză, numai cu consimțământul dumneavoastră) și Trustpilot (widget de recenzii);\n- sistemele noastre interne de notificare și de gestiune a relațiilor cu clienții, utilizate pentru soluționarea solicitărilor dumneavoastră;\n- furnizori de servicii de plată și de facturare;\n- consilieri profesionali (juridici, contabili) obligați la secret profesional;\n- autoritățile publice competente, atunci când legea o impune.\nToate persoanele împuternicite sunt legate prin acorduri de prelucrare a datelor (DPA) și pot prelucra datele numai conform instrucțiunilor noastre documentate."
       },
       {
-        "title": "8. Drepturile dumneavoastră",
-        "body": "În temeiul GDPR aveți dreptul:\n- de acces la datele dumneavoastră cu caracter personal (art. 15);\n- de rectificare a datelor inexacte (art. 16);\n- de ștergere a datelor (art. 17);\n- de restricționare a prelucrării (art. 18);\n- la portabilitatea datelor (art. 20);\n- de opoziție la prelucrare (art. 21);\n- de a vă retrage consimțământul în orice moment, fără a afecta legalitatea prelucrării bazate pe consimțământ anterior retragerii.\nVă puteți exercita aceste drepturi scriind la hello@core829.net. Vom răspunde în termen de 30 de zile."
+        "title": "8. Transferuri internaționale",
+        "body": "Unii dintre furnizorii noștri sunt stabiliți în afara Spațiului Economic European sau utilizează infrastructură situată în afara acestuia, în special în Statele Unite ale Americii. În aceste cazuri, transferul are loc numai în temeiul unei decizii de adecvare a Comisiei Europene (precum EU-US Data Privacy Framework) sau al clauzelor contractuale standard prevăzute în capitolul V din RGPD, însoțite, după caz, de garanții suplimentare adecvate."
       },
       {
-        "title": "9. Securitatea datelor",
-        "body": "Implementăm măsuri tehnice și organizatorice adecvate pentru a proteja datele dumneavoastră cu caracter personal împotriva accesului neautorizat, modificării, divulgării sau distrugerii, în conformitate cu art. 32 GDPR. Aceste măsuri includ comunicații securizate (HTTPS), controale de acces și verificări periodice ale practicilor noastre de securitate."
+        "title": "9. Perioada de stocare",
+        "body": "Solicitările trimise prin formulare sunt păstrate cât timp este necesar pentru a răspunde și pentru a gestiona orice contract rezultat și, în orice caz, nu mai mult de 24 de luni de la ultimul contact, cu excepția cazului în care legea impune o perioadă mai lungă sau aceasta este necesară pentru apărarea unui drept.\nDatele aferente newsletterului sunt păstrate până la dezabonare; marcajul de dezabonare descris mai sus este păstrat pentru a evita trimiterea de mesaje ulterioare. Datele rezervărilor sunt păstrate pe durata necesară desfășurării programării și acțiunilor ulterioare pe care aceasta le generează.\nDatele contabile și fiscale sunt păstrate pe perioadele impuse de lege. La sfârșitul perioadei de stocare, datele sunt șterse în siguranță sau anonimizate."
       },
       {
-        "title": "10. Modificări ale prezentei politici",
-        "body": "Prezenta politică de confidențialitate poate fi actualizată din când în când. Orice modificare va fi publicată pe această pagină, cu data actualizării. Vă invităm să consultați periodic această pagină."
+        "title": "10. Drepturile dumneavoastră",
+        "body": "În temeiul RGPD, aveți dreptul:\n- de acces la datele dumneavoastră cu caracter personal (art. 15);\n- la rectificarea datelor inexacte (art. 16);\n- de a obține ștergerea datelor dumneavoastră (art. 17);\n- la restricționarea prelucrării (art. 18);\n- la portabilitatea datelor (art. 20);\n- de opoziție față de prelucrare (art. 21);\n- de a vă retrage consimțământul în orice moment, fără a afecta legalitatea prelucrării efectuate pe baza consimțământului înainte de retragerea acestuia; puteți modifica opțiunile privind cookie-urile din bannerul de cookie-uri și vă puteți dezabona de la newsletter prin link-ul din fiecare e-mail.\nVă puteți exercita aceste drepturi scriind la hello@core829.net. Vă vom răspunde în termen de 30 de zile."
       },
       {
-        "title": "11. Reclamații",
-        "body": "Dacă considerați că prelucrarea datelor dumneavoastră cu caracter personal încalcă GDPR, aveți dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal din România (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, București, România, sau la autoritatea de supraveghere din locul dumneavoastră de reședință."
+        "title": "11. Securitatea datelor",
+        "body": "Adoptăm măsuri tehnice și organizatorice adecvate pentru a vă proteja datele cu caracter personal împotriva accesului neautorizat, alterării, divulgării sau distrugerii, în conformitate cu art. 32 din RGPD. Aceste măsuri includ comunicații criptate (HTTPS), comunicarea semnată digital între site și back office-ul nostru, controale de acces rezervate personalului autorizat și revizuiri periodice ale practicilor noastre de securitate."
+      },
+      {
+        "title": "12. Modificări ale prezentei politici",
+        "body": "Prezenta Politică de confidențialitate poate fi actualizată periodic. Orice modificare va fi publicată pe această pagină, împreună cu data actualizării. Vă invităm să consultați periodic această pagină."
+      },
+      {
+        "title": "13. Plângeri",
+        "body": "Dacă considerați că prelucrarea datelor dumneavoastră cu caracter personal încalcă RGPD, aveți dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), Str. General Gheorghe Magheru nr. 28-30, București, România, sau la autoritatea de supraveghere din locul dumneavoastră de reședință."
       }
     ]
   },
@@ -1235,7 +1246,10 @@
     "errorDesc": "Te rugăm să încerci din nou sau să ne scrii direct la hello@core829.net.",
     "errorMailCta": "Scrie-ne prin e-mail",
     "validationRequired": "Acest câmp este obligatoriu",
-    "validationEmail": "Introdu o adresă de email validă"
+    "validationEmail": "Introdu o adresă de email validă",
+    "serviceAi": "AI pentru companii",
+    "serviceEvents": "Foto și video pentru evenimente",
+    "serviceCustom": "Analiză personalizată"
   },
   "errorPage": {
     "kicker": "Eroare",
@@ -1302,5 +1316,467 @@
       }
     ],
     "cta": "Descoperă serverele personalizate"
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Design, software și creștere digitală. Din când în când.",
+    "subtitle": "Articole scrise de echipa CORE829 despre ce funcționează cu adevărat: design care convertește, software care rezistă, automatizări care economisesc timp. Fără spam, fără umplutură.",
+    "whatTitle": "Ce vei primi",
+    "points": [
+      {
+        "t": "O idee pe rând",
+        "d": "Fiecare ediție pornește de la o problemă concretă și ajunge la ceva ce poți aplica imediat."
+      },
+      {
+        "t": "Înainte și după",
+        "d": "Exemple de design analizate în detaliu: ce se schimbă, de ce și cum se măsoară."
+      },
+      {
+        "t": "În culise",
+        "d": "Metoda, instrumentele și alegerile tehnice cu care lucrăm, fără jargon inutil."
+      }
+    ],
+    "frequency": "Frecvență: cel mult două emailuri pe lună. Te dezabonezi cu un clic, oricând.",
+    "formLabel": "Abonare la newsletter",
+    "emailLabel": "Emailul tău",
+    "emailPlaceholder": "nume@companie.ro",
+    "consent": "Sunt de acord să primesc newsletterul CORE829 SRL prin email. Am citit <privacy>politica de confidențialitate</privacy>: îmi pot retrage consimțământul oricând.",
+    "submit": "Abonează-mă",
+    "submitting": "Se trimite…",
+    "successTitle": "Verifică-ți emailul",
+    "successDesc": "Am trimis un email la {email}. Apasă butonul din el pentru a confirma abonarea: până nu confirmi, nu îți vom scrie.",
+    "errorInvalid": "Verifică adresa de email: nu pare validă.",
+    "errorRate": "Prea multe încercări la rând. Încearcă din nou peste un minut.",
+    "errorConfig": "Serviciul nu este disponibil acum. Scrie-ne la",
+    "errorGeneric": "Nu am putut finaliza abonarea. Încearcă din nou sau scrie-ne la",
+    "confirmTitle": "Confirmă abonarea",
+    "confirmDesc": "Un ultim pas: confirmă că vrei să primești newsletterul CORE829.",
+    "confirmButton": "Confirmă abonarea",
+    "confirmDone": "Abonare confirmată",
+    "confirmDoneDesc": "Mulțumim! Vei primi următoarea ediție. Între timp, iată ultimele articole.",
+    "unsubTitle": "Vrei să te dezabonezi?",
+    "unsubDesc": "Nu vei mai primi newsletterul CORE829. Te poți abona din nou oricând.",
+    "unsubButton": "Dezabonează-mă",
+    "unsubDone": "Te-ai dezabonat",
+    "unsubDoneDesc": "Nu vei mai primi newsletterul. Ne pare rău că pleci: dacă vrei să ne spui de ce, scrie-ne.",
+    "invalidTitle": "Link invalid sau expirat",
+    "invalidDesc": "Linkul nu mai este valid (confirmările durează 7 zile). Te poți abona din nou din pagina newsletterului.",
+    "tryAgain": "Înapoi la newsletter",
+    "goBlog": "Citește blogul",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Un email pe lună despre design, software și creștere.",
+    "postCtaTitle": "Ți-a fost de folos?",
+    "postCtaDesc": "Primești articolele noi direct în inbox."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Idei care funcționează, explicate bine.",
+    "subtitle": "Design, software și creștere digitală: articole practice scrise de echipa CORE829, cu exemple de încercat.",
+    "searchLabel": "Caută în articole",
+    "searchPlaceholder": "Caută un subiect…",
+    "tagsLabel": "Filtrează după subiect",
+    "allTags": "Toate",
+    "results": "{count, plural, =0 {Niciun articol} one {# articol} few {# articole} other {# de articole}}",
+    "noResults": "Niciun articol nu se potrivește căutării. Încearcă alt termen sau alege „Toate”.",
+    "clear": "Șterge filtrele",
+    "readMinutes": "{min} min de citit",
+    "by": "de {author}",
+    "published": "Publicat pe {date}",
+    "updated": "Actualizat pe {date}",
+    "featured": "Recomandat",
+    "readArticle": "Citește articolul",
+    "toc": "În acest articol",
+    "share": "Distribuie",
+    "copyLink": "Copiază linkul",
+    "copied": "Link copiat",
+    "shareLinkedin": "Distribuie pe LinkedIn",
+    "shareEmail": "Trimite pe email",
+    "shareNative": "Distribuie…",
+    "anchorCopy": "Copiază linkul către această secțiune",
+    "related": "Continuă lectura",
+    "backToBlog": "Toate articolele",
+    "englishNote": "Acest articol este disponibil în engleză.",
+    "rss": "Feed RSS",
+    "breadcrumb": "Navigare",
+    "home": "Acasă",
+    "ctaTitle": "Vrei o părere despre site-ul tău?",
+    "ctaDesc": "Ne uităm împreună la cea mai importantă pagină și îți spunem ce am schimba mai întâi.",
+    "ctaButton": "Să vorbim",
+    "examplesTitle": "Vezi exemplele înainte/după",
+    "examplesButton": "Deschide exemplele"
+  },
+  "examples": {
+    "kicker": "Exemple de design",
+    "title": "Înainte și după: vedeți diferența, măsurați-o, încercați-o.",
+    "subtitle": "Trei exemple interactive compară un site „tradițional” cu același conținut, proiectat așa cum proiectăm noi. Fără cifre inventate: măsurătorile sunt făcute direct, în browserul dumneavoastră.",
+    "disclaimer": "Exemplele sunt machete create de noi pentru a ilustra cele mai frecvente greșeli: nu sunt site-uri ale unor companii reale și nu reprezintă niciun concurent.",
+    "caseOf": "Exemplul {n} din {total}",
+    "before": "Înainte",
+    "after": "După",
+    "traditional": "Site tradițional",
+    "core829": "Design CORE829",
+    "modeLabel": "Mod de comparare",
+    "modeSlider": "Glisor",
+    "modeSide": "Alăturat",
+    "deviceLabel": "Dispozitiv",
+    "desktop": "Desktop",
+    "mobile": "Telefon",
+    "sliderLabel": "Comparație înainte și după: mutați mânerul",
+    "sliderHelp": "Trageți de mâner sau folosiți tastele săgeți.",
+    "pinsTitle": "De ce este construit așa",
+    "pinsHelp": "Atingeți numerele de pe designul „După” pentru a citi decizia de design.",
+    "pinLabel": "Decizia de design {n}: {title}",
+    "auditTitle": "Măsurat în direct",
+    "auditHelp": "Valori citite din codul celor două machete, chiar aici, în browserul dumneavoastră. Referințe: WCAG 2.2 și ghidurile Apple (zonă de atingere).",
+    "metric": "Indicator",
+    "threshold": "Referință",
+    "pass": "Îndeplinit",
+    "fail": "Neîndeplinit",
+    "mContrast": "Cel mai scăzut contrast al textului",
+    "mContrastRef": "≥ 4.5:1 (WCAG 1.4.3)",
+    "mTap": "Cea mai mică zonă de atingere",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Cel mai mic text",
+    "mFontRef": "≥ 14 px recomandat",
+    "mCta": "Acțiuni principale concurente în prima zonă vizibilă",
+    "mCtaRef": "1 (o singură acțiune principală)",
+    "mFields": "Câmpuri de completat",
+    "mFieldsRef": "Doar ce este necesar (≤ 4)",
+    "mCols": "Coloane de date în tabel",
+    "mColsRef": "Doar cele esențiale (≤ 4)",
+    "testTitle": "Încercați chiar dumneavoastră: un test de clic",
+    "testIntro": "Aveți de îndeplinit o sarcină pe două versiuni (în ordine aleatorie). Măsurăm cât durează și câte clicuri greșite faceți. Testul rămâne pe dispozitivul dumneavoastră: nu se trimite nimic nicăieri.",
+    "testTask": "Sarcina dumneavoastră",
+    "testStart": "Începeți testul",
+    "testAgain": "Reluați testul",
+    "testStep": "Versiunea {n} din 2: faceți clic pe butonul corect cât mai repede.",
+    "testGo": "Start",
+    "testRunning": "Cronometrul rulează. Faceți clic pe butonul corect.",
+    "testResultsTitle": "Rezultatul dumneavoastră",
+    "testTime": "Timp",
+    "testMisses": "Clicuri greșite",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Cu designul CORE829 ați fost mai rapid ({a} s față de {b} s), cu același număr de greșeli sau mai puține.",
+    "testVerdictSlower": "De data aceasta timpii au ieșit altfel ({a} s față de {b} s): un singur test nu este o statistică, iar sarcina vă era deja cunoscută. Reluați testul sau consultați măsurătorile de mai sus.",
+    "testCaveat": "Un singur test nu este o statistică: pe site-ul dumneavoastră măsurăm cu persoane reale, pe dispozitive reale.",
+    "textAlt": "Descriere în cuvinte",
+    "ctaTitle": "Doriți această comparație pe propriul site?",
+    "ctaDesc": "Analizăm cea mai importantă pagină a dumneavoastră și vă arătăm, cu măsurători și o comparație înainte/după, ce s-ar schimba.",
+    "ctaButton": "Solicitați o analiză",
+    "embedOpen": "Deschideți toate exemplele",
+    "cases": {
+      "home": {
+        "title": "Pagina de start a unei companii de servicii",
+        "summary": "Același conținut, două designuri: în stânga o pagină de start „tradițională”, cu cele mai frecvente defecte, în dreapta aceeași pagină reproiectată.",
+        "goal": "Solicitați o ofertă",
+        "task": "Găsiți și apăsați butonul pentru a solicita o ofertă.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Un meniu scurt",
+            "d": "Patru elemente în loc de opt: mai puține opțiuni, decizii mai rapide. Cererea de ofertă este mereu la îndemână."
+          },
+          {
+            "id": "headline",
+            "t": "Un titlu despre client",
+            "d": "Spune ce primește cititorul și cât de repede, nu câți ani are compania. Contrast foarte ridicat, dimensiune mare."
+          },
+          {
+            "id": "cta",
+            "t": "O singură acțiune principală",
+            "d": "Un singur buton plin, mare; alternativa este un link text. Când există două opțiuni, cea corectă este evidentă."
+          },
+          {
+            "id": "proof",
+            "t": "Dovezi, nu sloganuri",
+            "d": "Trei promisiuni concrete, verificabile, în loc de formulări generice. Fiecare bloc are o zonă de atingere generoasă."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Acasă",
+              "Despre noi",
+              "Istoric",
+              "Servicii",
+              "Sectoare",
+              "Clienți",
+              "Noutăți",
+              "Contact"
+            ],
+            "headline": "Alături de companii din 1998",
+            "sub": "Soluții integrate pentru orice nevoie a afacerii, cu profesionalism și pasiune",
+            "ctas": [
+              "Sunați-ne",
+              "Descărcați catalogul",
+              "Abonați-vă la newsletter",
+              "Solicitați o ofertă",
+              "Zona membrilor"
+            ],
+            "news": "Ultimele noutăți",
+            "items": [
+              "Noul centru operațional!",
+              "Participăm la Târgul 2026",
+              "Sărbători fericite"
+            ],
+            "follow": "Urmăriți-ne pe",
+            "slide": "Slide 1 din 5"
+          },
+          "after": {
+            "menu": [
+              "Servicii",
+              "Studii de caz",
+              "Metodă",
+              "Contact"
+            ],
+            "navCta": "Cerere ofertă",
+            "kicker": "Servicii digitale pentru companii",
+            "headline": "O ofertă clară, fără ocolișuri",
+            "sub": "Proiectăm și administrăm serviciile digitale ale companiei dumneavoastră. Spuneți-ne de ce aveți nevoie și vă răspundem în scris.",
+            "cta": "Solicitați o ofertă",
+            "secondary": "Vedeți cum lucrăm",
+            "proof": [
+              {
+                "t": "Ofertă în scris",
+                "d": "Elemente clare, termene și costuri înainte de start."
+              },
+              {
+                "t": "O singură persoană de contact",
+                "d": "O persoană care vă cunoaște proiectul."
+              },
+              {
+                "t": "Fără costuri ascunse",
+                "d": "Ce citiți este ce plătiți."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Rezervarea unei consultații",
+        "summary": "Formularul de rezervare este locul unde se pierd cele mai multe solicitări. În stânga unul tradițional, în dreapta același formular reproiectat.",
+        "goal": "Confirmați rezervarea",
+        "task": "Completați rezervarea și apăsați butonul final pentru a o confirma.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Etichete mereu vizibile",
+            "d": "Numele câmpului rămâne deasupra lui chiar și în timp ce scrieți. În formularul tradițional dispare imediat ce începeți (era un text orientativ gri)."
+          },
+          {
+            "id": "chips",
+            "t": "Alegeți dintr-o atingere",
+            "d": "Data și ora sunt butoane mari, nu liste derulante de deschis și parcurs. Pe telefon se folosește cu degetul mare."
+          },
+          {
+            "id": "button",
+            "t": "Un buton care se vede",
+            "d": "Înalt de cel puțin 48 px, cu un text care spune ce se întâmplă („Confirmă rezervarea”) în loc de „Trimite”."
+          },
+          {
+            "id": "reassure",
+            "t": "Ce urmează",
+            "d": "O singură linie care elimină incertitudinea: confirmarea sosește imediat și rezervarea poate fi modificată sau anulată."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "CERERE DE PROGRAMARE",
+            "intro": "Vă rugăm să completați cu atenție toate câmpurile. Câmpurile marcate cu * sunt obligatorii prin lege.",
+            "fields": [
+              "Prenume *",
+              "Nume *",
+              "Adresă *",
+              "Cod poștal *",
+              "Localitate *",
+              "Județ *",
+              "Telefon *",
+              "Email *",
+              "Confirmați emailul *",
+              "Companie",
+              "CUI",
+              "Observații"
+            ],
+            "privacy": "Declar că am citit informarea conform Reg. UE 2016/679",
+            "submit": "Trimite",
+            "legal": "Datele vor fi prelucrate conform legislației în vigoare."
+          },
+          "after": {
+            "title": "Rezervați o consultație",
+            "steps": [
+              "Alegeți",
+              "Datele dumneavoastră",
+              "Confirmați"
+            ],
+            "dayLabel": "Ziua",
+            "days": [
+              "Lun 8",
+              "Mar 9",
+              "Mie 10",
+              "Joi 11"
+            ],
+            "timeLabel": "Ora",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Nume",
+            "emailLabel": "Email",
+            "consent": "Sunt de acord să fiu contactat în legătură cu această solicitare",
+            "submit": "Confirmă rezervarea",
+            "reassure": "Veți primi imediat un email de confirmare, cu un link pentru modificare sau anulare."
+          }
+        }
+      },
+      "dash": {
+        "title": "Zona clientului: urmărirea proiectelor",
+        "summary": "Un panou de control există pentru a răspunde la „unde suntem?” în câteva secunde. În stânga un tabel tradițional, în dreapta aceleași informații reproiectate.",
+        "goal": "Aprobați livrarea",
+        "task": "Găsiți proiectul care așteaptă aprobarea și apăsați butonul pentru a-l aproba.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Mai întâi răspunsul",
+            "d": "Trei numere în partea de sus răspund imediat la „unde suntem?”. Detaliile rămân disponibile mai jos, în loc să înlocuiască răspunsul."
+          },
+          {
+            "id": "status",
+            "t": "Stări ușor de citit",
+            "d": "O etichetă cu text și culoare (niciodată doar culoare) în loc de coduri și celule de descifrat."
+          },
+          {
+            "id": "action",
+            "t": "Acțiunea este acolo unde este nevoie",
+            "d": "„Aprobă livrarea” apare lângă proiectul care o cere, mare și cu text explicit."
+          },
+          {
+            "id": "density",
+            "t": "Mai puține coloane, mai mult spațiu",
+            "d": "Nouă coloane devin cele trei care contează cu adevărat; restul se deschid la cerere. Textul nu coboară niciodată sub 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Lista proiectelor",
+            "tabs": [
+              "Toate",
+              "Active",
+              "Închise",
+              "Arhivă"
+            ],
+            "cols": [
+              "ID",
+              "Client",
+              "Ref.",
+              "Stare",
+              "Start",
+              "Final",
+              "Ore",
+              "Cost",
+              "Act."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "ÎN LUCRU",
+                "03/11",
+                "20/12",
+                "42",
+                "3.360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "1.440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "LIVR.",
+                "01/10",
+                "30/11",
+                "66",
+                "5.280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "ÎN LUCRU",
+                "15/11",
+                "31/01",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "PAUZĂ",
+                "20/10",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Bună, Marco",
+            "sub": "Iată unde se află proiectele dumneavoastră.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Proiecte active"
+              },
+              {
+                "n": "1",
+                "l": "Așteaptă răspunsul dumneavoastră"
+              },
+              {
+                "n": "15 dec.",
+                "l": "Următorul termen"
+              }
+            ],
+            "listTitle": "Proiectele dumneavoastră",
+            "items": [
+              {
+                "t": "Site de prezentare",
+                "s": "În lucru",
+                "k": "progress"
+              },
+              {
+                "t": "Aplicație de rezervări",
+                "s": "De aprobat",
+                "k": "review"
+              },
+              {
+                "t": "Campanie newsletter",
+                "s": "Livrat",
+                "k": "done"
+              }
+            ],
+            "approve": "Aprobă livrarea",
+            "details": "Detalii"
+          }
+        }
+      }
+    }
   }
 }

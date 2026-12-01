@@ -5,7 +5,7 @@ import { setRequestLocale } from "next-intl/server";
 import ServiceCard from "@/components/ui/ServiceCard";
 import { VISIBLE_SERVICES_META } from "@/lib/constants";
 import { withSeoOverride } from "@/lib/seoOverride";
-import { buildAlternates, pageDescription } from "@/lib/seo";
+import { buildAlternates, pageDescription, ogDefaults } from "@/lib/seo";
 import { getSiteKeywords } from "@/lib/seoKeywords";
 
 async function baseMetadata({
@@ -27,7 +27,7 @@ async function baseMetadata({
     description,
     keywords: getSiteKeywords(locale, serviceTitles),
     alternates: buildAlternates(locale, "/servizi"),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

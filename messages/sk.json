@@ -25,7 +25,10 @@
     "pricing": "Ceny",
     "informazioni": "Informácie",
     "clientArea": "Klientska zóna",
-    "internalArea": "Vyhradená oblasť"
+    "internalArea": "Vyhradená oblasť",
+    "resources": "Zdroje",
+    "examples": "Ukážky dizajnu",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Novinka: Servery na mieru s partnermi Intel a NVIDIA",
@@ -404,52 +407,60 @@
   },
   "privacy": {
     "title": "Zásady ochrany osobných údajov",
-    "updated": "Last updated: {date}",
-    "intro": "Tieto Zásady ochrany osobných údajov vysvetľujú, ako spoločnosť CORE829 SRL zhromažďuje, používa a chráni osobné údaje, v úplnom súlade s GDPR (nariadenie EÚ 2016/679) a rumunským zákonom č. 190/2018 o ochrane osobných údajov. Tieto zásady sa vzťahujú na webové sídlo core829.net a na všetky služby ponúkané spoločnosťou CORE829 SRL.",
+    "updated": "Posledná aktualizácia: {date}",
+    "intro": "Tieto Zásady ochrany osobných údajov vysvetľujú, ako spoločnosť CORE829 SRL zhromažďuje, používa a chráni osobné údaje pri používaní webovej stránky core829.net, v plnom súlade s nariadením GDPR (nariadenie (EÚ) 2016/679) a rumunským zákonom č. 190/2018. Vzťahujú sa aj na služby prepojené so stránkou: rezervačný systém na bookings.core829.net a klientsky portál na portal.core829.net.",
     "sections": [
       {
         "title": "1. Prevádzkovateľ údajov",
-        "body": "Spoločnosť CORE829 SRL, so sídlom na adrese Str. Mihai Eminescu, 10, Roman, Rumunsko, zapísaná v obchodnom registri pod číslom J2026029428009, CUI/CIF 54616345, je prevádzkovateľom osobných údajov spracúvaných prostredníctvom tohto webového sídla a jeho služieb, v súlade s čl. 4 ods. 7 GDPR.\nS prevádzkovateľom sa môžete spojiť e-mailom na adrese hello@core829.net alebo telefonicky na číslach +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, so sídlom na Str. Mihai Eminescu, 10, Roman, Rumunsko, zapísaná v obchodnom registri pod č. J2026029428009, CUI/CIF 54616345, je prevádzkovateľom osobných údajov spracúvaných prostredníctvom tejto webovej stránky a jej služieb v zmysle čl. 4 ods. 7 GDPR.\nPrevádzkovateľa môžete kontaktovať e-mailom na hello@core829.net alebo telefonicky na +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Údaje, ktoré zhromažďujeme",
-        "body": "Zhromažďujeme iba údaje nevyhnutne potrebné na účely opísané nižšie:\n- údaje, ktoré nám dobrovoľne poskytnete prostredníctvom kontaktných, cenových a konzultačných formulárov: meno, e-mailová adresa, spoločnosť, služba, o ktorú máte záujem, odhadovaný rozpočet a obsah vašej správy;\n- údaje poskytované v rámci zmluvného vzťahu: fakturačné údaje, fakturačná adresa, daňové identifikačné číslo, kontaktné údaje;\n- minimálne technické údaje zhromažďované automaticky: IP adresa, typ a verzia prehliadača, typ zariadenia, navštívené stránky a časové pečiatky, používané výlučne na zabezpečenie a správnu prevádzku webového sídla."
+        "body": "Zhromažďujeme len údaje, ktoré sú nevyhnutné na účely uvedené nižšie:\n- kontaktné formuláre, formuláre na cenovú ponuku a konzultáciu: meno, e-mail, spoločnosť, služba, o ktorú máte záujem (vrátane možnosti „analýza na mieru“), orientačný rozpočet, obsah vašej správy a jazyk stránky, ktorú ste použili;\n- newsletter: e-mailová adresa, jazyk, stránka alebo blok, na ktorom ste sa prihlásili, a dátum potvrdenia;\n- rezervácie uskutočnené na bookings.core829.net: meno, e-mail, zvolený časový úsek, časové pásmo a prípadné poznámky, ktoré pridáte;\n- zmluvný vzťah: fakturačné údaje, fakturačná adresa, IČ DPH, kontaktné údaje;\n- minimálne technické údaje, ktoré automaticky zhromažďuje náš poskytovateľ hostingu: IP adresa, typ a verzia prehliadača, typ zariadenia, navštívené stránky a časové značky, používané výlučne na zabezpečenie a správne fungovanie stránky;\n- štatistiky, len ak prijmete analytické cookies: údaje o používaní zhromažďované prostredníctvom Google Analytics a anonymné denné počítadlá zobrazení stránok v našom back office, ktoré neobsahujú IP adresu ani identifikátor návštevníka.\nInteraktívne ukážky dizajnu na stránke bežia výlučne vo vašom prehliadači: merania a klikací test nám nie sú odosielané."
       },
       {
         "title": "3. Účely spracúvania",
-        "body": "Vaše osobné údaje sa spracúvajú na tieto účely:\n- odpovedanie na kontaktné a cenové požiadavky a riadenie predzmluvného vzťahu;\n- poskytovanie a správa požadovaných služieb (Vlastné servery, Automatizácie B2B, Webdizajn, Webové aplikácie, Spustiteľný softvér, SEO indexácia, Marketing 360° organický a platený);\n- fakturácia, účtovníctvo a plnenie zákonných povinností;\n- zabezpečenie a zlepšovanie webového sídla a služieb;\n- zasielanie obchodných oznámení iba v prípade, že ste udelili výslovný súhlas.\nVaše osobné údaje nikdy nepredávame ani neprenajímame tretím stranám."
+        "body": "Vaše osobné údaje sa spracúvajú na tieto účely:\n- odpovedanie na žiadosti o kontakt a cenovú ponuku a vybavovanie predzmluvného vzťahu;\n- poskytovanie a správa služieb, ktoré si vyžiadate (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto a video pre podujatia);\n- zasielanie newslettera, a to len osobám, ktoré sa prihlásili a svoju adresu potvrdili;\n- správa rezervácií a odosielanie potvrdzujúcich a pripomínacích e-mailov;\n- fakturácia, účtovníctvo a plnenie zákonných povinností;\n- bezpečnosť stránky a, len s vaším súhlasom, jej meranie a zlepšovanie.\nVaše osobné údaje nikdy nepredávame ani ich neposkytujeme tretím stranám na ich vlastné účely."
       },
       {
         "title": "4. Právny základ",
-        "body": "Spracúvanie osobných údajov je založené na týchto právnych základoch:\n- súhlas, ktorý udelíte pri odoslaní formulára alebo pri prihlásení sa na odber oznámení (čl. 6 ods. 1 písm. a) GDPR);\n- plnenie zmluvy alebo predzmluvné opatrenia prijaté na vašu žiadosť (čl. 6 ods. 1 písm. b) GDPR);\n- splnenie zákonnej povinnosti, ktorej prevádzkovateľ podlieha (čl. 6 ods. 1 písm. c) GDPR), napríklad účtovných a daňových povinností;\n- oprávnený záujem prevádzkovateľa na odpovedaní na obchodné požiadavky a zabezpečení webového sídla (čl. 6 ods. 1 písm. f) GDPR)."
+        "body": "Spracúvanie sa zakladá na týchto právnych základoch:\n- váš súhlas: pri prihlásení na odber newslettera (dvojitý opt-in: vašu adresu spracúvame až po tom, čo ju potvrdíte cez odkaz, ktorý vám zašleme) a pri prijatí analytických cookies (čl. 6 ods. 1 písm. a) GDPR);\n- plnenie zmluvy alebo vykonanie predzmluvných opatrení na vašu žiadosť vrátane odpovedania na vaše žiadosti a správy rezervácií (čl. 6 ods. 1 písm. b) GDPR);\n- plnenie zákonnej povinnosti, ako sú účtovné a daňové predpisy (čl. 6 ods. 1 písm. c) GDPR);\n- oprávnený záujem prevádzkovateľa odpovedať na obchodné požiadavky a udržiavať stránku v bezpečí (čl. 6 ods. 1 písm. f) GDPR)."
       },
       {
-        "title": "5. Príjemcovia a sprostredkovatelia",
-        "body": "Vaše osobné údaje môžu byť poskytnuté, iba ak je to potrebné a v minimálnom nevyhnutnom rozsahu, nasledujúcim subjektom:\n- poskytovateľom hostingových, e-mailových a komunikačných služieb;\n- poskytovateľom platobných a fakturačných služieb;\n- odborným poradcom (právnym, účtovným) viazaným profesijným tajomstvom;\n- príslušným orgánom verejnej moci, ak to vyžaduje zákon.\nVšetci sprostredkovatelia sú viazaní zmluvami o spracúvaní údajov (DPA) a údaje môžu spracúvať iba na základe našich písomných pokynov."
+        "title": "5. Newsletter",
+        "body": "Newsletter dostávate len vtedy, ak zadáte svoju adresu do prihlasovacieho formulára a potvrdíte ju kliknutím na tlačidlo v e-maile, ktorý vám zašleme. Bez potvrdenia nie ste prihlásený na odber a adresa sa neukladá do zoznamu odberateľov.\nKaždý newsletter obsahuje odkaz na odhlásenie jedným kliknutím; môžete nám tiež napísať na hello@core829.net. Po odhlásení uchovávame vašu adresu označenú ako odhlásenú, a to len preto, aby sme vám už nikdy nepísali.\nOdberateľov spravujeme prostredníctvom nášho poskytovateľa e-mailových služieb Resend a kópia zoznamu sa uchováva v našom back office."
       },
       {
-        "title": "6. Medzinárodné prenosy údajov",
-        "body": "Neprenášame vaše osobné údaje mimo Európsky hospodársky priestor (EHP). Ak tretie strany spracúvajú údaje v našom mene, sú viazané vhodnými zmluvami o spracúvaní údajov, a ak dôjde k prenosu mimo EHP, primeranými zárukami podľa kapitoly V GDPR."
+        "title": "6. Cookies a analytika",
+        "body": "Stránka využíva službu Google Consent Mode: kým sa nerozhodnete, ukladanie analytických a marketingových údajov je zamietnuté a nenastavuje sa žiadne analytické cookie. Svoju voľbu môžete v cookie lište prijať, odmietnuť alebo prispôsobiť. Návštevnosť meriame prostredníctvom Google Analytics a zobrazenia stránok počítame v našom back office len s vaším súhlasom s analytikou.\nNiektoré stránky obsahujú widget recenzií Trustpilot, službu tretej strany, ktorá môže spracúvať technické údaje, ako je vaša IP adresa, podľa vlastných zásad ochrany osobných údajov. Podrobnosti o každom cookie nájdete v našich Zásadách používania cookies."
       },
       {
-        "title": "7. Lehota uchovávania údajov",
-        "body": "Osobné údaje zhromaždené prostredníctvom formulárov sa uchovávajú iba počas obdobia nevyhnutného na vybavenie požiadaviek a riadenie prípadného zmluvného vzťahu, v každom prípade nie dlhšie, ako vyžaduje zákon.\nÚčtovné a daňové údaje sa uchovávajú počas období stanovených platnými právnymi predpismi. Po uplynutí lehoty uchovávania sa údaje bezpečne vymažú alebo anonymizujú."
+        "title": "7. Príjemcovia a sprostredkovatelia",
+        "body": "Vaše osobné údaje môžu byť poskytnuté, len ak je to nevyhnutné a v minimálnom nevyhnutnom rozsahu:\n- našim poskytovateľom infraštruktúry a softvéru: Vercel (hosting stránky), Convex (databáza nášho back office a klientskeho portálu), Resend (transakčné e-maily a newsletter), Google (analytika, len s vaším súhlasom) a Trustpilot (widget recenzií);\n- našim interným systémom upozornení a riadenia vzťahov so zákazníkmi, ktoré slúžia na vybavovanie vašich žiadostí;\n- poskytovateľom platobných a fakturačných služieb;\n- profesionálnym poradcom (právnym, účtovným), ktorí sú viazaní profesijným tajomstvom;\n- príslušným orgánom verejnej moci, ak to vyžaduje zákon.\nVšetci sprostredkovatelia sú viazaní zmluvami o spracúvaní osobných údajov (DPA) a môžu údaje spracúvať len na základe našich zdokumentovaných pokynov."
       },
       {
-        "title": "8. Vaše práva",
-        "body": "Podľa GDPR máte právo:\n- na prístup k svojim osobným údajom (čl. 15);\n- na opravu nepresných údajov (čl. 16);\n- na výmaz svojich údajov (čl. 17);\n- na obmedzenie spracúvania (čl. 18);\n- na prenosnosť údajov (čl. 20);\n- namietať proti spracúvaniu (čl. 21);\n- kedykoľvek odvolať svoj súhlas bez toho, aby tým bola dotknutá zákonnosť spracúvania založeného na súhlase udelenom pred jeho odvolaním.\nTieto práva môžete uplatniť písomne na adrese hello@core829.net. Odpovieme do 30 dní."
+        "title": "8. Medzinárodné prenosy",
+        "body": "Niektorí z našich poskytovateľov majú sídlo alebo využívajú infraštruktúru mimo Európskeho hospodárskeho priestoru, najmä v Spojených štátoch amerických. V takýchto prípadoch sa prenos uskutočňuje výlučne na základe rozhodnutia Európskej komisie o primeranosti (ako je rámec EU-US Data Privacy Framework) alebo štandardných zmluvných doložiek podľa kapitoly V GDPR spolu s vhodnými dodatočnými zárukami, ak sú potrebné."
       },
       {
-        "title": "9. Bezpečnosť údajov",
-        "body": "Zavádzame vhodné technické a organizačné opatrenia na ochranu vašich osobných údajov pred neoprávneným prístupom, zmenou, zverejnením alebo zničením, v súlade s čl. 32 GDPR. Tieto opatrenia zahŕňajú zabezpečenú komunikáciu (HTTPS), riadenie prístupu a pravidelné preskúmania našich bezpečnostných postupov."
+        "title": "9. Uchovávanie údajov",
+        "body": "Žiadosti odoslané prostredníctvom formulárov sa uchovávajú po dobu potrebnú na odpoveď a na správu prípadnej výslednej zmluvy, v každom prípade najviac 24 mesiacov od posledného kontaktu, pokiaľ zákon alebo obhajoba práva nevyžaduje dlhšie obdobie.\nÚdaje z newslettera sa uchovávajú do vášho odhlásenia; vyššie opísaná značka odhlásenia sa uchováva, aby sme vám už nezasielali ďalšie správy. Údaje o rezerváciách sa uchovávajú po dobu potrebnú na uskutočnenie stretnutia a na následné úkony, ktoré z neho vyplývajú.\nÚčtovné a daňové údaje sa uchovávajú po obdobia ustanovené zákonom. Po uplynutí lehoty uchovávania sa údaje bezpečne vymažú alebo anonymizujú."
       },
       {
-        "title": "10. Zmeny týchto zásad",
-        "body": "Tieto Zásady ochrany osobných údajov môžu byť z času na čas aktualizované. Akékoľvek zmeny budú zverejnené na tejto stránke s dátumom aktualizácie. Odporúčame vám túto stránku pravidelne kontrolovať."
+        "title": "10. Vaše práva",
+        "body": "Podľa GDPR máte právo:\n- na prístup k svojim osobným údajom (čl. 15);\n- na opravu nesprávnych údajov (čl. 16);\n- na vymazanie svojich údajov (čl. 17);\n- na obmedzenie spracúvania (čl. 18);\n- na prenosnosť údajov (čl. 20);\n- namietať proti spracúvaniu (čl. 21);\n- kedykoľvek odvolať svoj súhlas bez toho, aby tým bola dotknutá zákonnosť spracúvania založeného na súhlase pred jeho odvolaním; svoju voľbu cookies môžete zmeniť v cookie lište a z odberu newslettera sa odhlásiť pomocou odkazu v každom e-maile.\nTieto práva môžete uplatniť písomne na hello@core829.net. Odpovieme vám do 30 dní."
       },
       {
-        "title": "11. Sťažnosti",
-        "body": "Ak sa domnievate, že spracúvanie vašich osobných údajov porušuje GDPR, máte právo podať sťažnosť rumunskému Národnému orgánu na ochranu osobných údajov (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukurešť, Rumunsko, alebo dozornému orgánu vášho miesta bydliska."
+        "title": "11. Bezpečnosť údajov",
+        "body": "Prijímame primerané technické a organizačné opatrenia na ochranu vašich osobných údajov pred neoprávneným prístupom, zmenou, zverejnením alebo zničením v zmysle čl. 32 GDPR. Tieto opatrenia zahŕňajú šifrovanú komunikáciu (HTTPS), digitálne podpísanú komunikáciu medzi webovou stránkou a naším back office, kontrolu prístupu vyhradenú oprávneným zamestnancom a pravidelné preskúmania našich bezpečnostných postupov."
+      },
+      {
+        "title": "12. Zmeny týchto zásad",
+        "body": "Tieto Zásady ochrany osobných údajov môžu byť z času na čas aktualizované. Každá zmena bude zverejnená na tejto stránke s dátumom aktualizácie. Odporúčame vám túto stránku pravidelne kontrolovať."
+      },
+      {
+        "title": "13. Sťažnosti",
+        "body": "Ak sa domnievate, že spracúvanie vašich osobných údajov porušuje GDPR, máte právo podať sťažnosť Rumunskému národnému dozornému úradu pre spracúvanie osobných údajov (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukurešť, Rumunsko, alebo dozornému orgánu v mieste vášho bydliska."
       }
     ]
   },
@@ -958,7 +969,10 @@
     "errorDesc": "Skúste to prosím znova, alebo nám napíšte priamo na hello@core829.net.",
     "errorMailCta": "Napíšte nám e-mail",
     "validationRequired": "Toto pole je povinné",
-    "validationEmail": "Zadajte platnú e-mailovú adresu"
+    "validationEmail": "Zadajte platnú e-mailovú adresu",
+    "serviceAi": "AI pre firmy",
+    "serviceEvents": "Foto a video pre podujatia",
+    "serviceCustom": "Individuálna analýza"
   },
   "errorPage": {
     "kicker": "Chyba",
@@ -989,5 +1003,467 @@
         "d": "Natočené v našom štúdiu"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Dizajn, softvér a digitálny rast. Raz za čas.",
+    "subtitle": "Články od tímu CORE829 o tom, čo naozaj funguje: dizajn, ktorý konvertuje, softvér, ktorý obstojí, automatizácie, ktoré šetria čas. Žiadny spam, žiadna vata.",
+    "whatTitle": "Čo dostanete",
+    "points": [
+      {
+        "t": "Jeden nápad naraz",
+        "d": "Každé číslo vychádza z konkrétneho problému a končí niečím, čo viete použiť hneď."
+      },
+      {
+        "t": "Pred a po",
+        "d": "Podrobne rozobrané ukážky dizajnu: čo sa mení, prečo a ako sa to meria."
+      },
+      {
+        "t": "Zo zákulisia",
+        "d": "Metóda, nástroje a technické rozhodnutia, s ktorými pracujeme, bez zbytočného žargónu."
+      }
+    ],
+    "frequency": "Frekvencia: najviac dva e-maily mesačne. Odhlásiť sa môžete kedykoľvek jedným kliknutím.",
+    "formLabel": "Prihlásenie na odber newslettra",
+    "emailLabel": "Váš e-mail",
+    "emailPlaceholder": "meno@firma.sk",
+    "consent": "Súhlasím so zasielaním newslettra spoločnosti CORE829 SRL e-mailom. Prečítal/a som si <privacy>zásady ochrany osobných údajov</privacy>: súhlas môžem kedykoľvek odvolať.",
+    "submit": "Odoberať",
+    "submitting": "Odosielam…",
+    "successTitle": "Skontrolujte si schránku",
+    "successDesc": "Poslali sme e-mail na adresu {email}. Kliknite v ňom na tlačidlo a potvrďte odber: kým ho nepotvrdíte, nebudeme vám písať.",
+    "errorInvalid": "Skontrolujte e-mailovú adresu: nevyzerá platne.",
+    "errorRate": "Príliš veľa pokusov za sebou. Skúste to znova o minútu.",
+    "errorConfig": "Služba je momentálne nedostupná. Napíšte nám na",
+    "errorGeneric": "Prihlásenie sa nepodarilo dokončiť. Skúste to znova alebo nám napíšte na",
+    "confirmTitle": "Potvrďte svoj odber",
+    "confirmDesc": "Posledný krok: potvrďte, že chcete dostávať newsletter CORE829.",
+    "confirmButton": "Potvrdiť odber",
+    "confirmDone": "Odber potvrdený",
+    "confirmDoneDesc": "Ďakujeme! Dostanete nasledujúce číslo. Dovtedy si pozrite najnovšie články.",
+    "unsubTitle": "Chcete sa odhlásiť?",
+    "unsubDesc": "Prestanete dostávať newsletter CORE829. Prihlásiť sa môžete znova kedykoľvek.",
+    "unsubButton": "Odhlásiť ma",
+    "unsubDone": "Boli ste odhlásený/á",
+    "unsubDoneDesc": "Newsletter už nebudete dostávať. Mrzí nás, že odchádzate: ak nám chcete povedať prečo, napíšte nám.",
+    "invalidTitle": "Odkaz je neplatný alebo vypršal",
+    "invalidDesc": "Odkaz už nie je platný (potvrdenia platia 7 dní). Prihlásiť sa môžete znova na stránke newslettra.",
+    "tryAgain": "Späť na newsletter",
+    "goBlog": "Čítať blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Jeden e-mail mesačne o dizajne, softvéri a raste.",
+    "postCtaTitle": "Bolo to užitočné?",
+    "postCtaDesc": "Nové články vám budú chodiť priamo do schránky."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Nápady, ktoré fungujú, dobre vysvetlené.",
+    "subtitle": "Dizajn, softvér a digitálny rast: praktické články od tímu CORE829 s príkladmi, ktoré si môžete vyskúšať.",
+    "searchLabel": "Hľadať v článkoch",
+    "searchPlaceholder": "Hľadajte tému…",
+    "tagsLabel": "Filtrovať podľa témy",
+    "allTags": "Všetky",
+    "results": "{count, plural, =0 {Žiadne články} one {# článok} few {# články} other {# článkov}}",
+    "noResults": "Vášmu hľadaniu nezodpovedá žiadny článok. Skúste iný výraz alebo vyberte „Všetky“.",
+    "clear": "Zrušiť filtre",
+    "readMinutes": "{min} min čítania",
+    "by": "autor: {author}",
+    "published": "Zverejnené {date}",
+    "updated": "Aktualizované {date}",
+    "featured": "Odporúčané",
+    "readArticle": "Čítať článok",
+    "toc": "V tomto článku",
+    "share": "Zdieľať",
+    "copyLink": "Kopírovať odkaz",
+    "copied": "Odkaz skopírovaný",
+    "shareLinkedin": "Zdieľať na LinkedIn",
+    "shareEmail": "Poslať e-mailom",
+    "shareNative": "Zdieľať…",
+    "anchorCopy": "Kopírovať odkaz na túto sekciu",
+    "related": "Čítajte ďalej",
+    "backToBlog": "Všetky články",
+    "englishNote": "Tieto články sú písané v angličtine.",
+    "rss": "RSS kanál",
+    "breadcrumb": "Navigačná cesta",
+    "home": "Domov",
+    "ctaTitle": "Chcete pohľad na vlastný web?",
+    "ctaDesc": "Spoločne sa pozrieme na vašu najdôležitejšiu stránku a povieme vám, čo by sme zmenili ako prvé.",
+    "ctaButton": "Poďme sa porozprávať",
+    "examplesTitle": "Pozrite si ukážky pred/po",
+    "examplesButton": "Otvoriť ukážky"
+  },
+  "examples": {
+    "kicker": "Ukážky dizajnu",
+    "title": "Pred a po: pozrite si rozdiel, zmerajte ho, vyskúšajte ho.",
+    "subtitle": "Tri interaktívne ukážky porovnávajú „tradičný“ web s rovnakým obsahom navrhnutým tak, ako dizajnujeme my. Žiadne vymyslené čísla: merania prebiehajú naživo vo vašom prehliadači.",
+    "disclaimer": "Ukážky sú mockupy, ktoré sme vytvorili na ilustráciu najčastejších chýb: nie sú to weby skutočných firiem a nepredstavujú žiadneho konkurenta.",
+    "caseOf": "Ukážka {n} z {total}",
+    "before": "Pred",
+    "after": "Po",
+    "traditional": "Tradičný web",
+    "core829": "Dizajn CORE829",
+    "modeLabel": "Režim porovnania",
+    "modeSlider": "Posuvník",
+    "modeSide": "Vedľa seba",
+    "deviceLabel": "Zariadenie",
+    "desktop": "Počítač",
+    "mobile": "Telefón",
+    "sliderLabel": "Porovnanie pred a po: posúvajte úchytku",
+    "sliderHelp": "Potiahnite úchytku alebo použite šípky na klávesnici.",
+    "pinsTitle": "Prečo je to takto navrhnuté",
+    "pinsHelp": "Ťuknite na čísla v dizajne „Po“ a prečítajte si dizajnové rozhodnutie.",
+    "pinLabel": "Dizajnové rozhodnutie {n}: {title}",
+    "auditTitle": "Meranie naživo",
+    "auditHelp": "Hodnoty načítané z kódu oboch mockupov priamo vo vašom prehliadači. Referencie: WCAG 2.2 a pokyny spoločnosti Apple (dotykový cieľ).",
+    "metric": "Metrika",
+    "threshold": "Referencia",
+    "pass": "Vyhovuje",
+    "fail": "Nevyhovuje",
+    "mContrast": "Najnižší kontrast textu",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Najmenší dotykový cieľ",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Najmenší text",
+    "mFontRef": "odporúčané ≥ 14 px",
+    "mCta": "Konkurujúce hlavné akcie v prvej obrazovke",
+    "mCtaRef": "1 (jediná hlavná akcia)",
+    "mFields": "Polia na vyplnenie",
+    "mFieldsRef": "Len nevyhnutné (≤ 4)",
+    "mCols": "Stĺpce údajov v tabuľke",
+    "mColsRef": "Len podstatné (≤ 4)",
+    "testTitle": "Vyskúšajte si to sami: test klikania",
+    "testIntro": "Máte jednu úlohu na dvoch verziách (v náhodnom poradí). Meriame, ako dlho vám trvá a koľkokrát kliknete zle. Test zostáva na vašom zariadení: nič sa nikam neodosiela.",
+    "testTask": "Vaša úloha",
+    "testStart": "Spustiť test",
+    "testAgain": "Zopakovať test",
+    "testStep": "Verzia {n} z 2: kliknite na správne tlačidlo čo najrýchlejšie.",
+    "testGo": "Štart",
+    "testRunning": "Čas beží. Kliknite na správne tlačidlo.",
+    "testResultsTitle": "Váš výsledok",
+    "testTime": "Čas",
+    "testMisses": "Chybné kliknutia",
+    "seconds": "{s} s",
+    "testVerdictFaster": "S dizajnom CORE829 ste boli rýchlejší/rýchlejšia ({a} s oproti {b} s) pri rovnakom alebo nižšom počte chýb.",
+    "testVerdictSlower": "Tentoraz dopadli časy inak ({a} s oproti {b} s): jediný test nie je štatistika a úlohu ste už poznali. Zopakujte ho alebo si pozrite merania vyššie.",
+    "testCaveat": "Jediný test nie je štatistika: na vašom webe meriame so skutočnými ľuďmi na skutočných zariadeniach.",
+    "textAlt": "Popis slovami",
+    "ctaTitle": "Chcete toto porovnanie na vlastnom webe?",
+    "ctaDesc": "Analyzujeme vašu najdôležitejšiu stránku a pomocou meraní a porovnania pred/po vám ukážeme, čo by sa zmenilo.",
+    "ctaButton": "Vyžiadať analýzu",
+    "embedOpen": "Otvoriť všetky ukážky",
+    "cases": {
+      "home": {
+        "title": "Domovská stránka firmy poskytujúcej služby",
+        "summary": "Rovnaký obsah, dva dizajny: vľavo „tradičná“ domovská stránka s najčastejšími chybami, vpravo tá istá stránka po prepracovaní.",
+        "goal": "Vyžiadať ponuku",
+        "task": "Nájdite tlačidlo na vyžiadanie ponuky a kliknite naň.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Krátke menu",
+            "d": "Štyri položky namiesto ôsmich: menej možností, rýchlejšie rozhodovanie. Vyžiadanie ponuky je vždy poruke."
+          },
+          {
+            "id": "headline",
+            "t": "Nadpis o zákazníkovi",
+            "d": "Hovorí, čo čitateľ získa a ako rýchlo, nie koľko rokov firma existuje. Veľmi vysoký kontrast, veľké písmo."
+          },
+          {
+            "id": "cta",
+            "t": "Jedna hlavná akcia",
+            "d": "Jedno plné, veľké tlačidlo; alternatívou je textový odkaz. Keď sú na výber dve možnosti, tá správna je zrejmá."
+          },
+          {
+            "id": "proof",
+            "t": "Dôkazy, nie slogany",
+            "d": "Tri konkrétne, overiteľné sľuby namiesto všeobecných fráz. Každý blok má dostatočne veľkú dotykovú plochu."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Domov",
+              "O nás",
+              "História",
+              "Služby",
+              "Odvetvia",
+              "Klienti",
+              "Novinky",
+              "Kontakty"
+            ],
+            "headline": "Slúžime firmám od roku 1998",
+            "sub": "Komplexné riešenia pre každú obchodnú potrebu, profesionálne a so zanietením",
+            "ctas": [
+              "Zavolajte nám",
+              "Stiahnuť katalóg",
+              "Odoberať newsletter",
+              "Vyžiadať ponuku",
+              "Členská zóna"
+            ],
+            "news": "Najnovšie správy",
+            "items": [
+              "Nové prevádzkové centrum!",
+              "Sme na veľtrhu 2026",
+              "Sviatočné pozdravy"
+            ],
+            "follow": "Sledujte nás na",
+            "slide": "Snímka 1 z 5"
+          },
+          "after": {
+            "menu": [
+              "Služby",
+              "Referencie",
+              "Metóda",
+              "Kontakt"
+            ],
+            "navCta": "Získať ponuku",
+            "kicker": "Digitálne služby pre firmy",
+            "headline": "Jasná ponuka, bez zbytočných okolkov",
+            "sub": "Navrhujeme a prevádzkujeme digitálne služby vašej firmy. Povedzte nám, čo potrebujete, a odpovieme vám písomne.",
+            "cta": "Vyžiadať ponuku",
+            "secondary": "Pozrieť, ako pracujeme",
+            "proof": [
+              {
+                "t": "Písomná ponuka",
+                "d": "Jasné položky, termíny a náklady ešte pred začiatkom."
+              },
+              {
+                "t": "Jeden kontakt",
+                "d": "Osoba, ktorá pozná váš projekt."
+              },
+              {
+                "t": "Žiadne skryté poplatky",
+                "d": "Čo čítate, to platíte."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Rezervácia konzultácie",
+        "summary": "Rezervačný formulár je miesto, kde sa stráca najviac dopytov. Vľavo tradičný, vpravo ten istý po prepracovaní.",
+        "goal": "Potvrdiť rezerváciu",
+        "task": "Vyplňte rezerváciu a kliknutím na posledné tlačidlo ju potvrďte.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Vždy viditeľné popisky",
+            "d": "Názov poľa zostáva nad poľom aj počas písania. V tradičnom formulári zmizne, hneď ako začnete písať (bol to sivý zástupný text)."
+          },
+          {
+            "id": "chips",
+            "t": "Výber jedným ťuknutím",
+            "d": "Dátum a čas sú veľké tlačidlá namiesto rozbaľovacích zoznamov, ktoré treba otvárať a rolovať. Na telefóne sa to ovláda palcom."
+          },
+          {
+            "id": "button",
+            "t": "Tlačidlo, ktoré vidno",
+            "d": "Vysoké aspoň 48 px, s textom, ktorý hovorí, čo sa stane („Potvrdiť rezerváciu“), namiesto „Odoslať“."
+          },
+          {
+            "id": "reassure",
+            "t": "Čo sa stane potom",
+            "d": "Jeden riadok, ktorý odstráni neistotu: potvrdenie príde okamžite a dá sa zmeniť alebo zrušiť."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "ŽIADOSŤ O TERMÍN",
+            "intro": "Vyplňte prosím všetky polia starostlivo. Polia označené * sú povinné zo zákona.",
+            "fields": [
+              "Meno *",
+              "Priezvisko *",
+              "Adresa *",
+              "PSČ *",
+              "Mesto *",
+              "Kraj *",
+              "Telefón *",
+              "E-mail *",
+              "Potvrdenie e-mailu *",
+              "Firma",
+              "IČ DPH",
+              "Poznámky"
+            ],
+            "privacy": "Vyhlasujem, že som si prečítal/a informácie podľa nariadenia EÚ 2016/679",
+            "submit": "Odoslať",
+            "legal": "Údaje budú spracované v súlade s platnými predpismi."
+          },
+          "after": {
+            "title": "Rezervovať konzultáciu",
+            "steps": [
+              "Výber",
+              "Vaše údaje",
+              "Potvrdenie"
+            ],
+            "dayLabel": "Deň",
+            "days": [
+              "Po 8",
+              "Ut 9",
+              "St 10",
+              "Št 11"
+            ],
+            "timeLabel": "Čas",
+            "times": [
+              "9:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Meno",
+            "emailLabel": "E-mail",
+            "consent": "Súhlasím, aby ma v súvislosti s touto žiadosťou kontaktovali",
+            "submit": "Potvrdiť rezerváciu",
+            "reassure": "Potvrdzujúci e-mail dostanete okamžite, s odkazom na zmenu alebo zrušenie."
+          }
+        }
+      },
+      "dash": {
+        "title": "Klientska zóna: sledovanie vašich projektov",
+        "summary": "Dashboard slúži na to, aby za pár sekúnd odpovedal na otázku „kde sme?“. Vľavo tradičná tabuľka, vpravo tie isté informácie po prepracovaní.",
+        "goal": "Schváliť dodávku",
+        "task": "Nájdite projekt čakajúci na schválenie a kliknutím na tlačidlo ho schváľte.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Najprv odpoveď",
+            "d": "Tri čísla navrchu hneď odpovedajú na otázku „kde sme?“. Podrobnosti zostávajú k dispozícii nižšie, neprekrývajú odpoveď."
+          },
+          {
+            "id": "status",
+            "t": "Čitateľné stavy",
+            "d": "Štítok s textom a farbou (nikdy len farbou) namiesto kódov a buniek, ktoré treba lúštiť."
+          },
+          {
+            "id": "action",
+            "t": "Akcia je tam, kde ju potrebujete",
+            "d": "„Schváliť dodávku“ sa zobrazí pri projekte, ktorý ju potrebuje, veľké a s jasným textom."
+          },
+          {
+            "id": "density",
+            "t": "Menej stĺpcov, viac miesta",
+            "d": "Deväť stĺpcov sa zmení na tri, na ktorých skutočne záleží; zvyšok sa otvorí na požiadanie. Text nikdy neklesne pod 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Zoznam projektov",
+            "tabs": [
+              "Všetky",
+              "Aktívne",
+              "Uzavreté",
+              "Archív"
+            ],
+            "cols": [
+              "ID",
+              "Klient",
+              "Ref.",
+              "Stav",
+              "Začiatok",
+              "Koniec",
+              "Hod.",
+              "Cena",
+              "Akc."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi s.r.o.",
+                "A-12",
+                "PRIEB.",
+                "03/11",
+                "20/12",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi a. s.",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & spol.",
+                "A-14",
+                "DODAN.",
+                "01/10",
+                "30/11",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi s.r.o.",
+                "C-02",
+                "PRIEB.",
+                "15/11",
+                "31/01",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli s.r.o.",
+                "A-15",
+                "POZAST.",
+                "20/10",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Dobrý deň, Marco",
+            "sub": "Tu je prehľad stavu vašich projektov.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktívne projekty"
+              },
+              {
+                "n": "1",
+                "l": "Čaká na vás"
+              },
+              {
+                "n": "15. dec.",
+                "l": "Najbližší termín"
+              }
+            ],
+            "listTitle": "Vaše projekty",
+            "items": [
+              {
+                "t": "Prezentačný web",
+                "s": "Prebieha",
+                "k": "progress"
+              },
+              {
+                "t": "Rezervačná aplikácia",
+                "s": "Na schválenie",
+                "k": "review"
+              },
+              {
+                "t": "Newsletterová kampaň",
+                "s": "Dodané",
+                "k": "done"
+              }
+            ],
+            "approve": "Schváliť dodávku",
+            "details": "Podrobnosti"
+          }
+        }
+      }
+    }
   }
 }

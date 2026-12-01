@@ -25,7 +25,10 @@
     "pricing": "Priser",
     "informazioni": "Informasjon",
     "clientArea": "Kundeområde",
-    "internalArea": "Reservert område"
+    "internalArea": "Reservert område",
+    "resources": "Ressurser",
+    "examples": "Designeksempler",
+    "newsletter": "Nyhetsbrev"
   },
   "hero": {
     "badge": "Nyhet: Skreddersydde servere med Intel- og NVIDIA-partnere",
@@ -992,5 +995,467 @@
         "d": "Tatt opp i vårt eget studio"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Nyhetsbrev",
+    "title": "Design, programvare og digital vekst. Av og til.",
+    "subtitle": "Artikler skrevet av CORE829-teamet om det som faktisk fungerer: design som konverterer, programvare som holder, og automatiseringer som sparer tid. Ingen spam, ingen fyll.",
+    "whatTitle": "Dette får du",
+    "points": [
+      {
+        "t": "Én idé om gangen",
+        "d": "Hver utgave tar utgangspunkt i et konkret problem og ender med noe du kan bruke med en gang."
+      },
+      {
+        "t": "Før og etter",
+        "d": "Designeksempler gjennomgått i detalj: hva som endres, hvorfor, og hvordan det måles."
+      },
+      {
+        "t": "Bak kulissene",
+        "d": "Metodene, verktøyene og de tekniske valgene vi jobber med, uten unødvendig sjargong."
+      }
+    ],
+    "frequency": "Frekvens: maks to e-poster i måneden. Meld deg av med ett klikk, når som helst.",
+    "formLabel": "Påmelding til nyhetsbrev",
+    "emailLabel": "Din e-post",
+    "emailPlaceholder": "navn@bedrift.no",
+    "consent": "Jeg samtykker til å motta nyhetsbrevet fra CORE829 SRL på e-post. Jeg har lest <privacy>personvernerklæringen</privacy>: Jeg kan når som helst trekke samtykket tilbake.",
+    "submit": "Meld meg på",
+    "submitting": "Sender…",
+    "successTitle": "Sjekk innboksen din",
+    "successDesc": "Vi har sendt en e-post til {email}. Klikk på knappen i den for å bekrefte påmeldingen: Frem til du bekrefter, sender vi deg ingenting.",
+    "errorInvalid": "Sjekk e-postadressen: Den ser ikke ut til å være gyldig.",
+    "errorRate": "For mange forsøk på rad. Prøv igjen om et minutt.",
+    "errorConfig": "Tjenesten er utilgjengelig akkurat nå. Skriv til oss på",
+    "errorGeneric": "Vi kunne ikke fullføre påmeldingen. Prøv igjen eller skriv til oss på",
+    "confirmTitle": "Bekreft påmeldingen din",
+    "confirmDesc": "Ett siste steg: Bekreft at du ønsker å motta CORE829-nyhetsbrevet.",
+    "confirmButton": "Bekreft påmelding",
+    "confirmDone": "Påmelding bekreftet",
+    "confirmDoneDesc": "Takk! Du får neste utgave. Her er de siste artiklene i mellomtiden.",
+    "unsubTitle": "Vil du melde deg av?",
+    "unsubDesc": "Du vil ikke lenger motta CORE829-nyhetsbrevet. Du kan melde deg på igjen når du vil.",
+    "unsubButton": "Meld meg av",
+    "unsubDone": "Du er avmeldt",
+    "unsubDoneDesc": "Du mottar ikke lenger nyhetsbrevet. Vi er leide for å miste deg: Hvis du vil fortelle oss hvorfor, er du velkommen til å skrive til oss.",
+    "invalidTitle": "Lenken er ugyldig eller utløpt",
+    "invalidDesc": "Lenken er ikke lenger gyldig (bekreftelser gjelder i 7 dager). Du kan melde deg på igjen fra nyhetsbrevsiden.",
+    "tryAgain": "Tilbake til nyhetsbrevet",
+    "goBlog": "Les bloggen",
+    "footerTitle": "Nyhetsbrev",
+    "footerDesc": "Én e-post i måneden om design, programvare og vekst.",
+    "postCtaTitle": "Var dette nyttig?",
+    "postCtaDesc": "Få nye artikler rett i innboksen."
+  },
+  "blog": {
+    "kicker": "Blogg",
+    "title": "Ideer som fungerer, godt forklart.",
+    "subtitle": "Design, programvare og digital vekst: praktiske artikler skrevet av CORE829-teamet, med eksempler du kan prøve selv.",
+    "searchLabel": "Søk i artiklene",
+    "searchPlaceholder": "Søk etter et tema…",
+    "tagsLabel": "Filtrer etter tema",
+    "allTags": "Alle",
+    "results": "{count, plural, =0 {Ingen artikler} one {# artikkel} other {# artikler}}",
+    "noResults": "Ingen artikler samsvarer med søket ditt. Prøv et annet søkeord, eller velg «Alle».",
+    "clear": "Fjern filtre",
+    "readMinutes": "{min} min. lesetid",
+    "by": "av {author}",
+    "published": "Publisert {date}",
+    "updated": "Oppdatert {date}",
+    "featured": "Fremhevet",
+    "readArticle": "Les artikkelen",
+    "toc": "I denne artikkelen",
+    "share": "Del",
+    "copyLink": "Kopier lenke",
+    "copied": "Lenke kopiert",
+    "shareLinkedin": "Del på LinkedIn",
+    "shareEmail": "Send på e-post",
+    "shareNative": "Del…",
+    "anchorCopy": "Kopier lenken til denne delen",
+    "related": "Les videre",
+    "backToBlog": "Alle artikler",
+    "englishNote": "Disse artiklene er skrevet på engelsk.",
+    "rss": "RSS-feed",
+    "breadcrumb": "Brødsmulesti",
+    "home": "Forside",
+    "ctaTitle": "Vil du ha en vurdering av din egen nettside?",
+    "ctaDesc": "Vi ser på den viktigste siden din sammen med deg og forteller hva vi ville endret først.",
+    "ctaButton": "La oss snakke sammen",
+    "examplesTitle": "Se eksemplene på før og etter",
+    "examplesButton": "Åpne eksemplene"
+  },
+  "examples": {
+    "kicker": "Designeksempler",
+    "title": "Før og etter: se forskjellen, mål den, prøv den.",
+    "subtitle": "Tre interaktive eksempler sammenligner en «tradisjonell» nettside med det samme innholdet, designet på vår måte. Ingen oppdiktede tall: Målingene gjøres live i nettleseren din.",
+    "disclaimer": "Eksemplene er mockuper vi har bygget for å illustrere de vanligste feilene: De er ikke ekte bedrifters nettsteder og representerer ingen konkurrent.",
+    "caseOf": "Eksempel {n} av {total}",
+    "before": "Før",
+    "after": "Etter",
+    "traditional": "Tradisjonell nettside",
+    "core829": "CORE829-design",
+    "modeLabel": "Sammenligningsvisning",
+    "modeSlider": "Glidebryter",
+    "modeSide": "Side ved side",
+    "deviceLabel": "Enhet",
+    "desktop": "Datamaskin",
+    "mobile": "Mobil",
+    "sliderLabel": "Sammenligning av før og etter: flytt håndtaket",
+    "sliderHelp": "Dra i håndtaket, eller bruk piltastene på tastaturet.",
+    "pinsTitle": "Hvorfor det er bygget slik",
+    "pinsHelp": "Trykk på tallene i «Etter»-designet for å lese designvalget.",
+    "pinLabel": "Designvalg {n}: {title}",
+    "auditTitle": "Målt live",
+    "auditHelp": "Verdier lest fra koden i de to mockupene, direkte i nettleseren din. Referanser: WCAG 2.2 og Apples retningslinjer (berøringsmål).",
+    "metric": "Måling",
+    "threshold": "Referanse",
+    "pass": "Oppfyller",
+    "fail": "Oppfyller ikke",
+    "mContrast": "Laveste tekstkontrast",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Minste berøringsmål",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Minste tekst",
+    "mFontRef": "≥ 14 px anbefalt",
+    "mCta": "Konkurrerende hovedhandlinger uten å rulle",
+    "mCtaRef": "1 (én enkelt hovedhandling)",
+    "mFields": "Felter å fylle ut",
+    "mFieldsRef": "Kun det nødvendige (≤ 4)",
+    "mCols": "Datakolonner i tabellen",
+    "mColsRef": "Kun de viktigste (≤ 4)",
+    "testTitle": "Prøv selv: en klikktest",
+    "testIntro": "Du skal løse én oppgave på to versjoner (i tilfeldig rekkefølge). Vi måler hvor lang tid det tar og hvor mange feil klikk du gjør. Testen blir værende på enheten din: Ingenting sendes noe sted.",
+    "testTask": "Oppgaven din",
+    "testStart": "Start testen",
+    "testAgain": "Ta testen på nytt",
+    "testStep": "Versjon {n} av 2: Klikk på riktig knapp så raskt du kan.",
+    "testGo": "Kjør",
+    "testRunning": "Klokken går. Klikk på riktig knapp.",
+    "testResultsTitle": "Resultatet ditt",
+    "testTime": "Tid",
+    "testMisses": "Feil klikk",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Med CORE829-designet var du raskere ({a} s mot {b} s) med like mange feil eller færre.",
+    "testVerdictSlower": "Denne gangen gikk tidene annerledes ({a} s mot {b} s): Én enkelt test er ikke statistikk, og du kjente allerede oppgaven. Ta testen på nytt, eller se målingene ovenfor.",
+    "testCaveat": "Én enkelt test er ikke statistikk: På nettstedet ditt måler vi med ekte mennesker på ekte enheter.",
+    "textAlt": "Beskrivelse i ord",
+    "ctaTitle": "Vil du ha denne sammenligningen på ditt eget nettsted?",
+    "ctaDesc": "Vi analyserer den viktigste siden din og viser deg med målinger og en før/etter hva som ville endret seg.",
+    "ctaButton": "Bestill en analyse",
+    "embedOpen": "Åpne alle eksempler",
+    "cases": {
+      "home": {
+        "title": "Forsiden til en tjenestebedrift",
+        "summary": "Samme innhold, to design: Til venstre en «tradisjonell» forside med de vanligste feilene, til høyre den samme siden redesignet.",
+        "goal": "Be om et tilbud",
+        "task": "Finn og klikk på knappen for å be om et tilbud.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "En kort meny",
+            "d": "Fire punkter i stedet for åtte: færre valg, raskere beslutninger. Tilbudsforespørselen er alltid innen rekkevidde."
+          },
+          {
+            "id": "headline",
+            "t": "En overskrift om kunden",
+            "d": "Den forteller hva leseren får og hvor raskt, ikke hvor mange år bedriften har eksistert. Svært høy kontrast, stor skrift."
+          },
+          {
+            "id": "cta",
+            "t": "Én hovedhandling",
+            "d": "Én solid, stor knapp; alternativet er en tekstlenke. Når det er to valg, er det riktige tydelig."
+          },
+          {
+            "id": "proof",
+            "t": "Bevis, ikke slagord",
+            "d": "Tre konkrete, etterprøvbare løfter i stedet for generiske fraser. Hver blokk har et romslig trykkområde."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tlf. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Forside",
+              "Om oss",
+              "Historie",
+              "Tjenester",
+              "Bransjer",
+              "Kunder",
+              "Nyheter",
+              "Kontakt"
+            ],
+            "headline": "Vi har betjent bedrifter siden 1998",
+            "sub": "Integrerte løsninger for alle bedriftens behov, med profesjonalitet og lidenskap",
+            "ctas": [
+              "Ring oss",
+              "Last ned katalogen",
+              "Meld deg på nyhetsbrevet",
+              "Be om et tilbud",
+              "Medlemsområde"
+            ],
+            "news": "Siste nytt",
+            "items": [
+              "Nytt driftssenter!",
+              "Vi er på messen 2026",
+              "God jul og godt nyttår"
+            ],
+            "follow": "Følg oss på",
+            "slide": "Lysbilde 1 av 5"
+          },
+          "after": {
+            "menu": [
+              "Tjenester",
+              "Caser",
+              "Metode",
+              "Kontakt"
+            ],
+            "navCta": "Få et tilbud",
+            "kicker": "Digitale tjenester for bedrifter",
+            "headline": "Et tydelig tilbud, uten omsvøp",
+            "sub": "Vi designer og driver bedriftens digitale tjenester. Fortell oss hva du trenger, så svarer vi skriftlig.",
+            "cta": "Be om et tilbud",
+            "secondary": "Se hvordan vi jobber",
+            "proof": [
+              {
+                "t": "Skriftlig tilbud",
+                "d": "Tydelige poster, tidsplan og priser før vi starter."
+              },
+              {
+                "t": "Én kontaktperson",
+                "d": "En person som kjenner prosjektet ditt."
+              },
+              {
+                "t": "Ingen skjulte kostnader",
+                "d": "Det du leser, er det du betaler."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Bestilling av en konsultasjon",
+        "summary": "Et bestillingsskjema er der de fleste henvendelser går tapt. Til venstre et tradisjonelt, til høyre det samme redesignet.",
+        "goal": "Bekreft bestillingen",
+        "task": "Fyll ut bestillingen, og klikk på den siste knappen for å bekrefte den.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Alltid synlige etiketter",
+            "d": "Feltnavnet blir stående over feltet, også mens du skriver. I det tradisjonelle skjemaet forsvinner det så snart du begynner (det var en grå plassholdertekst)."
+          },
+          {
+            "id": "chips",
+            "t": "Velg med ett trykk",
+            "d": "Dato og tidspunkt er store knapper i stedet for nedtrekkslister som må åpnes og rulles. På mobil fungerer det med tommelen."
+          },
+          {
+            "id": "button",
+            "t": "En knapp du kan se",
+            "d": "Minst 48 px høy, med tekst som sier hva som skjer («Bekreft bestilling») i stedet for «Send»."
+          },
+          {
+            "id": "reassure",
+            "t": "Hva som skjer videre",
+            "d": "Én linje som fjerner usikkerheten: Du får en bekreftelse med en gang, og den kan endres eller avbestilles."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "FORESPØRSEL OM AVTALE",
+            "intro": "Fyll ut alle felter nøye. Felter merket med * er obligatoriske ifølge loven.",
+            "fields": [
+              "Fornavn *",
+              "Etternavn *",
+              "Adresse *",
+              "Postnr. *",
+              "Sted *",
+              "Fylke *",
+              "Telefon *",
+              "E-post *",
+              "Bekreft e-post *",
+              "Bedrift",
+              "Org.nr.",
+              "Merknader"
+            ],
+            "privacy": "Jeg erklærer at jeg har lest informasjonen iht. EU-forordning 2016/679",
+            "submit": "Send",
+            "legal": "Data behandles i samsvar med gjeldende regelverk."
+          },
+          "after": {
+            "title": "Bestill en konsultasjon",
+            "steps": [
+              "Velg",
+              "Dine opplysninger",
+              "Bekreft"
+            ],
+            "dayLabel": "Dag",
+            "days": [
+              "Man 8",
+              "Tir 9",
+              "Ons 10",
+              "Tor 11"
+            ],
+            "timeLabel": "Tidspunkt",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Navn",
+            "emailLabel": "E-post",
+            "consent": "Jeg samtykker til å bli kontaktet om denne henvendelsen",
+            "submit": "Bekreft bestilling",
+            "reassure": "Du får en bekreftelse på e-post med en gang, med en lenke for å endre eller avbestille."
+          }
+        }
+      },
+      "dash": {
+        "title": "Kundeområde: følg prosjektene dine",
+        "summary": "Et dashbord finnes for å svare på «hvor er vi?» på få sekunder. Til venstre en tradisjonell tabell, til høyre den samme informasjonen redesignet.",
+        "goal": "Godkjenn leveransen",
+        "task": "Finn prosjektet som venter på godkjenning, og klikk på knappen for å godkjenne det.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Svaret først",
+            "d": "Tre tall øverst svarer med en gang på «hvor er vi?». Detaljene er fortsatt tilgjengelige under, i stedet for å erstatte svaret."
+          },
+          {
+            "id": "status",
+            "t": "Statuser som kan leses",
+            "d": "En etikett med tekst og farge (aldri bare farge) i stedet for koder og celler som må tolkes."
+          },
+          {
+            "id": "action",
+            "t": "Handlingen er der du trenger den",
+            "d": "«Godkjenn leveranse» står ved siden av prosjektet som trenger det, stor og med tydelig tekst."
+          },
+          {
+            "id": "density",
+            "t": "Færre kolonner, mer luft",
+            "d": "Ni kolonner blir til de tre som virkelig betyr noe; resten åpnes ved behov. Teksten kommer aldri under 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Prosjektliste",
+            "tabs": [
+              "Alle",
+              "Aktive",
+              "Avsluttede",
+              "Arkiv"
+            ],
+            "cols": [
+              "ID",
+              "Kunde",
+              "Ref.",
+              "Status",
+              "Start",
+              "Slutt",
+              "Timer",
+              "Kostnad",
+              "Hand."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi AS",
+                "A-12",
+                "PÅGÅR",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3 360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi AS",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1 440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "LEVER.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5 280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi AS",
+                "C-02",
+                "PÅGÅR",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli AS",
+                "A-15",
+                "PAUSE",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hei, Marco",
+            "sub": "Her er status for prosjektene dine.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktive prosjekter"
+              },
+              {
+                "n": "1",
+                "l": "Venter på deg"
+              },
+              {
+                "n": "15. des.",
+                "l": "Neste frist"
+              }
+            ],
+            "listTitle": "Prosjektene dine",
+            "items": [
+              {
+                "t": "Presentasjonsnettside",
+                "s": "Pågår",
+                "k": "progress"
+              },
+              {
+                "t": "Bestillingsapp",
+                "s": "Til godkjenning",
+                "k": "review"
+              },
+              {
+                "t": "Nyhetsbrevkampanje",
+                "s": "Levert",
+                "k": "done"
+              }
+            ],
+            "approve": "Godkjenn leveranse",
+            "details": "Detaljer"
+          }
+        }
+      }
+    }
   }
 }

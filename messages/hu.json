@@ -25,7 +25,10 @@
     "pricing": "Árak",
     "informazioni": "Információ",
     "clientArea": "Ügyfélfelület",
-    "internalArea": "Fenntartott terület"
+    "internalArea": "Fenntartott terület",
+    "resources": "Források",
+    "examples": "Dizájnpéldák",
+    "newsletter": "Hírlevél"
   },
   "hero": {
     "badge": "Újdonság: Egyedi szerverek Intel és NVIDIA partnerekkel",
@@ -992,5 +995,467 @@
         "d": "Saját stúdiónkban készítve"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Hírlevél",
+    "title": "Dizájn, szoftver és digitális növekedés. Időnként.",
+    "subtitle": "A CORE829 csapatának cikkei arról, ami valóban működik: konvertáló dizájn, tartós szoftver, időt spórolló automatizálás. Spam és töltelék nélkül.",
+    "whatTitle": "Mit kap tőlünk",
+    "points": [
+      {
+        "t": "Egyszerre egy ötlet",
+        "d": "Minden szám egy konkrét problémából indul ki, és olyasmivel zárul, amit azonnal alkalmazhat."
+      },
+      {
+        "t": "Előtte és utána",
+        "d": "Részletesen elemzett dizájnpéldák: mi változik, miért, és hogyan mérjük."
+      },
+      {
+        "t": "A színfalak mögött",
+        "d": "A módszer, az eszközök és a technikai döntések, amelyekkel dolgozunk, felesleges szakzsargon nélkül."
+      }
+    ],
+    "frequency": "Gyakoriság: havonta legfeljebb két e-mail. Bármikor, egyetlen kattintással leiratkozhat.",
+    "formLabel": "Feliratkozás a hírlevélre",
+    "emailLabel": "E-mail-címe",
+    "emailPlaceholder": "nev@cegnev.hu",
+    "consent": "Hozzájárulok, hogy a CORE829 SRL hírlevelét e-mailben megkapjam. Elolvastam az <privacy>adatvédelmi tájékoztatót</privacy>: a hozzájárulásomat bármikor visszavonhatom.",
+    "submit": "Feliratkozom",
+    "submitting": "Küldés…",
+    "successTitle": "Ellenőrizze a postafiókját",
+    "successDesc": "E-mailt küldtünk a(z) {email} címre. Kattintson benne a gombra a feliratkozás megerősítéséhez: amíg nem erősíti meg, nem írunk Önnek.",
+    "errorInvalid": "Kérjük, ellenőrizze az e-mail-címet: nem tűnik érvényesnek.",
+    "errorRate": "Túl sok próbálkozás egymás után. Próbálja újra egy perc múlva.",
+    "errorConfig": "A szolgáltatás jelenleg nem érhető el. Írjon nekünk ide:",
+    "errorGeneric": "A feliratkozást nem sikerült befejezni. Próbálja újra, vagy írjon nekünk ide:",
+    "confirmTitle": "Erősítse meg a feliratkozását",
+    "confirmDesc": "Még egy lépés: erősítse meg, hogy szeretné megkapni a CORE829 hírlevelét.",
+    "confirmButton": "Feliratkozás megerősítése",
+    "confirmDone": "Feliratkozás megerősítve",
+    "confirmDoneDesc": "Köszönjük! Megkapja a következő számot. Addig is itt vannak a legfrissebb cikkek.",
+    "unsubTitle": "Le szeretne iratkozni?",
+    "unsubDesc": "Nem fogja többé megkapni a CORE829 hírlevelét. Bármikor újra feliratkozhat.",
+    "unsubButton": "Leiratkozom",
+    "unsubDone": "Leiratkozott",
+    "unsubDoneDesc": "A hírlevelet többé nem kapja meg. Sajnáljuk, hogy elmegy: ha megírja az okát, hálásak vagyunk érte.",
+    "invalidTitle": "Érvénytelen vagy lejárt hivatkozás",
+    "invalidDesc": "A hivatkozás már nem érvényes (a megerősítések 7 napig élnek). Újra feliratkozhat a hírlevél oldalán.",
+    "tryAgain": "Vissza a hírlevélhez",
+    "goBlog": "Blog olvasása",
+    "footerTitle": "Hírlevél",
+    "footerDesc": "Havonta egy e-mail a dizájnról, a szoftverről és a növekedésről.",
+    "postCtaTitle": "Hasznosnak találta?",
+    "postCtaDesc": "Az új cikkeket közvetlenül a postaládájába küldjük."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Ami működik, jól elmagyarázva.",
+    "subtitle": "Dizájn, szoftver és digitális növekedés: a CORE829 csapatának gyakorlati cikkei, kipróbálható példákkal.",
+    "searchLabel": "Keresés a cikkekben",
+    "searchPlaceholder": "Keressen egy témát…",
+    "tagsLabel": "Szűrés téma szerint",
+    "allTags": "Mind",
+    "results": "{count, plural, =0 {Nincs cikk} one {# cikk} other {# cikk}}",
+    "noResults": "Egyetlen cikk sem felel meg a keresésnek. Próbáljon másik kifejezést, vagy válassza a „Mind” lehetőséget.",
+    "clear": "Szűrők törlése",
+    "readMinutes": "{min} perc olvasás",
+    "by": "Szerző: {author}",
+    "published": "Megjelent: {date}",
+    "updated": "Frissítve: {date}",
+    "featured": "Kiemelt",
+    "readArticle": "Cikk elolvasása",
+    "toc": "Ebben a cikkben",
+    "share": "Megosztás",
+    "copyLink": "Hivatkozás másolása",
+    "copied": "Hivatkozás másolva",
+    "shareLinkedin": "Megosztás LinkedIn-en",
+    "shareEmail": "Küldés e-mailben",
+    "shareNative": "Megosztás…",
+    "anchorCopy": "A szakasz hivatkozásának másolása",
+    "related": "Olvasson tovább",
+    "backToBlog": "Minden cikk",
+    "englishNote": "Ezek a cikkek angol nyelven íródtak.",
+    "rss": "RSS-hírcsatorna",
+    "breadcrumb": "Navigációs útvonal",
+    "home": "Főoldal",
+    "ctaTitle": "Kíváncsi a véleményünkre a saját weboldaláról?",
+    "ctaDesc": "Közösen megnézzük a legfontosabb oldalát, és megmondjuk, mit változtatnánk meg először.",
+    "ctaButton": "Beszéljünk",
+    "examplesTitle": "Nézze meg az előtte/utána példákat",
+    "examplesButton": "Példák megnyitása"
+  },
+  "examples": {
+    "kicker": "Dizájnpéldák",
+    "title": "Előtte és utána: lássa a különbséget, mérje meg, próbálja ki.",
+    "subtitle": "Három interaktív példa hasonlít össze egy „hagyományos” weboldalt ugyanazzal a tartalommal, úgy megtervezve, ahogy mi tervezünk. Kitalált számok nélkül: a méréseket élőben, az Ön böngészőjében végezzük.",
+    "disclaimer": "A példák a leggyakoribb hibák szemléltetésére készített mockupok: nem valódi cégek oldalai, és nem jelenítenek meg egyetlen versenytársat sem.",
+    "caseOf": "{n}. példa / {total}",
+    "before": "Előtte",
+    "after": "Utána",
+    "traditional": "Hagyományos oldal",
+    "core829": "CORE829 dizájn",
+    "modeLabel": "Összehasonlítási mód",
+    "modeSlider": "Csúszka",
+    "modeSide": "Egymás mellett",
+    "deviceLabel": "Eszköz",
+    "desktop": "Asztali gép",
+    "mobile": "Telefon",
+    "sliderLabel": "Előtte/utána összehasonlítás: mozgassa a fogantyút",
+    "sliderHelp": "Húzza a fogantyút, vagy használja a billentyűzet nyílbillentyűit.",
+    "pinsTitle": "Miért így készült",
+    "pinsHelp": "Koppintson a számokra az „Utána” dizájnon, hogy elolvassa a tervezési döntést.",
+    "pinLabel": "{n}. tervezési döntés: {title}",
+    "auditTitle": "Élő mérés",
+    "auditHelp": "A két mockup kódjából, itt a böngészőjében kiolvasott értékek. Hivatkozások: WCAG 2.2 és az Apple irányelvei (érintési célpont).",
+    "metric": "Mérőszám",
+    "threshold": "Referencia",
+    "pass": "Megfelel",
+    "fail": "Nem felel meg",
+    "mContrast": "Legalacsonyabb szövegkontraszt",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Legkisebb érintési célpont",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Legkisebb szöveg",
+    "mFontRef": "≥ 14 px ajánlott",
+    "mCta": "Versengő fő műveletek az első képernyőn",
+    "mCtaRef": "1 (egyetlen fő művelet)",
+    "mFields": "Kitöltendő mezők",
+    "mFieldsRef": "Csak ami szükséges (≤ 4)",
+    "mCols": "Adatoszlopok a táblázatban",
+    "mColsRef": "Csak a lényegesek (≤ 4)",
+    "testTitle": "Próbálja ki maga: kattintási teszt",
+    "testIntro": "Egy feladata van két verzión (véletlen sorrendben). Mérjük, mennyi ideig tart, és hányszor kattint rosszra. A teszt az Ön eszközén marad: semmi sem kerül elküldésre.",
+    "testTask": "Az Ön feladata",
+    "testStart": "Teszt indítása",
+    "testAgain": "Teszt újra",
+    "testStep": "{n}. verzió a 2-ből: kattintson a helyes gombra a lehető leggyorsabban.",
+    "testGo": "Rajt",
+    "testRunning": "Az idő fut. Kattintson a helyes gombra.",
+    "testResultsTitle": "Az Ön eredménye",
+    "testTime": "Idő",
+    "testMisses": "Téves kattintások",
+    "seconds": "{s} s",
+    "testVerdictFaster": "A CORE829 dizájnnal gyorsabb volt ({a} s a(z) {b} s helyett), azonos vagy kevesebb hibával.",
+    "testVerdictSlower": "Ezúttal az idők másképp alakultak ({a} s a(z) {b} s ellenében): egyetlen teszt nem statisztika, és a feladatot már ismerte. Ismételje meg, vagy nézze meg a fenti méréseket.",
+    "testCaveat": "Egyetlen teszt nem statisztika: az Ön oldalán valós emberekkel, valós eszközökön mérünk.",
+    "textAlt": "Szöveges leírás",
+    "ctaTitle": "Szeretné ezt az összehasonlítást a saját oldalán?",
+    "ctaDesc": "Elemezzük a legfontosabb oldalát, és méréssel, valamint előtte/utána összevetéssel megmutatjuk, mi változna.",
+    "ctaButton": "Elemzést kérek",
+    "embedOpen": "Összes példa megnyitása",
+    "cases": {
+      "home": {
+        "title": "Egy szolgáltató cég főoldala",
+        "summary": "Ugyanaz a tartalom, két dizájn: balra egy „hagyományos” főoldal a leggyakoribb hibákkal, jobbra ugyanez az oldal átdolgozva.",
+        "goal": "Ajánlatkérés",
+        "task": "Keresse meg és kattintson az ajánlatkérés gombra.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Rövid menü",
+            "d": "Nyolc helyett négy elem: kevesebb választás, gyorsabb döntés. Az ajánlatkérés mindig kéznél van."
+          },
+          {
+            "id": "headline",
+            "t": "Az ügyfélről szóló főcím",
+            "d": "Azt mondja el, mit kap az olvasó és milyen gyorsan, nem azt, hogy a cég hány éve létezik. Nagyon magas kontraszt, nagy méret."
+          },
+          {
+            "id": "cta",
+            "t": "Egyetlen fő művelet",
+            "d": "Egy tömör, nagy gomb; az alternatíva egy szöveges hivatkozás. Ha két lehetőség van, a helyes egyértelmű."
+          },
+          {
+            "id": "proof",
+            "t": "Bizonyítékok, nem szlogenek",
+            "d": "Három konkrét, ellenőrizhető ígéret általános frázisok helyett. Minden blokknak bőséges érintési felülete van."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Főoldal",
+              "Rólunk",
+              "Történetünk",
+              "Szolgáltatások",
+              "Ágazatok",
+              "Ügyfelek",
+              "Hírek",
+              "Kapcsolat"
+            ],
+            "headline": "1998 óta a vállalkozások szolgálatában",
+            "sub": "Integrált megoldások minden üzleti igényre, szakértelemmel és szenvedéllyel",
+            "ctas": [
+              "Hívjon minket",
+              "Katalógus letöltése",
+              "Feliratkozás a hírlevélre",
+              "Ajánlatkérés",
+              "Tagi terület"
+            ],
+            "news": "Legfrissebb hírek",
+            "items": [
+              "Új működési központ!",
+              "Ott vagyunk a 2026-os szakkiállításon",
+              "Ünnepi üdvözlet"
+            ],
+            "follow": "Kövessen minket:",
+            "slide": "1. dia az 5-ből"
+          },
+          "after": {
+            "menu": [
+              "Szolgáltatások",
+              "Referenciák",
+              "Módszer",
+              "Kapcsolat"
+            ],
+            "navCta": "Ajánlatot kérek",
+            "kicker": "Digitális szolgáltatások vállalkozásoknak",
+            "headline": "Világos ajánlat, kertelés nélkül",
+            "sub": "Megtervezzük és működtetjük cége digitális szolgáltatásait. Mondja el, mire van szüksége, és írásban válaszolunk.",
+            "cta": "Ajánlatkérés",
+            "secondary": "Így dolgozunk",
+            "proof": [
+              {
+                "t": "Írásos ajánlat",
+                "d": "Világos tételek, határidők és költségek az indulás előtt."
+              },
+              {
+                "t": "Egy kapcsolattartó",
+                "d": "Valaki, aki ismeri az Ön projektjét."
+              },
+              {
+                "t": "Rejtett költségek nélkül",
+                "d": "Amit olvas, azt fizeti."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Konzultáció foglalása",
+        "summary": "A foglalási űrlapon vész el a legtöbb megkeresés. Balra egy hagyományos, jobbra ugyanez átdolgozva.",
+        "goal": "Foglalás megerősítése",
+        "task": "Töltse ki a foglalást, és az utolsó gombra kattintva erősítse meg.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Mindig látható címkék",
+            "d": "A mező neve gépelés közben is a mező felett marad. A hagyományos űrlapon eltűnik, amint elkezd gépelni (szürke helyőrző szöveg volt)."
+          },
+          {
+            "id": "chips",
+            "t": "Választás egyetlen koppintással",
+            "d": "A dátum és az időpont nagy gombok a legördülő listák helyett, amelyeket nyitni és görgetni kell. Telefonon hüvelykujjal is használható."
+          },
+          {
+            "id": "button",
+            "t": "Egy gomb, amit látni",
+            "d": "Legalább 48 px magas, és a szövege megmondja, mi történik („Foglalás megerősítése”) a „Küldés” helyett."
+          },
+          {
+            "id": "reassure",
+            "t": "Mi történik ezután",
+            "d": "Egyetlen sor, amely eloszlatja a bizonytalanságot: a visszaigazolás azonnal megérkezik, és módosítható vagy lemondható."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "IDŐPONTKÉRÉS",
+            "intro": "Kérjük, gondosan töltse ki az összes mezőt. A *-gal jelölt mezők törvény szerint kötelezők.",
+            "fields": [
+              "Keresztnév *",
+              "Vezetéknév *",
+              "Cím *",
+              "Irányítószám *",
+              "Város *",
+              "Megye *",
+              "Telefon *",
+              "E-mail *",
+              "E-mail megerősítése *",
+              "Cég",
+              "Adószám",
+              "Megjegyzések"
+            ],
+            "privacy": "Kijelentem, hogy elolvastam a 2016/679 EU-rendelet szerinti tájékoztatót",
+            "submit": "Küldés",
+            "legal": "Az adatok kezelése a hatályos jogszabályoknak megfelelően történik."
+          },
+          "after": {
+            "title": "Konzultáció foglalása",
+            "steps": [
+              "Választás",
+              "Adatai",
+              "Megerősítés"
+            ],
+            "dayLabel": "Nap",
+            "days": [
+              "H 8",
+              "K 9",
+              "Sze 10",
+              "Cs 11"
+            ],
+            "timeLabel": "Időpont",
+            "times": [
+              "9:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Név",
+            "emailLabel": "E-mail",
+            "consent": "Hozzájárulok, hogy a kérésemmel kapcsolatban felvegyék velem a kapcsolatot",
+            "submit": "Foglalás megerősítése",
+            "reassure": "Azonnal visszaigazoló e-mailt kap, módosításra vagy lemondásra szolgáló hivatkozással."
+          }
+        }
+      },
+      "dash": {
+        "title": "Ügyfélfelület: projektjeinek követése",
+        "summary": "Az irányítópult azért van, hogy néhány másodperc alatt megválaszolja a „hol tartunk?” kérdést. Balra egy hagyományos táblázat, jobbra ugyanezek az információk átdolgozva.",
+        "goal": "Szállítás jóváhagyása",
+        "task": "Keresse meg a jóváhagyásra váró projektet, és a gombra kattintva hagyja jóvá.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Először a válasz",
+            "d": "Felül három szám azonnal megválaszolja a „hol tartunk?” kérdést. A részletek lejjebb elérhetők, nem helyettesítik a választ."
+          },
+          {
+            "id": "status",
+            "t": "Olvasható állapotok",
+            "d": "Szöveges és színes címke (soha nem csak szín) a megfejtendő kódok és cellák helyett."
+          },
+          {
+            "id": "action",
+            "t": "A művelet ott van, ahol szükség van rá",
+            "d": "A „Szállítás jóváhagyása” annál a projektnél jelenik meg, amelyiknek szüksége van rá, nagy méretben, egyértelmű szöveggel."
+          },
+          {
+            "id": "density",
+            "t": "Kevesebb oszlop, több hely",
+            "d": "Kilenc oszlopból az a három lesz, amelyik valóban számít; a többi igény szerint nyílik meg. A szöveg soha nem megy 14 px alá."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektlista",
+            "tabs": [
+              "Mind",
+              "Aktív",
+              "Lezárt",
+              "Archívum"
+            ],
+            "cols": [
+              "Azon.",
+              "Ügyfél",
+              "Hiv.",
+              "Állapot",
+              "Kezdés",
+              "Vége",
+              "Óra",
+              "Költség",
+              "Műv."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Kft.",
+                "A-12",
+                "FOLYT.",
+                "11/03",
+                "12/20",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Zrt.",
+                "B-07",
+                "FELÜLV.",
+                "11/10",
+                "12/15",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri és Társa",
+                "A-14",
+                "SZÁLL.",
+                "10/01",
+                "11/30",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Kft.",
+                "C-02",
+                "FOLYT.",
+                "11/15",
+                "01/31",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Kft.",
+                "A-15",
+                "SZÜNET",
+                "10/20",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Üdvözöljük, Marco",
+            "sub": "Itt tartanak most a projektjei.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktív projekt"
+              },
+              {
+                "n": "1",
+                "l": "Önre vár"
+              },
+              {
+                "n": "dec. 15.",
+                "l": "Következő határidő"
+              }
+            ],
+            "listTitle": "Projektjei",
+            "items": [
+              {
+                "t": "Bemutatkozó weboldal",
+                "s": "Folyamatban",
+                "k": "progress"
+              },
+              {
+                "t": "Foglalási alkalmazás",
+                "s": "Jóváhagyásra vár",
+                "k": "review"
+              },
+              {
+                "t": "Hírlevélkampány",
+                "s": "Leszállítva",
+                "k": "done"
+              }
+            ],
+            "approve": "Szállítás jóváhagyása",
+            "details": "Részletek"
+          }
+        }
+      }
+    }
   }
 }

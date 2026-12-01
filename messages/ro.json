@@ -1396,5 +1396,379 @@
     "ctaButton": "Să vorbim",
     "examplesTitle": "Vezi exemplele înainte/după",
     "examplesButton": "Deschide exemplele"
+  },
+  "examples": {
+    "kicker": "Exemple de design",
+    "title": "Înainte și după: vedeți diferența, măsurați-o, încercați-o.",
+    "subtitle": "Trei exemple interactive compară un site „tradițional” cu același conținut, proiectat așa cum proiectăm noi. Fără cifre inventate: măsurătorile sunt făcute direct, în browserul dumneavoastră.",
+    "disclaimer": "Exemplele sunt machete create de noi pentru a ilustra cele mai frecvente greșeli: nu sunt site-uri ale unor companii reale și nu reprezintă niciun concurent.",
+    "caseOf": "Exemplul {n} din {total}",
+    "before": "Înainte",
+    "after": "După",
+    "traditional": "Site tradițional",
+    "core829": "Design CORE829",
+    "modeLabel": "Mod de comparare",
+    "modeSlider": "Glisor",
+    "modeSide": "Alăturat",
+    "deviceLabel": "Dispozitiv",
+    "desktop": "Desktop",
+    "mobile": "Telefon",
+    "sliderLabel": "Comparație înainte și după: mutați mânerul",
+    "sliderHelp": "Trageți de mâner sau folosiți tastele săgeți.",
+    "pinsTitle": "De ce este construit așa",
+    "pinsHelp": "Atingeți numerele de pe designul „După” pentru a citi decizia de design.",
+    "pinLabel": "Decizia de design {n}: {title}",
+    "auditTitle": "Măsurat în direct",
+    "auditHelp": "Valori citite din codul celor două machete, chiar aici, în browserul dumneavoastră. Referințe: WCAG 2.2 și ghidurile Apple (zonă de atingere).",
+    "metric": "Indicator",
+    "threshold": "Referință",
+    "pass": "Îndeplinit",
+    "fail": "Neîndeplinit",
+    "mContrast": "Cel mai scăzut contrast al textului",
+    "mContrastRef": "≥ 4.5:1 (WCAG 1.4.3)",
+    "mTap": "Cea mai mică zonă de atingere",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Cel mai mic text",
+    "mFontRef": "≥ 14 px recomandat",
+    "mCta": "Acțiuni principale concurente în prima zonă vizibilă",
+    "mCtaRef": "1 (o singură acțiune principală)",
+    "mFields": "Câmpuri de completat",
+    "mFieldsRef": "Doar ce este necesar (≤ 4)",
+    "mCols": "Coloane de date în tabel",
+    "mColsRef": "Doar cele esențiale (≤ 4)",
+    "testTitle": "Încercați chiar dumneavoastră: un test de clic",
+    "testIntro": "Aveți de îndeplinit o sarcină pe două versiuni (în ordine aleatorie). Măsurăm cât durează și câte clicuri greșite faceți. Testul rămâne pe dispozitivul dumneavoastră: nu se trimite nimic nicăieri.",
+    "testTask": "Sarcina dumneavoastră",
+    "testStart": "Începeți testul",
+    "testAgain": "Reluați testul",
+    "testStep": "Versiunea {n} din 2: faceți clic pe butonul corect cât mai repede.",
+    "testGo": "Start",
+    "testRunning": "Cronometrul rulează. Faceți clic pe butonul corect.",
+    "testResultsTitle": "Rezultatul dumneavoastră",
+    "testTime": "Timp",
+    "testMisses": "Clicuri greșite",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Cu designul CORE829 ați fost mai rapid ({a} s față de {b} s), cu același număr de greșeli sau mai puține.",
+    "testVerdictSlower": "De data aceasta timpii au ieșit altfel ({a} s față de {b} s): un singur test nu este o statistică, iar sarcina vă era deja cunoscută. Reluați testul sau consultați măsurătorile de mai sus.",
+    "testCaveat": "Un singur test nu este o statistică: pe site-ul dumneavoastră măsurăm cu persoane reale, pe dispozitive reale.",
+    "textAlt": "Descriere în cuvinte",
+    "ctaTitle": "Doriți această comparație pe propriul site?",
+    "ctaDesc": "Analizăm cea mai importantă pagină a dumneavoastră și vă arătăm, cu măsurători și o comparație înainte/după, ce s-ar schimba.",
+    "ctaButton": "Solicitați o analiză",
+    "embedOpen": "Deschideți toate exemplele",
+    "cases": {
+      "home": {
+        "title": "Pagina de start a unei companii de servicii",
+        "summary": "Același conținut, două designuri: în stânga o pagină de start „tradițională”, cu cele mai frecvente defecte, în dreapta aceeași pagină reproiectată.",
+        "goal": "Solicitați o ofertă",
+        "task": "Găsiți și apăsați butonul pentru a solicita o ofertă.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Un meniu scurt",
+            "d": "Patru elemente în loc de opt: mai puține opțiuni, decizii mai rapide. Cererea de ofertă este mereu la îndemână."
+          },
+          {
+            "id": "headline",
+            "t": "Un titlu despre client",
+            "d": "Spune ce primește cititorul și cât de repede, nu câți ani are compania. Contrast foarte ridicat, dimensiune mare."
+          },
+          {
+            "id": "cta",
+            "t": "O singură acțiune principală",
+            "d": "Un singur buton plin, mare; alternativa este un link text. Când există două opțiuni, cea corectă este evidentă."
+          },
+          {
+            "id": "proof",
+            "t": "Dovezi, nu sloganuri",
+            "d": "Trei promisiuni concrete, verificabile, în loc de formulări generice. Fiecare bloc are o zonă de atingere generoasă."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Acasă",
+              "Despre noi",
+              "Istoric",
+              "Servicii",
+              "Sectoare",
+              "Clienți",
+              "Noutăți",
+              "Contact"
+            ],
+            "headline": "Alături de companii din 1998",
+            "sub": "Soluții integrate pentru orice nevoie a afacerii, cu profesionalism și pasiune",
+            "ctas": [
+              "Sunați-ne",
+              "Descărcați catalogul",
+              "Abonați-vă la newsletter",
+              "Solicitați o ofertă",
+              "Zona membrilor"
+            ],
+            "news": "Ultimele noutăți",
+            "items": [
+              "Noul centru operațional!",
+              "Participăm la Târgul 2026",
+              "Sărbători fericite"
+            ],
+            "follow": "Urmăriți-ne pe",
+            "slide": "Slide 1 din 5"
+          },
+          "after": {
+            "menu": [
+              "Servicii",
+              "Studii de caz",
+              "Metodă",
+              "Contact"
+            ],
+            "navCta": "Cerere ofertă",
+            "kicker": "Servicii digitale pentru companii",
+            "headline": "O ofertă clară, fără ocolișuri",
+            "sub": "Proiectăm și administrăm serviciile digitale ale companiei dumneavoastră. Spuneți-ne de ce aveți nevoie și vă răspundem în scris.",
+            "cta": "Solicitați o ofertă",
+            "secondary": "Vedeți cum lucrăm",
+            "proof": [
+              {
+                "t": "Ofertă în scris",
+                "d": "Elemente clare, termene și costuri înainte de start."
+              },
+              {
+                "t": "O singură persoană de contact",
+                "d": "O persoană care vă cunoaște proiectul."
+              },
+              {
+                "t": "Fără costuri ascunse",
+                "d": "Ce citiți este ce plătiți."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Rezervarea unei consultații",
+        "summary": "Formularul de rezervare este locul unde se pierd cele mai multe solicitări. În stânga unul tradițional, în dreapta același formular reproiectat.",
+        "goal": "Confirmați rezervarea",
+        "task": "Completați rezervarea și apăsați butonul final pentru a o confirma.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Etichete mereu vizibile",
+            "d": "Numele câmpului rămâne deasupra lui chiar și în timp ce scrieți. În formularul tradițional dispare imediat ce începeți (era un text orientativ gri)."
+          },
+          {
+            "id": "chips",
+            "t": "Alegeți dintr-o atingere",
+            "d": "Data și ora sunt butoane mari, nu liste derulante de deschis și parcurs. Pe telefon se folosește cu degetul mare."
+          },
+          {
+            "id": "button",
+            "t": "Un buton care se vede",
+            "d": "Înalt de cel puțin 48 px, cu un text care spune ce se întâmplă („Confirmă rezervarea”) în loc de „Trimite”."
+          },
+          {
+            "id": "reassure",
+            "t": "Ce urmează",
+            "d": "O singură linie care elimină incertitudinea: confirmarea sosește imediat și rezervarea poate fi modificată sau anulată."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "CERERE DE PROGRAMARE",
+            "intro": "Vă rugăm să completați cu atenție toate câmpurile. Câmpurile marcate cu * sunt obligatorii prin lege.",
+            "fields": [
+              "Prenume *",
+              "Nume *",
+              "Adresă *",
+              "Cod poștal *",
+              "Localitate *",
+              "Județ *",
+              "Telefon *",
+              "Email *",
+              "Confirmați emailul *",
+              "Companie",
+              "CUI",
+              "Observații"
+            ],
+            "privacy": "Declar că am citit informarea conform Reg. UE 2016/679",
+            "submit": "Trimite",
+            "legal": "Datele vor fi prelucrate conform legislației în vigoare."
+          },
+          "after": {
+            "title": "Rezervați o consultație",
+            "steps": [
+              "Alegeți",
+              "Datele dumneavoastră",
+              "Confirmați"
+            ],
+            "dayLabel": "Ziua",
+            "days": [
+              "Lun 8",
+              "Mar 9",
+              "Mie 10",
+              "Joi 11"
+            ],
+            "timeLabel": "Ora",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Nume",
+            "emailLabel": "Email",
+            "consent": "Sunt de acord să fiu contactat în legătură cu această solicitare",
+            "submit": "Confirmă rezervarea",
+            "reassure": "Veți primi imediat un email de confirmare, cu un link pentru modificare sau anulare."
+          }
+        }
+      },
+      "dash": {
+        "title": "Zona clientului: urmărirea proiectelor",
+        "summary": "Un panou de control există pentru a răspunde la „unde suntem?” în câteva secunde. În stânga un tabel tradițional, în dreapta aceleași informații reproiectate.",
+        "goal": "Aprobați livrarea",
+        "task": "Găsiți proiectul care așteaptă aprobarea și apăsați butonul pentru a-l aproba.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Mai întâi răspunsul",
+            "d": "Trei numere în partea de sus răspund imediat la „unde suntem?”. Detaliile rămân disponibile mai jos, în loc să înlocuiască răspunsul."
+          },
+          {
+            "id": "status",
+            "t": "Stări ușor de citit",
+            "d": "O etichetă cu text și culoare (niciodată doar culoare) în loc de coduri și celule de descifrat."
+          },
+          {
+            "id": "action",
+            "t": "Acțiunea este acolo unde este nevoie",
+            "d": "„Aprobă livrarea” apare lângă proiectul care o cere, mare și cu text explicit."
+          },
+          {
+            "id": "density",
+            "t": "Mai puține coloane, mai mult spațiu",
+            "d": "Nouă coloane devin cele trei care contează cu adevărat; restul se deschid la cerere. Textul nu coboară niciodată sub 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Lista proiectelor",
+            "tabs": [
+              "Toate",
+              "Active",
+              "Închise",
+              "Arhivă"
+            ],
+            "cols": [
+              "ID",
+              "Client",
+              "Ref.",
+              "Stare",
+              "Start",
+              "Final",
+              "Ore",
+              "Cost",
+              "Act."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "ÎN LUCRU",
+                "03/11",
+                "20/12",
+                "42",
+                "3.360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "1.440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "LIVR.",
+                "01/10",
+                "30/11",
+                "66",
+                "5.280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "ÎN LUCRU",
+                "15/11",
+                "31/01",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "PAUZĂ",
+                "20/10",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Bună, Marco",
+            "sub": "Iată unde se află proiectele dumneavoastră.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Proiecte active"
+              },
+              {
+                "n": "1",
+                "l": "Așteaptă răspunsul dumneavoastră"
+              },
+              {
+                "n": "15 dec.",
+                "l": "Următorul termen"
+              }
+            ],
+            "listTitle": "Proiectele dumneavoastră",
+            "items": [
+              {
+                "t": "Site de prezentare",
+                "s": "În lucru",
+                "k": "progress"
+              },
+              {
+                "t": "Aplicație de rezervări",
+                "s": "De aprobat",
+                "k": "review"
+              },
+              {
+                "t": "Campanie newsletter",
+                "s": "Livrat",
+                "k": "done"
+              }
+            ],
+            "approve": "Aprobă livrarea",
+            "details": "Detalii"
+          }
+        }
+      }
+    }
   }
 }

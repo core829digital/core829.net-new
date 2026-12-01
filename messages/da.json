@@ -25,7 +25,10 @@
     "pricing": "Priser",
     "informazioni": "Information",
     "clientArea": "Kundeområde",
-    "internalArea": "Beskyttet område"
+    "internalArea": "Beskyttet område",
+    "resources": "Ressourcer",
+    "examples": "Designeksempler",
+    "newsletter": "Nyhedsbrev"
   },
   "hero": {
     "badge": "Nyt: Tilpassede servere med Intel- og NVIDIA-partnere",
@@ -992,5 +995,467 @@
         "d": "Optaget i vores eget studie"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Nyhedsbrev",
+    "title": "Design, software og digital vækst. Af og til.",
+    "subtitle": "Artikler skrevet af CORE829-teamet om det, der rent faktisk virker: design, der konverterer, software, der holder, og automatiseringer, der sparer tid. Ingen spam, ingen fyld.",
+    "whatTitle": "Det får du",
+    "points": [
+      {
+        "t": "Én idé ad gangen",
+        "d": "Hvert nummer tager udgangspunkt i et konkret problem og slutter med noget, du kan bruge med det samme."
+      },
+      {
+        "t": "Før og efter",
+        "d": "Designeksempler gennemgået i detaljer: hvad der ændres, hvorfor, og hvordan det måles."
+      },
+      {
+        "t": "Bag kulisserne",
+        "d": "Den metode, de værktøjer og de tekniske valg, vi arbejder med, uden unødigt fagsprog."
+      }
+    ],
+    "frequency": "Hyppighed: højst to e-mails om måneden. Afmeld med ét klik, når som helst.",
+    "formLabel": "Tilmelding til nyhedsbrev",
+    "emailLabel": "Din e-mail",
+    "emailPlaceholder": "navn@virksomhed.dk",
+    "consent": "Jeg accepterer at modtage CORE829 SRL's nyhedsbrev på e-mail. Jeg har læst <privacy>privatlivspolitikken</privacy>: Jeg kan til enhver tid trække mit samtykke tilbage.",
+    "submit": "Tilmeld",
+    "submitting": "Sender…",
+    "successTitle": "Tjek din indbakke",
+    "successDesc": "Vi har sendt en e-mail til {email}. Klik på knappen i den for at bekræfte din tilmelding: Indtil du bekræfter, skriver vi ikke til dig.",
+    "errorInvalid": "Tjek e-mailadressen: Den ser ikke ud til at være gyldig.",
+    "errorRate": "For mange forsøg i træk. Prøv igen om et minut.",
+    "errorConfig": "Tjenesten er ikke tilgængelig lige nu. Skriv til os på",
+    "errorGeneric": "Vi kunne ikke gennemføre tilmeldingen. Prøv igen eller skriv til os på",
+    "confirmTitle": "Bekræft din tilmelding",
+    "confirmDesc": "Et sidste trin: Bekræft, at du ønsker at modtage CORE829-nyhedsbrevet.",
+    "confirmButton": "Bekræft tilmelding",
+    "confirmDone": "Tilmelding bekræftet",
+    "confirmDoneDesc": "Tak! Du får næste nummer. Her er i mellemtiden de seneste artikler.",
+    "unsubTitle": "Vil du afmelde dig?",
+    "unsubDesc": "Du modtager ikke længere CORE829-nyhedsbrevet. Du kan tilmelde dig igen, når du vil.",
+    "unsubButton": "Afmeld mig",
+    "unsubDone": "Du er afmeldt",
+    "unsubDoneDesc": "Du modtager ikke længere nyhedsbrevet. Vi er kede af at miste dig: Hvis du vil fortælle os hvorfor, er du velkommen til at skrive til os.",
+    "invalidTitle": "Linket er ugyldigt eller udløbet",
+    "invalidDesc": "Linket er ikke længere gyldigt (bekræftelser gælder i 7 dage). Du kan tilmelde dig igen fra nyhedsbrevssiden.",
+    "tryAgain": "Tilbage til nyhedsbrevet",
+    "goBlog": "Læs bloggen",
+    "footerTitle": "Nyhedsbrev",
+    "footerDesc": "Én e-mail om måneden om design, software og vækst.",
+    "postCtaTitle": "Var det nyttigt?",
+    "postCtaDesc": "Få nye artikler direkte i din indbakke."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Idéer, der virker, forklaret godt.",
+    "subtitle": "Design, software og digital vækst: praktiske artikler skrevet af CORE829-teamet, med eksempler, du kan prøve selv.",
+    "searchLabel": "Søg i artiklerne",
+    "searchPlaceholder": "Søg efter et emne…",
+    "tagsLabel": "Filtrer efter emne",
+    "allTags": "Alle",
+    "results": "{count, plural, =0 {Ingen artikler} one {# artikel} other {# artikler}}",
+    "noResults": "Ingen artikler matcher din søgning. Prøv et andet søgeord, eller vælg “Alle”.",
+    "clear": "Ryd filtre",
+    "readMinutes": "{min} min. læsetid",
+    "by": "af {author}",
+    "published": "Udgivet den {date}",
+    "updated": "Opdateret den {date}",
+    "featured": "Fremhævet",
+    "readArticle": "Læs artiklen",
+    "toc": "I denne artikel",
+    "share": "Del",
+    "copyLink": "Kopiér link",
+    "copied": "Link kopieret",
+    "shareLinkedin": "Del på LinkedIn",
+    "shareEmail": "Send på e-mail",
+    "shareNative": "Del…",
+    "anchorCopy": "Kopiér linket til dette afsnit",
+    "related": "Læs videre",
+    "backToBlog": "Alle artikler",
+    "englishNote": "Disse artikler er skrevet på engelsk.",
+    "rss": "RSS-feed",
+    "breadcrumb": "Brødkrumme",
+    "home": "Forside",
+    "ctaTitle": "Vil du have en vurdering af din egen hjemmeside?",
+    "ctaDesc": "Vi ser på din vigtigste side sammen med dig og fortæller, hvad vi ville ændre først.",
+    "ctaButton": "Lad os tale sammen",
+    "examplesTitle": "Se eksemplerne på før og efter",
+    "examplesButton": "Åbn eksemplerne"
+  },
+  "examples": {
+    "kicker": "Designeksempler",
+    "title": "Før og efter: se forskellen, mål den, prøv den.",
+    "subtitle": "Tre interaktive eksempler sammenligner en “traditionel” hjemmeside med det samme indhold, designet på vores måde. Ingen opdigtede tal: Målingerne foretages live i din browser.",
+    "disclaimer": "Eksemplerne er mockups, vi har bygget for at illustrere de hyppigste fejl: De er ikke rigtige virksomheders sites og repræsenterer ingen konkurrent.",
+    "caseOf": "Eksempel {n} af {total}",
+    "before": "Før",
+    "after": "Efter",
+    "traditional": "Traditionel hjemmeside",
+    "core829": "CORE829-design",
+    "modeLabel": "Sammenligningsvisning",
+    "modeSlider": "Skyder",
+    "modeSide": "Side om side",
+    "deviceLabel": "Enhed",
+    "desktop": "Computer",
+    "mobile": "Mobil",
+    "sliderLabel": "Sammenligning af før og efter: flyt håndtaget",
+    "sliderHelp": "Træk i håndtaget, eller brug piletasterne på tastaturet.",
+    "pinsTitle": "Hvorfor det er bygget sådan",
+    "pinsHelp": "Tryk på tallene i “Efter”-designet for at læse designvalget.",
+    "pinLabel": "Designvalg {n}: {title}",
+    "auditTitle": "Målt live",
+    "auditHelp": "Værdier læst fra koden i de to mockups, direkte i din browser. Referencer: WCAG 2.2 og Apples retningslinjer (touch-mål).",
+    "metric": "Måling",
+    "threshold": "Reference",
+    "pass": "Opfylder",
+    "fail": "Opfylder ikke",
+    "mContrast": "Laveste tekstkontrast",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Mindste touch-mål",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Mindste tekst",
+    "mFontRef": "≥ 14 px anbefalet",
+    "mCta": "Konkurrerende hovedhandlinger over skillelinjen",
+    "mCtaRef": "1 (én enkelt hovedhandling)",
+    "mFields": "Felter at udfylde",
+    "mFieldsRef": "Kun det nødvendige (≤ 4)",
+    "mCols": "Datakolonner i tabellen",
+    "mColsRef": "Kun de væsentlige (≤ 4)",
+    "testTitle": "Prøv selv: en klikketest",
+    "testIntro": "Du skal løse én opgave på to versioner (i tilfældig rækkefølge). Vi måler, hvor lang tid det tager, og hvor mange forkerte klik du laver. Testen bliver på din enhed: Intet sendes nogen steder hen.",
+    "testTask": "Din opgave",
+    "testStart": "Start testen",
+    "testAgain": "Tag testen igen",
+    "testStep": "Version {n} af 2: Klik på den rigtige knap så hurtigt, du kan.",
+    "testGo": "Kør",
+    "testRunning": "Uret kører. Klik på den rigtige knap.",
+    "testResultsTitle": "Dit resultat",
+    "testTime": "Tid",
+    "testMisses": "Forkerte klik",
+    "seconds": "{s} s",
+    "testVerdictFaster": "Med CORE829-designet var du hurtigere ({a} s mod {b} s) med det samme antal fejl eller færre.",
+    "testVerdictSlower": "Denne gang gik tiderne anderledes ({a} s mod {b} s): Én enkelt test er ikke statistik, og du kendte allerede opgaven. Tag testen igen, eller se målingerne ovenfor.",
+    "testCaveat": "Én enkelt test er ikke statistik: På dit site måler vi med rigtige mennesker på rigtige enheder.",
+    "textAlt": "Beskrivelse i ord",
+    "ctaTitle": "Vil du have denne sammenligning på dit eget site?",
+    "ctaDesc": "Vi analyserer din vigtigste side og viser dig med målinger og et før/efter, hvad der ville ændre sig.",
+    "ctaButton": "Bestil en analyse",
+    "embedOpen": "Åbn alle eksempler",
+    "cases": {
+      "home": {
+        "title": "Forsiden hos en servicevirksomhed",
+        "summary": "Samme indhold, to designs: Til venstre en “traditionel” forside med de mest almindelige fejl, til højre den samme side redesignet.",
+        "goal": "Bed om et tilbud",
+        "task": "Find og klik på knappen for at bede om et tilbud.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "En kort menu",
+            "d": "Fire punkter i stedet for otte: færre valg, hurtigere beslutninger. Tilbudsforespørgslen er altid inden for rækkevidde."
+          },
+          {
+            "id": "headline",
+            "t": "En overskrift om kunden",
+            "d": "Den fortæller, hvad læseren får, og hvor hurtigt, ikke hvor mange år virksomheden har eksisteret. Meget høj kontrast, stor skrift."
+          },
+          {
+            "id": "cta",
+            "t": "Én hovedhandling",
+            "d": "Én solid, stor knap; alternativet er et tekstlink. Når der er to valg, er det rigtige tydeligt."
+          },
+          {
+            "id": "proof",
+            "t": "Dokumentation, ikke slogans",
+            "d": "Tre konkrete, kontrollerbare løfter i stedet for generiske vendinger. Hver blok har et rummeligt trykområde."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tlf. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Forside",
+              "Om os",
+              "Historie",
+              "Ydelser",
+              "Brancher",
+              "Kunder",
+              "Nyheder",
+              "Kontakt"
+            ],
+            "headline": "Vi har betjent virksomheder siden 1998",
+            "sub": "Integrerede løsninger til alle virksomhedens behov, med professionalisme og passion",
+            "ctas": [
+              "Ring til os",
+              "Download kataloget",
+              "Tilmeld dig nyhedsbrevet",
+              "Bed om et tilbud",
+              "Medlemsområde"
+            ],
+            "news": "Seneste nyt",
+            "items": [
+              "Nyt driftscenter!",
+              "Vi er på messen 2026",
+              "Glædelig jul og godt nytår"
+            ],
+            "follow": "Følg os på",
+            "slide": "Slide 1 af 5"
+          },
+          "after": {
+            "menu": [
+              "Ydelser",
+              "Cases",
+              "Metode",
+              "Kontakt"
+            ],
+            "navCta": "Få et tilbud",
+            "kicker": "Digitale tjenester til virksomheder",
+            "headline": "Et klart tilbud, uden omsvøb",
+            "sub": "Vi designer og driver din virksomheds digitale tjenester. Fortæl os, hvad du har brug for, så svarer vi skriftligt.",
+            "cta": "Bed om et tilbud",
+            "secondary": "Se, hvordan vi arbejder",
+            "proof": [
+              {
+                "t": "Skriftligt tilbud",
+                "d": "Tydelige poster, tidsplan og priser, før vi går i gang."
+              },
+              {
+                "t": "Én kontaktperson",
+                "d": "En person, der kender dit projekt."
+              },
+              {
+                "t": "Ingen skjulte omkostninger",
+                "d": "Det, du læser, er det, du betaler."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Booking af en konsultation",
+        "summary": "En bookingformular er der, hvor de fleste henvendelser går tabt. Til venstre en traditionel, til højre den samme redesignet.",
+        "goal": "Bekræft bookingen",
+        "task": "Udfyld bookingen, og klik på den sidste knap for at bekræfte den.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Altid synlige labels",
+            "d": "Feltnavnet bliver stående over feltet, også mens du skriver. I den traditionelle formular forsvinder det, så snart du begynder (det var en grå pladsholdertekst)."
+          },
+          {
+            "id": "chips",
+            "t": "Vælg med ét tryk",
+            "d": "Dato og tidspunkt er store knapper i stedet for rullelister, der skal åbnes og scrolles. På mobilen kan det klares med tommelfingeren."
+          },
+          {
+            "id": "button",
+            "t": "En knap, du kan se",
+            "d": "Mindst 48 px høj, med tekst, der siger, hvad der sker (“Bekræft booking”) i stedet for “Send”."
+          },
+          {
+            "id": "reassure",
+            "t": "Hvad der sker derefter",
+            "d": "Én linje, der fjerner usikkerheden: Du får en bekræftelse med det samme, og den kan ændres eller aflyses."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "ANMODNING OM AFTALE",
+            "intro": "Udfyld alle felter omhyggeligt. Felter markeret med * er obligatoriske ifølge loven.",
+            "fields": [
+              "Fornavn *",
+              "Efternavn *",
+              "Adresse *",
+              "Postnr. *",
+              "By *",
+              "Region *",
+              "Telefon *",
+              "E-mail *",
+              "Bekræft e-mail *",
+              "Virksomhed",
+              "CVR-nr.",
+              "Bemærkninger"
+            ],
+            "privacy": "Jeg erklærer, at jeg har læst oplysningerne iht. EU-forordning 2016/679",
+            "submit": "Send",
+            "legal": "Data behandles i overensstemmelse med gældende regler."
+          },
+          "after": {
+            "title": "Book en konsultation",
+            "steps": [
+              "Vælg",
+              "Dine oplysninger",
+              "Bekræft"
+            ],
+            "dayLabel": "Dag",
+            "days": [
+              "Man 8",
+              "Tir 9",
+              "Ons 10",
+              "Tor 11"
+            ],
+            "timeLabel": "Tidspunkt",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Navn",
+            "emailLabel": "E-mail",
+            "consent": "Jeg accepterer at blive kontaktet om denne henvendelse",
+            "submit": "Bekræft booking",
+            "reassure": "Du får en bekræftelse på e-mail med det samme, med et link til at ændre eller aflyse."
+          }
+        }
+      },
+      "dash": {
+        "title": "Kundeområde: følg dine projekter",
+        "summary": "Et dashboard findes for at svare på “hvor er vi?” på få sekunder. Til venstre en traditionel tabel, til højre de samme oplysninger redesignet.",
+        "goal": "Godkend leverancen",
+        "task": "Find projektet, der venter på godkendelse, og klik på knappen for at godkende det.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Svaret først",
+            "d": "Tre tal øverst svarer med det samme på “hvor er vi?”. Detaljerne er stadig tilgængelige nedenunder i stedet for at erstatte svaret."
+          },
+          {
+            "id": "status",
+            "t": "Statusser, der kan læses",
+            "d": "En label med tekst og farve (aldrig kun farve) i stedet for koder og celler, der skal tydes."
+          },
+          {
+            "id": "action",
+            "t": "Handlingen er der, hvor du har brug for den",
+            "d": "“Godkend leverance” står ved siden af det projekt, der har brug for det, stor og med tydelig tekst."
+          },
+          {
+            "id": "density",
+            "t": "Færre kolonner, mere luft",
+            "d": "Ni kolonner bliver til de tre, der virkelig betyder noget; resten åbnes ved behov. Teksten kommer aldrig under 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektliste",
+            "tabs": [
+              "Alle",
+              "Aktive",
+              "Afsluttede",
+              "Arkiv"
+            ],
+            "cols": [
+              "ID",
+              "Kunde",
+              "Ref.",
+              "Status",
+              "Start",
+              "Slut",
+              "Timer",
+              "Pris",
+              "Hand."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi ApS",
+                "A-12",
+                "I GANG",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3.360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi A/S",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1.440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "LEVER.",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5.280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi ApS",
+                "C-02",
+                "I GANG",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli ApS",
+                "A-15",
+                "PAUSE",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hej, Marco",
+            "sub": "Her er status på dine projekter.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktive projekter"
+              },
+              {
+                "n": "1",
+                "l": "Venter på dig"
+              },
+              {
+                "n": "15. dec.",
+                "l": "Næste deadline"
+              }
+            ],
+            "listTitle": "Dine projekter",
+            "items": [
+              {
+                "t": "Præsentationshjemmeside",
+                "s": "I gang",
+                "k": "progress"
+              },
+              {
+                "t": "Booking-app",
+                "s": "Til godkendelse",
+                "k": "review"
+              },
+              {
+                "t": "Nyhedsbrevskampagne",
+                "s": "Leveret",
+                "k": "done"
+              }
+            ],
+            "approve": "Godkend leverance",
+            "details": "Detaljer"
+          }
+        }
+      }
+    }
   }
 }

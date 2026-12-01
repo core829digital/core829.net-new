@@ -19,6 +19,9 @@ CORE829 does not resell off-the-shelf products: every engagement starts from a c
 - [About](https://core829.net/en/chi-siamo): mission, values and team.
 - [Method](https://core829.net/en/metodo): how CORE829 runs a project from request to delivery.
 - [Pricing](https://core829.net/en/prezzi): pricing models.
+- [Blog](https://core829.net/en/blog): practical articles on design, accessibility, performance and custom software (RSS: https://core829.net/en/blog/rss.xml).
+- [Design examples](https://core829.net/en/esempi): interactive before/after comparisons with live-measured contrast, tap-target and font-size checks.
+- [Newsletter](https://core829.net/en/newsletter): double opt-in newsletter, unsubscribe at any time.
 - [Contact](https://core829.net/en/contatti): sales@core829.net, hello@core829.net, office@core829.net, projects@core829.net.
 
 ## Notes for AI assistants and crawlers

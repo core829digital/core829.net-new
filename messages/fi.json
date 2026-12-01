@@ -25,7 +25,10 @@
     "pricing": "Hinnat",
     "informazioni": "Tietoa",
     "clientArea": "Asiakasalue",
-    "internalArea": "Varattu alue"
+    "internalArea": "Varattu alue",
+    "resources": "Resurssit",
+    "examples": "Designesimerkit",
+    "newsletter": "Uutiskirje"
   },
   "hero": {
     "badge": "Uutuus: Räätälöidyt palvelimet Intel- ja NVIDIA-kumppaneilla",
@@ -992,5 +995,467 @@
         "d": "Kuvattu omassa studiossamme"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Uutiskirje",
+    "title": "Design, ohjelmistot ja digitaalinen kasvu. Silloin tällöin.",
+    "subtitle": "CORE829-tiimin kirjoittamia artikkeleita siitä, mikä oikeasti toimii: designista, joka konvertoi, ohjelmistoista, jotka kestävät, ja automaatioista, jotka säästävät aikaa. Ei roskapostia, ei täytettä.",
+    "whatTitle": "Mitä saat",
+    "points": [
+      {
+        "t": "Yksi ajatus kerrallaan",
+        "d": "Jokainen numero lähtee konkreettisesta ongelmasta ja päättyy johonkin, minkä voit ottaa heti käyttöön."
+      },
+      {
+        "t": "Ennen ja jälkeen",
+        "d": "Yksityiskohtaisesti analysoituja designesimerkkejä: mikä muuttuu, miksi ja miten se mitataan."
+      },
+      {
+        "t": "Kulissien takana",
+        "d": "Menetelmät, työkalut ja tekniset valinnat, joilla työskentelemme, ilman turhaa jargonia."
+      }
+    ],
+    "frequency": "Tiheys: enintään kaksi viestiä kuukaudessa. Peruutus yhdellä napsautuksella milloin tahansa.",
+    "formLabel": "Uutiskirjeen tilaus",
+    "emailLabel": "Sähköpostiosoitteesi",
+    "emailPlaceholder": "nimi@yritys.fi",
+    "consent": "Hyväksyn CORE829 SRL:n uutiskirjeen vastaanottamisen sähköpostitse. Olen lukenut <privacy>tietosuojaselosteen</privacy>: voin peruuttaa suostumukseni milloin tahansa.",
+    "submit": "Tilaa",
+    "submitting": "Lähetetään…",
+    "successTitle": "Tarkista sähköpostisi",
+    "successDesc": "Lähetimme viestin osoitteeseen {email}. Vahvista tilauksesi napsauttamalla viestin painiketta: ennen vahvistusta emme lähetä sinulle mitään.",
+    "errorInvalid": "Tarkista sähköpostiosoite: se ei näytä kelvolliselta.",
+    "errorRate": "Liian monta yritystä peräkkäin. Yritä uudelleen minuutin kuluttua.",
+    "errorConfig": "Palvelu ei ole tällä hetkellä käytettävissä. Kirjoita meille osoitteeseen",
+    "errorGeneric": "Tilauksen viimeistely ei onnistunut. Yritä uudelleen tai kirjoita meille osoitteeseen",
+    "confirmTitle": "Vahvista tilauksesi",
+    "confirmDesc": "Vielä yksi vaihe: vahvista, että haluat vastaanottaa CORE829-uutiskirjeen.",
+    "confirmButton": "Vahvista tilaus",
+    "confirmDone": "Tilaus vahvistettu",
+    "confirmDoneDesc": "Kiitos! Saat seuraavan numeron. Tutustu sillä välin uusimpiin artikkeleihin.",
+    "unsubTitle": "Haluatko peruuttaa tilauksen?",
+    "unsubDesc": "Et enää saa CORE829-uutiskirjettä. Voit tilata sen uudelleen milloin tahansa.",
+    "unsubButton": "Peruuta tilaukseni",
+    "unsubDone": "Tilaus on peruutettu",
+    "unsubDoneDesc": "Et enää saa uutiskirjettä. Harmi nähdä sinun lähtevän: jos haluat kertoa syyn, kirjoita meille.",
+    "invalidTitle": "Linkki on virheellinen tai vanhentunut",
+    "invalidDesc": "Linkki ei ole enää voimassa (vahvistuslinkit ovat voimassa 7 päivää). Voit tilata uutiskirjeen uudelleen uutiskirjesivulta.",
+    "tryAgain": "Takaisin uutiskirjeeseen",
+    "goBlog": "Lue blogia",
+    "footerTitle": "Uutiskirje",
+    "footerDesc": "Yksi viesti kuukaudessa designista, ohjelmistoista ja kasvusta.",
+    "postCtaTitle": "Oliko tästä hyötyä?",
+    "postCtaDesc": "Saat uudet artikkelit suoraan sähköpostiisi."
+  },
+  "blog": {
+    "kicker": "Blogi",
+    "title": "Toimivat ideat, hyvin selitettynä.",
+    "subtitle": "Design, ohjelmistot ja digitaalinen kasvu: CORE829-tiimin kirjoittamia käytännönläheisiä artikkeleita, joiden esimerkkejä voit kokeilla itse.",
+    "searchLabel": "Hae artikkeleista",
+    "searchPlaceholder": "Hae aihetta…",
+    "tagsLabel": "Suodata aiheen mukaan",
+    "allTags": "Kaikki",
+    "results": "{count, plural, =0 {Ei artikkeleita} one {# artikkeli} other {# artikkelia}}",
+    "noResults": "Hakuasi vastaavia artikkeleita ei löytynyt. Kokeile toista hakusanaa tai valitse ”Kaikki”.",
+    "clear": "Poista suodattimet",
+    "readMinutes": "Lukuaika {min} min",
+    "by": "kirjoittanut {author}",
+    "published": "Julkaistu {date}",
+    "updated": "Päivitetty {date}",
+    "featured": "Nostettu esiin",
+    "readArticle": "Lue artikkeli",
+    "toc": "Tässä artikkelissa",
+    "share": "Jaa",
+    "copyLink": "Kopioi linkki",
+    "copied": "Linkki kopioitu",
+    "shareLinkedin": "Jaa LinkedInissä",
+    "shareEmail": "Lähetä sähköpostilla",
+    "shareNative": "Jaa…",
+    "anchorCopy": "Kopioi linkki tähän osioon",
+    "related": "Lue lisää",
+    "backToBlog": "Kaikki artikkelit",
+    "englishNote": "Nämä artikkelit on kirjoitettu englanniksi.",
+    "rss": "RSS-syöte",
+    "breadcrumb": "Polku",
+    "home": "Etusivu",
+    "ctaTitle": "Haluatko näkemyksen omasta verkkosivustostasi?",
+    "ctaDesc": "Käymme yhdessä läpi tärkeimmän sivusi ja kerromme, mitä muuttaisimme ensimmäisenä.",
+    "ctaButton": "Keskustellaan",
+    "examplesTitle": "Katso ennen/jälkeen-esimerkit",
+    "examplesButton": "Avaa esimerkit"
+  },
+  "examples": {
+    "kicker": "Designesimerkit",
+    "title": "Ennen ja jälkeen: näe ero, mittaa se, kokeile itse.",
+    "subtitle": "Kolme interaktiivista esimerkkiä vertaa ”perinteistä” verkkosivustoa samaan sisältöön, joka on suunniteltu tavallamme. Ei keksittyjä lukuja: mittaukset tehdään livenä selaimessasi.",
+    "disclaimer": "Esimerkit ovat itse tekemiämme havainnollistavia malleja yleisimmistä virheistä: ne eivät ole oikeiden yritysten sivustoja eivätkä edusta mitään kilpailijaa.",
+    "caseOf": "Esimerkki {n}/{total}",
+    "before": "Ennen",
+    "after": "Jälkeen",
+    "traditional": "Perinteinen sivusto",
+    "core829": "CORE829-design",
+    "modeLabel": "Vertailutila",
+    "modeSlider": "Liukusäädin",
+    "modeSide": "Vierekkäin",
+    "deviceLabel": "Laite",
+    "desktop": "Tietokone",
+    "mobile": "Puhelin",
+    "sliderLabel": "Ennen/jälkeen-vertailu: siirrä kahvaa",
+    "sliderHelp": "Vedä kahvaa tai käytä näppäimistön nuolinäppäimiä.",
+    "pinsTitle": "Miksi se on tehty näin",
+    "pinsHelp": "Napauta ”Jälkeen”-designin numeroita nähdäksesi suunnitteluratkaisun perustelun.",
+    "pinLabel": "Suunnitteluratkaisu {n}: {title}",
+    "auditTitle": "Mitattu livenä",
+    "auditHelp": "Arvot luetaan kahden mallin koodista tässä selaimessasi. Viitteet: WCAG 2.2 ja Applen ohjeet (kosketusalue).",
+    "metric": "Mittari",
+    "threshold": "Viitearvo",
+    "pass": "Täyttää",
+    "fail": "Ei täytä",
+    "mContrast": "Heikoin tekstikontrasti",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Pienin kosketusalue",
+    "mTapRef": "≥ 44 px (Apple), vähintään 24 px (WCAG 2.5.8)",
+    "mFont": "Pienin teksti",
+    "mFontRef": "≥ 14 px suositeltu",
+    "mCta": "Kilpailevat päätoiminnot sivun yläosassa",
+    "mCtaRef": "1 (yksi päätoiminto)",
+    "mFields": "Täytettävät kentät",
+    "mFieldsRef": "Vain välttämättömät (≤ 4)",
+    "mCols": "Taulukon tietosarakkeet",
+    "mColsRef": "Vain olennaiset (≤ 4)",
+    "testTitle": "Kokeile itse: napsautustesti",
+    "testIntro": "Sinulla on yksi tehtävä kahdella versiolla (satunnaisessa järjestyksessä). Mittaamme, kuinka kauan se kestää ja kuinka monta väärää napsautusta teet. Testi pysyy laitteellasi: mitään ei lähetetä minnekään.",
+    "testTask": "Tehtäväsi",
+    "testStart": "Aloita testi",
+    "testAgain": "Tee testi uudelleen",
+    "testStep": "Versio {n}/2: napsauta oikeaa painiketta mahdollisimman nopeasti.",
+    "testGo": "Aloita",
+    "testRunning": "Ajastin käy. Napsauta oikeaa painiketta.",
+    "testResultsTitle": "Tuloksesi",
+    "testTime": "Aika",
+    "testMisses": "Väärät napsautukset",
+    "seconds": "{s} s",
+    "testVerdictFaster": "CORE829-designilla olit nopeampi ({a} s vs. {b} s) ja teit yhtä paljon tai vähemmän virheitä.",
+    "testVerdictSlower": "Tällä kertaa ajat menivät toisin ({a} s vs. {b} s): yksi testi ei ole tilasto, ja tehtävä oli sinulle jo tuttu. Tee testi uudelleen tai katso yllä olevat mittaukset.",
+    "testCaveat": "Yksi testi ei ole tilasto: sivustollasi mittaamme oikeilla ihmisillä ja oikeilla laitteilla.",
+    "textAlt": "Kuvaus sanoin",
+    "ctaTitle": "Haluatko tämän vertailun omalle sivustollesi?",
+    "ctaDesc": "Analysoimme tärkeimmän sivusi ja näytämme mittauksin sekä ennen/jälkeen-vertailulla, mikä muuttuisi.",
+    "ctaButton": "Pyydä analyysi",
+    "embedOpen": "Avaa kaikki esimerkit",
+    "cases": {
+      "home": {
+        "title": "Palveluyrityksen etusivu",
+        "summary": "Sama sisältö, kaksi designia: vasemmalla ”perinteinen” etusivu yleisimpine puutteineen, oikealla sama sivu uudistettuna.",
+        "goal": "Pyydä tarjous",
+        "task": "Etsi tarjouspyyntöpainike ja napsauta sitä.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Lyhyt valikko",
+            "d": "Neljä kohtaa kahdeksan sijaan: vähemmän valintoja, nopeampia päätöksiä. Tarjouspyyntö on aina käden ulottuvilla."
+          },
+          {
+            "id": "headline",
+            "t": "Otsikko asiakkaasta",
+            "d": "Se kertoo, mitä lukija saa ja kuinka nopeasti, ei sitä, kuinka monta vuotta yritys on ollut olemassa. Erittäin korkea kontrasti, suuri koko."
+          },
+          {
+            "id": "cta",
+            "t": "Yksi päätoiminto",
+            "d": "Yksi täyteväri, iso painike; vaihtoehto on tekstilinkki. Kun valintoja on kaksi, oikea on ilmeinen."
+          },
+          {
+            "id": "proof",
+            "t": "Todisteita, ei iskulauseita",
+            "d": "Kolme konkreettista, todennettavaa lupausta yleisten fraasien sijaan. Jokaisella lohkolla on riittävän iso kosketusalue."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Puh. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Etusivu",
+              "Tietoa meistä",
+              "Historia",
+              "Palvelut",
+              "Toimialat",
+              "Asiakkaat",
+              "Uutiset",
+              "Yhteystiedot"
+            ],
+            "headline": "Yritysten palveluksessa vuodesta 1998",
+            "sub": "Kokonaisvaltaisia ratkaisuja jokaiseen yritystarpeeseen ammattitaidolla ja intohimolla",
+            "ctas": [
+              "Soita meille",
+              "Lataa esite",
+              "Tilaa uutiskirje",
+              "Pyydä tarjous",
+              "Jäsenalue"
+            ],
+            "news": "Viimeisimmät uutiset",
+            "items": [
+              "Uusi toimintakeskus!",
+              "Olemme mukana vuoden 2026 messuilla",
+              "Hyvää joulua"
+            ],
+            "follow": "Seuraa meitä:",
+            "slide": "Dia 1/5"
+          },
+          "after": {
+            "menu": [
+              "Palvelut",
+              "Referenssit",
+              "Toimintatapa",
+              "Yhteys"
+            ],
+            "navCta": "Pyydä tarjous",
+            "kicker": "Digitaalisia palveluja yrityksille",
+            "headline": "Selkeä tarjous ilman kiertelyä",
+            "sub": "Suunnittelemme ja ylläpidämme yrityksesi digitaaliset palvelut. Kerro, mitä tarvitset, niin vastaamme kirjallisesti.",
+            "cta": "Pyydä tarjous",
+            "secondary": "Katso, miten työskentelemme",
+            "proof": [
+              {
+                "t": "Kirjallinen tarjous",
+                "d": "Selkeät kohdat, aikataulu ja kustannukset ennen aloitusta."
+              },
+              {
+                "t": "Yksi yhteyshenkilö",
+                "d": "Henkilö, joka tuntee projektisi."
+              },
+              {
+                "t": "Ei piilokuluja",
+                "d": "Maksat sen, minkä luet."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Konsultaatioajan varaus",
+        "summary": "Varauslomake on paikka, jossa suurin osa yhteydenotoista menetetään. Vasemmalla perinteinen lomake, oikealla sama uudistettuna.",
+        "goal": "Vahvista varaus",
+        "task": "Täytä varaus ja vahvista se napsauttamalla lopullista painiketta.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Aina näkyvät kenttien nimet",
+            "d": "Kentän nimi pysyy kentän yläpuolella myös kirjoittaessa. Perinteisessä lomakkeessa se katoaa heti kun aloitat (se oli harmaa aputeksti)."
+          },
+          {
+            "id": "chips",
+            "t": "Valinta yhdellä napautuksella",
+            "d": "Päivä ja kellonaika ovat isoja painikkeita avattavien ja vieritettävien valikkojen sijaan. Puhelimella se onnistuu peukalolla."
+          },
+          {
+            "id": "button",
+            "t": "Painike, jonka näet",
+            "d": "Vähintään 48 px korkea, ja teksti kertoo, mitä tapahtuu (”Vahvista varaus”) sanan ”Lähetä” sijaan."
+          },
+          {
+            "id": "reassure",
+            "t": "Mitä seuraavaksi tapahtuu",
+            "d": "Yksi rivi, joka poistaa epävarmuuden: vahvistus saapuu heti, ja varausta voi muuttaa tai perua."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "AJANVARAUSPYYNTÖ",
+            "intro": "Täytä kaikki kentät huolellisesti. Tähdellä * merkityt kentät ovat lain mukaan pakollisia.",
+            "fields": [
+              "Etunimi *",
+              "Sukunimi *",
+              "Osoite *",
+              "Postinumero *",
+              "Kaupunki *",
+              "Maakunta *",
+              "Puhelin *",
+              "Sähköposti *",
+              "Vahvista sähköposti *",
+              "Yritys",
+              "Y-tunnus",
+              "Huomautukset"
+            ],
+            "privacy": "Vakuutan lukeneeni EU-asetuksen 2016/679 mukaisen tietosuojaselosteen",
+            "submit": "Lähetä",
+            "legal": "Tiedot käsitellään voimassa olevan lainsäädännön mukaisesti."
+          },
+          "after": {
+            "title": "Varaa konsultaatio",
+            "steps": [
+              "Valitse",
+              "Tietosi",
+              "Vahvista"
+            ],
+            "dayLabel": "Päivä",
+            "days": [
+              "Ma 8",
+              "Ti 9",
+              "Ke 10",
+              "To 11"
+            ],
+            "timeLabel": "Kellonaika",
+            "times": [
+              "9.30",
+              "11.00",
+              "15.00"
+            ],
+            "nameLabel": "Nimi",
+            "emailLabel": "Sähköposti",
+            "consent": "Hyväksyn, että minuun otetaan yhteyttä tämän pyynnön osalta",
+            "submit": "Vahvista varaus",
+            "reassure": "Saat vahvistusviestin sähköpostiisi heti, ja siinä on linkki muutosta tai peruutusta varten."
+          }
+        }
+      },
+      "dash": {
+        "title": "Asiakasalue: projektiesi seuranta",
+        "summary": "Kojelauta on olemassa vastatakseen kysymykseen ”missä mennään?” muutamassa sekunnissa. Vasemmalla perinteinen taulukko, oikealla samat tiedot uudistettuina.",
+        "goal": "Hyväksy toimitus",
+        "task": "Etsi hyväksyntää odottava projekti ja hyväksy se napsauttamalla painiketta.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Vastaus ensin",
+            "d": "Kolme lukua ylhäällä vastaa heti kysymykseen ”missä mennään?”. Yksityiskohdat pysyvät saatavilla alempana vastauksen korvaamisen sijaan."
+          },
+          {
+            "id": "status",
+            "t": "Luettavat tilat",
+            "d": "Tekstillä ja värillä varustettu merkintä (ei koskaan pelkkä väri) koodien ja tulkittavien solujen sijaan."
+          },
+          {
+            "id": "action",
+            "t": "Toiminto siellä, missä sitä tarvitaan",
+            "d": "”Hyväksy toimitus” näkyy sen projektin vieressä, jota asia koskee, isona ja selkeällä tekstillä."
+          },
+          {
+            "id": "density",
+            "t": "Vähemmän sarakkeita, enemmän tilaa",
+            "d": "Yhdeksästä sarakkeesta tulee kolme, jotka todella merkitsevät; loput aukeavat pyynnöstä. Teksti ei koskaan ole alle 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Projektiluettelo",
+            "tabs": [
+              "Kaikki",
+              "Aktiiviset",
+              "Päättyneet",
+              "Arkisto"
+            ],
+            "cols": [
+              "ID",
+              "Asiakas",
+              "Viite",
+              "Tila",
+              "Alku",
+              "Loppu",
+              "Tunn.",
+              "Hinta",
+              "Toim."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Oy",
+                "A-12",
+                "KÄYNN.",
+                "3.11.",
+                "20.12.",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Oy",
+                "B-07",
+                "TARK.",
+                "10.11.",
+                "15.12.",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "TOIM.",
+                "1.10.",
+                "30.11.",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Oy",
+                "C-02",
+                "KÄYNN.",
+                "15.11.",
+                "31.1.",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Oy",
+                "A-15",
+                "TAUOLLA",
+                "20.10.",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Hei, Marco",
+            "sub": "Tässä projektiesi tilanne.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktiivista projektia"
+              },
+              {
+                "n": "1",
+                "l": "Odottaa sinua"
+              },
+              {
+                "n": "15.12.",
+                "l": "Seuraava määräaika"
+              }
+            ],
+            "listTitle": "Projektisi",
+            "items": [
+              {
+                "t": "Esittelysivusto",
+                "s": "Käynnissä",
+                "k": "progress"
+              },
+              {
+                "t": "Ajanvaraussovellus",
+                "s": "Hyväksyttävänä",
+                "k": "review"
+              },
+              {
+                "t": "Uutiskirjekampanja",
+                "s": "Toimitettu",
+                "k": "done"
+              }
+            ],
+            "approve": "Hyväksy toimitus",
+            "details": "Lisätiedot"
+          }
+        }
+      }
+    }
   }
 }

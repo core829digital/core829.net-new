@@ -25,7 +25,10 @@
     "pricing": "Ceny",
     "informazioni": "Informácie",
     "clientArea": "Klientska zóna",
-    "internalArea": "Vyhradená oblasť"
+    "internalArea": "Vyhradená oblasť",
+    "resources": "Zdroje",
+    "examples": "Ukážky dizajnu",
+    "newsletter": "Newsletter"
   },
   "hero": {
     "badge": "Novinka: Servery na mieru s partnermi Intel a NVIDIA",
@@ -992,5 +995,467 @@
         "d": "Natočené v našom štúdiu"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Newsletter",
+    "title": "Dizajn, softvér a digitálny rast. Raz za čas.",
+    "subtitle": "Články od tímu CORE829 o tom, čo naozaj funguje: dizajn, ktorý konvertuje, softvér, ktorý obstojí, automatizácie, ktoré šetria čas. Žiadny spam, žiadna vata.",
+    "whatTitle": "Čo dostanete",
+    "points": [
+      {
+        "t": "Jeden nápad naraz",
+        "d": "Každé číslo vychádza z konkrétneho problému a končí niečím, čo viete použiť hneď."
+      },
+      {
+        "t": "Pred a po",
+        "d": "Podrobne rozobrané ukážky dizajnu: čo sa mení, prečo a ako sa to meria."
+      },
+      {
+        "t": "Zo zákulisia",
+        "d": "Metóda, nástroje a technické rozhodnutia, s ktorými pracujeme, bez zbytočného žargónu."
+      }
+    ],
+    "frequency": "Frekvencia: najviac dva e-maily mesačne. Odhlásiť sa môžete kedykoľvek jedným kliknutím.",
+    "formLabel": "Prihlásenie na odber newslettra",
+    "emailLabel": "Váš e-mail",
+    "emailPlaceholder": "meno@firma.sk",
+    "consent": "Súhlasím so zasielaním newslettra spoločnosti CORE829 SRL e-mailom. Prečítal/a som si <privacy>zásady ochrany osobných údajov</privacy>: súhlas môžem kedykoľvek odvolať.",
+    "submit": "Odoberať",
+    "submitting": "Odosielam…",
+    "successTitle": "Skontrolujte si schránku",
+    "successDesc": "Poslali sme e-mail na adresu {email}. Kliknite v ňom na tlačidlo a potvrďte odber: kým ho nepotvrdíte, nebudeme vám písať.",
+    "errorInvalid": "Skontrolujte e-mailovú adresu: nevyzerá platne.",
+    "errorRate": "Príliš veľa pokusov za sebou. Skúste to znova o minútu.",
+    "errorConfig": "Služba je momentálne nedostupná. Napíšte nám na",
+    "errorGeneric": "Prihlásenie sa nepodarilo dokončiť. Skúste to znova alebo nám napíšte na",
+    "confirmTitle": "Potvrďte svoj odber",
+    "confirmDesc": "Posledný krok: potvrďte, že chcete dostávať newsletter CORE829.",
+    "confirmButton": "Potvrdiť odber",
+    "confirmDone": "Odber potvrdený",
+    "confirmDoneDesc": "Ďakujeme! Dostanete nasledujúce číslo. Dovtedy si pozrite najnovšie články.",
+    "unsubTitle": "Chcete sa odhlásiť?",
+    "unsubDesc": "Prestanete dostávať newsletter CORE829. Prihlásiť sa môžete znova kedykoľvek.",
+    "unsubButton": "Odhlásiť ma",
+    "unsubDone": "Boli ste odhlásený/á",
+    "unsubDoneDesc": "Newsletter už nebudete dostávať. Mrzí nás, že odchádzate: ak nám chcete povedať prečo, napíšte nám.",
+    "invalidTitle": "Odkaz je neplatný alebo vypršal",
+    "invalidDesc": "Odkaz už nie je platný (potvrdenia platia 7 dní). Prihlásiť sa môžete znova na stránke newslettra.",
+    "tryAgain": "Späť na newsletter",
+    "goBlog": "Čítať blog",
+    "footerTitle": "Newsletter",
+    "footerDesc": "Jeden e-mail mesačne o dizajne, softvéri a raste.",
+    "postCtaTitle": "Bolo to užitočné?",
+    "postCtaDesc": "Nové články vám budú chodiť priamo do schránky."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Nápady, ktoré fungujú, dobre vysvetlené.",
+    "subtitle": "Dizajn, softvér a digitálny rast: praktické články od tímu CORE829 s príkladmi, ktoré si môžete vyskúšať.",
+    "searchLabel": "Hľadať v článkoch",
+    "searchPlaceholder": "Hľadajte tému…",
+    "tagsLabel": "Filtrovať podľa témy",
+    "allTags": "Všetky",
+    "results": "{count, plural, =0 {Žiadne články} one {# článok} few {# články} other {# článkov}}",
+    "noResults": "Vášmu hľadaniu nezodpovedá žiadny článok. Skúste iný výraz alebo vyberte „Všetky“.",
+    "clear": "Zrušiť filtre",
+    "readMinutes": "{min} min čítania",
+    "by": "autor: {author}",
+    "published": "Zverejnené {date}",
+    "updated": "Aktualizované {date}",
+    "featured": "Odporúčané",
+    "readArticle": "Čítať článok",
+    "toc": "V tomto článku",
+    "share": "Zdieľať",
+    "copyLink": "Kopírovať odkaz",
+    "copied": "Odkaz skopírovaný",
+    "shareLinkedin": "Zdieľať na LinkedIn",
+    "shareEmail": "Poslať e-mailom",
+    "shareNative": "Zdieľať…",
+    "anchorCopy": "Kopírovať odkaz na túto sekciu",
+    "related": "Čítajte ďalej",
+    "backToBlog": "Všetky články",
+    "englishNote": "Tieto články sú písané v angličtine.",
+    "rss": "RSS kanál",
+    "breadcrumb": "Navigačná cesta",
+    "home": "Domov",
+    "ctaTitle": "Chcete pohľad na vlastný web?",
+    "ctaDesc": "Spoločne sa pozrieme na vašu najdôležitejšiu stránku a povieme vám, čo by sme zmenili ako prvé.",
+    "ctaButton": "Poďme sa porozprávať",
+    "examplesTitle": "Pozrite si ukážky pred/po",
+    "examplesButton": "Otvoriť ukážky"
+  },
+  "examples": {
+    "kicker": "Ukážky dizajnu",
+    "title": "Pred a po: pozrite si rozdiel, zmerajte ho, vyskúšajte ho.",
+    "subtitle": "Tri interaktívne ukážky porovnávajú „tradičný“ web s rovnakým obsahom navrhnutým tak, ako dizajnujeme my. Žiadne vymyslené čísla: merania prebiehajú naživo vo vašom prehliadači.",
+    "disclaimer": "Ukážky sú mockupy, ktoré sme vytvorili na ilustráciu najčastejších chýb: nie sú to weby skutočných firiem a nepredstavujú žiadneho konkurenta.",
+    "caseOf": "Ukážka {n} z {total}",
+    "before": "Pred",
+    "after": "Po",
+    "traditional": "Tradičný web",
+    "core829": "Dizajn CORE829",
+    "modeLabel": "Režim porovnania",
+    "modeSlider": "Posuvník",
+    "modeSide": "Vedľa seba",
+    "deviceLabel": "Zariadenie",
+    "desktop": "Počítač",
+    "mobile": "Telefón",
+    "sliderLabel": "Porovnanie pred a po: posúvajte úchytku",
+    "sliderHelp": "Potiahnite úchytku alebo použite šípky na klávesnici.",
+    "pinsTitle": "Prečo je to takto navrhnuté",
+    "pinsHelp": "Ťuknite na čísla v dizajne „Po“ a prečítajte si dizajnové rozhodnutie.",
+    "pinLabel": "Dizajnové rozhodnutie {n}: {title}",
+    "auditTitle": "Meranie naživo",
+    "auditHelp": "Hodnoty načítané z kódu oboch mockupov priamo vo vašom prehliadači. Referencie: WCAG 2.2 a pokyny spoločnosti Apple (dotykový cieľ).",
+    "metric": "Metrika",
+    "threshold": "Referencia",
+    "pass": "Vyhovuje",
+    "fail": "Nevyhovuje",
+    "mContrast": "Najnižší kontrast textu",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "Najmenší dotykový cieľ",
+    "mTapRef": "≥ 44 px (Apple), minimum 24 px (WCAG 2.5.8)",
+    "mFont": "Najmenší text",
+    "mFontRef": "odporúčané ≥ 14 px",
+    "mCta": "Konkurujúce hlavné akcie v prvej obrazovke",
+    "mCtaRef": "1 (jediná hlavná akcia)",
+    "mFields": "Polia na vyplnenie",
+    "mFieldsRef": "Len nevyhnutné (≤ 4)",
+    "mCols": "Stĺpce údajov v tabuľke",
+    "mColsRef": "Len podstatné (≤ 4)",
+    "testTitle": "Vyskúšajte si to sami: test klikania",
+    "testIntro": "Máte jednu úlohu na dvoch verziách (v náhodnom poradí). Meriame, ako dlho vám trvá a koľkokrát kliknete zle. Test zostáva na vašom zariadení: nič sa nikam neodosiela.",
+    "testTask": "Vaša úloha",
+    "testStart": "Spustiť test",
+    "testAgain": "Zopakovať test",
+    "testStep": "Verzia {n} z 2: kliknite na správne tlačidlo čo najrýchlejšie.",
+    "testGo": "Štart",
+    "testRunning": "Čas beží. Kliknite na správne tlačidlo.",
+    "testResultsTitle": "Váš výsledok",
+    "testTime": "Čas",
+    "testMisses": "Chybné kliknutia",
+    "seconds": "{s} s",
+    "testVerdictFaster": "S dizajnom CORE829 ste boli rýchlejší/rýchlejšia ({a} s oproti {b} s) pri rovnakom alebo nižšom počte chýb.",
+    "testVerdictSlower": "Tentoraz dopadli časy inak ({a} s oproti {b} s): jediný test nie je štatistika a úlohu ste už poznali. Zopakujte ho alebo si pozrite merania vyššie.",
+    "testCaveat": "Jediný test nie je štatistika: na vašom webe meriame so skutočnými ľuďmi na skutočných zariadeniach.",
+    "textAlt": "Popis slovami",
+    "ctaTitle": "Chcete toto porovnanie na vlastnom webe?",
+    "ctaDesc": "Analyzujeme vašu najdôležitejšiu stránku a pomocou meraní a porovnania pred/po vám ukážeme, čo by sa zmenilo.",
+    "ctaButton": "Vyžiadať analýzu",
+    "embedOpen": "Otvoriť všetky ukážky",
+    "cases": {
+      "home": {
+        "title": "Domovská stránka firmy poskytujúcej služby",
+        "summary": "Rovnaký obsah, dva dizajny: vľavo „tradičná“ domovská stránka s najčastejšími chybami, vpravo tá istá stránka po prepracovaní.",
+        "goal": "Vyžiadať ponuku",
+        "task": "Nájdite tlačidlo na vyžiadanie ponuky a kliknite naň.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Krátke menu",
+            "d": "Štyri položky namiesto ôsmich: menej možností, rýchlejšie rozhodovanie. Vyžiadanie ponuky je vždy poruke."
+          },
+          {
+            "id": "headline",
+            "t": "Nadpis o zákazníkovi",
+            "d": "Hovorí, čo čitateľ získa a ako rýchlo, nie koľko rokov firma existuje. Veľmi vysoký kontrast, veľké písmo."
+          },
+          {
+            "id": "cta",
+            "t": "Jedna hlavná akcia",
+            "d": "Jedno plné, veľké tlačidlo; alternatívou je textový odkaz. Keď sú na výber dve možnosti, tá správna je zrejmá."
+          },
+          {
+            "id": "proof",
+            "t": "Dôkazy, nie slogany",
+            "d": "Tri konkrétne, overiteľné sľuby namiesto všeobecných fráz. Každý blok má dostatočne veľkú dotykovú plochu."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Domov",
+              "O nás",
+              "História",
+              "Služby",
+              "Odvetvia",
+              "Klienti",
+              "Novinky",
+              "Kontakty"
+            ],
+            "headline": "Slúžime firmám od roku 1998",
+            "sub": "Komplexné riešenia pre každú obchodnú potrebu, profesionálne a so zanietením",
+            "ctas": [
+              "Zavolajte nám",
+              "Stiahnuť katalóg",
+              "Odoberať newsletter",
+              "Vyžiadať ponuku",
+              "Členská zóna"
+            ],
+            "news": "Najnovšie správy",
+            "items": [
+              "Nové prevádzkové centrum!",
+              "Sme na veľtrhu 2026",
+              "Sviatočné pozdravy"
+            ],
+            "follow": "Sledujte nás na",
+            "slide": "Snímka 1 z 5"
+          },
+          "after": {
+            "menu": [
+              "Služby",
+              "Referencie",
+              "Metóda",
+              "Kontakt"
+            ],
+            "navCta": "Získať ponuku",
+            "kicker": "Digitálne služby pre firmy",
+            "headline": "Jasná ponuka, bez zbytočných okolkov",
+            "sub": "Navrhujeme a prevádzkujeme digitálne služby vašej firmy. Povedzte nám, čo potrebujete, a odpovieme vám písomne.",
+            "cta": "Vyžiadať ponuku",
+            "secondary": "Pozrieť, ako pracujeme",
+            "proof": [
+              {
+                "t": "Písomná ponuka",
+                "d": "Jasné položky, termíny a náklady ešte pred začiatkom."
+              },
+              {
+                "t": "Jeden kontakt",
+                "d": "Osoba, ktorá pozná váš projekt."
+              },
+              {
+                "t": "Žiadne skryté poplatky",
+                "d": "Čo čítate, to platíte."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Rezervácia konzultácie",
+        "summary": "Rezervačný formulár je miesto, kde sa stráca najviac dopytov. Vľavo tradičný, vpravo ten istý po prepracovaní.",
+        "goal": "Potvrdiť rezerváciu",
+        "task": "Vyplňte rezerváciu a kliknutím na posledné tlačidlo ju potvrďte.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Vždy viditeľné popisky",
+            "d": "Názov poľa zostáva nad poľom aj počas písania. V tradičnom formulári zmizne, hneď ako začnete písať (bol to sivý zástupný text)."
+          },
+          {
+            "id": "chips",
+            "t": "Výber jedným ťuknutím",
+            "d": "Dátum a čas sú veľké tlačidlá namiesto rozbaľovacích zoznamov, ktoré treba otvárať a rolovať. Na telefóne sa to ovláda palcom."
+          },
+          {
+            "id": "button",
+            "t": "Tlačidlo, ktoré vidno",
+            "d": "Vysoké aspoň 48 px, s textom, ktorý hovorí, čo sa stane („Potvrdiť rezerváciu“), namiesto „Odoslať“."
+          },
+          {
+            "id": "reassure",
+            "t": "Čo sa stane potom",
+            "d": "Jeden riadok, ktorý odstráni neistotu: potvrdenie príde okamžite a dá sa zmeniť alebo zrušiť."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "ŽIADOSŤ O TERMÍN",
+            "intro": "Vyplňte prosím všetky polia starostlivo. Polia označené * sú povinné zo zákona.",
+            "fields": [
+              "Meno *",
+              "Priezvisko *",
+              "Adresa *",
+              "PSČ *",
+              "Mesto *",
+              "Kraj *",
+              "Telefón *",
+              "E-mail *",
+              "Potvrdenie e-mailu *",
+              "Firma",
+              "IČ DPH",
+              "Poznámky"
+            ],
+            "privacy": "Vyhlasujem, že som si prečítal/a informácie podľa nariadenia EÚ 2016/679",
+            "submit": "Odoslať",
+            "legal": "Údaje budú spracované v súlade s platnými predpismi."
+          },
+          "after": {
+            "title": "Rezervovať konzultáciu",
+            "steps": [
+              "Výber",
+              "Vaše údaje",
+              "Potvrdenie"
+            ],
+            "dayLabel": "Deň",
+            "days": [
+              "Po 8",
+              "Ut 9",
+              "St 10",
+              "Št 11"
+            ],
+            "timeLabel": "Čas",
+            "times": [
+              "9:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Meno",
+            "emailLabel": "E-mail",
+            "consent": "Súhlasím, aby ma v súvislosti s touto žiadosťou kontaktovali",
+            "submit": "Potvrdiť rezerváciu",
+            "reassure": "Potvrdzujúci e-mail dostanete okamžite, s odkazom na zmenu alebo zrušenie."
+          }
+        }
+      },
+      "dash": {
+        "title": "Klientska zóna: sledovanie vašich projektov",
+        "summary": "Dashboard slúži na to, aby za pár sekúnd odpovedal na otázku „kde sme?“. Vľavo tradičná tabuľka, vpravo tie isté informácie po prepracovaní.",
+        "goal": "Schváliť dodávku",
+        "task": "Nájdite projekt čakajúci na schválenie a kliknutím na tlačidlo ho schváľte.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Najprv odpoveď",
+            "d": "Tri čísla navrchu hneď odpovedajú na otázku „kde sme?“. Podrobnosti zostávajú k dispozícii nižšie, neprekrývajú odpoveď."
+          },
+          {
+            "id": "status",
+            "t": "Čitateľné stavy",
+            "d": "Štítok s textom a farbou (nikdy len farbou) namiesto kódov a buniek, ktoré treba lúštiť."
+          },
+          {
+            "id": "action",
+            "t": "Akcia je tam, kde ju potrebujete",
+            "d": "„Schváliť dodávku“ sa zobrazí pri projekte, ktorý ju potrebuje, veľké a s jasným textom."
+          },
+          {
+            "id": "density",
+            "t": "Menej stĺpcov, viac miesta",
+            "d": "Deväť stĺpcov sa zmení na tri, na ktorých skutočne záleží; zvyšok sa otvorí na požiadanie. Text nikdy neklesne pod 14 px."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Zoznam projektov",
+            "tabs": [
+              "Všetky",
+              "Aktívne",
+              "Uzavreté",
+              "Archív"
+            ],
+            "cols": [
+              "ID",
+              "Klient",
+              "Ref.",
+              "Stav",
+              "Začiatok",
+              "Koniec",
+              "Hod.",
+              "Cena",
+              "Akc."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi s.r.o.",
+                "A-12",
+                "PRIEB.",
+                "03/11",
+                "20/12",
+                "42",
+                "3 360 €",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi a. s.",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "1 440 €",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & spol.",
+                "A-14",
+                "DODAN.",
+                "01/10",
+                "30/11",
+                "66",
+                "5 280 €",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi s.r.o.",
+                "C-02",
+                "PRIEB.",
+                "15/11",
+                "31/01",
+                "12",
+                "960 €",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli s.r.o.",
+                "A-15",
+                "POZAST.",
+                "20/10",
+                "—",
+                "7",
+                "560 €",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Dobrý deň, Marco",
+            "sub": "Tu je prehľad stavu vašich projektov.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktívne projekty"
+              },
+              {
+                "n": "1",
+                "l": "Čaká na vás"
+              },
+              {
+                "n": "15. dec.",
+                "l": "Najbližší termín"
+              }
+            ],
+            "listTitle": "Vaše projekty",
+            "items": [
+              {
+                "t": "Prezentačný web",
+                "s": "Prebieha",
+                "k": "progress"
+              },
+              {
+                "t": "Rezervačná aplikácia",
+                "s": "Na schválenie",
+                "k": "review"
+              },
+              {
+                "t": "Newsletterová kampaň",
+                "s": "Dodané",
+                "k": "done"
+              }
+            ],
+            "approve": "Schváliť dodávku",
+            "details": "Podrobnosti"
+          }
+        }
+      }
+    }
   }
 }

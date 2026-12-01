@@ -25,7 +25,10 @@
     "pricing": "Fiyatlar",
     "informazioni": "Bilgi",
     "clientArea": "Müşteri alanı",
-    "internalArea": "Özel alan"
+    "internalArea": "Özel alan",
+    "resources": "Kaynaklar",
+    "examples": "Tasarım örnekleri",
+    "newsletter": "Bülten"
   },
   "hero": {
     "badge": "Yeni: Intel ve NVIDIA ortaklarıyla özel sunucular",
@@ -992,5 +995,467 @@
         "d": "Kendi stüdyomuzda çekilir"
       }
     ]
+  },
+  "newsletter": {
+    "kicker": "Bülten",
+    "title": "Tasarım, yazılım ve dijital büyüme. Ara sıra.",
+    "subtitle": "CORE829 ekibinin gerçekten işe yarayanlar hakkında yazdığı makaleler: dönüşüm sağlayan tasarım, ayakta kalan yazılım, zaman kazandıran otomasyonlar. Spam yok, dolgu yok.",
+    "whatTitle": "Neler alacaksınız",
+    "points": [
+      {
+        "t": "Her seferinde tek bir fikir",
+        "d": "Her sayı somut bir sorunla başlar ve hemen uygulayabileceğiniz bir çözümle biter."
+      },
+      {
+        "t": "Önce ve sonra",
+        "d": "Ayrıntılı incelenen tasarım örnekleri: ne değişiyor, neden değişiyor ve nasıl ölçülüyor."
+      },
+      {
+        "t": "Perde arkası",
+        "d": "Çalışırken kullandığımız yöntem, araçlar ve teknik tercihler; gereksiz jargon olmadan."
+      }
+    ],
+    "frequency": "Sıklık: ayda en fazla iki e-posta. İstediğiniz zaman tek tıkla abonelikten çıkabilirsiniz.",
+    "formLabel": "Bülten aboneliği",
+    "emailLabel": "E-posta adresiniz",
+    "emailPlaceholder": "ad@sirket.com",
+    "consent": "CORE829 SRL bültenini e-posta ile almayı kabul ediyorum. <privacy>Gizlilik politikasını</privacy> okudum; onayımı istediğim zaman geri çekebilirim.",
+    "submit": "Abone ol",
+    "submitting": "Gönderiliyor…",
+    "successTitle": "Gelen kutunuzu kontrol edin",
+    "successDesc": "{email} adresine bir e-posta gönderdik. Aboneliğinizi onaylamak için içindeki düğmeye tıklayın: onaylayana kadar size yazmayacağız.",
+    "errorInvalid": "Lütfen e-posta adresini kontrol edin: geçerli görünmüyor.",
+    "errorRate": "Art arda çok fazla deneme yapıldı. Bir dakika sonra tekrar deneyin.",
+    "errorConfig": "Hizmet şu anda kullanılamıyor. Bize şu adresten yazın:",
+    "errorGeneric": "Abonelik tamamlanamadı. Tekrar deneyin veya bize şu adresten yazın:",
+    "confirmTitle": "Aboneliğinizi onaylayın",
+    "confirmDesc": "Son bir adım: CORE829 bültenini almak istediğinizi onaylayın.",
+    "confirmButton": "Aboneliği onayla",
+    "confirmDone": "Abonelik onaylandı",
+    "confirmDoneDesc": "Teşekkürler! Bir sonraki sayıyı alacaksınız. Bu arada, işte en son makaleler.",
+    "unsubTitle": "Abonelikten çıkmak mı istiyorsunuz?",
+    "unsubDesc": "CORE829 bültenini almayı bırakacaksınız. Dilediğiniz zaman yeniden abone olabilirsiniz.",
+    "unsubButton": "Aboneliğimi iptal et",
+    "unsubDone": "Abonelikten çıktınız",
+    "unsubDoneDesc": "Artık bülteni almayacaksınız. Ayrılmanıza üzüldük: nedenini paylaşmak isterseniz bize yazın.",
+    "invalidTitle": "Bağlantı geçersiz veya süresi dolmuş",
+    "invalidDesc": "Bağlantı artık geçerli değil (onaylar 7 gün geçerlidir). Bülten sayfasından yeniden abone olabilirsiniz.",
+    "tryAgain": "Bültene dön",
+    "goBlog": "Blogu oku",
+    "footerTitle": "Bülten",
+    "footerDesc": "Tasarım, yazılım ve büyüme üzerine ayda bir e-posta.",
+    "postCtaTitle": "Bunu faydalı buldunuz mu?",
+    "postCtaDesc": "Yeni makaleler doğrudan gelen kutunuza gelsin."
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "İşe yarayan fikirler, iyi anlatılmış.",
+    "subtitle": "Tasarım, yazılım ve dijital büyüme: CORE829 ekibinin yazdığı, deneyebileceğiniz örneklerle dolu pratik makaleler.",
+    "searchLabel": "Makalelerde ara",
+    "searchPlaceholder": "Bir konu arayın…",
+    "tagsLabel": "Konuya göre filtrele",
+    "allTags": "Tümü",
+    "results": "{count, plural, =0 {Makale yok} one {# makale} other {# makale}}",
+    "noResults": "Aramanızla eşleşen makale yok. Başka bir terim deneyin veya “Tümü”nü seçin.",
+    "clear": "Filtreleri temizle",
+    "readMinutes": "{min} dk okuma",
+    "by": "yazan: {author}",
+    "published": "Yayın tarihi: {date}",
+    "updated": "Güncelleme tarihi: {date}",
+    "featured": "Öne çıkan",
+    "readArticle": "Makaleyi oku",
+    "toc": "Bu makalede",
+    "share": "Paylaş",
+    "copyLink": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "shareLinkedin": "LinkedIn'de paylaş",
+    "shareEmail": "E-posta ile gönder",
+    "shareNative": "Paylaş…",
+    "anchorCopy": "Bu bölümün bağlantısını kopyala",
+    "related": "Okumaya devam edin",
+    "backToBlog": "Tüm makaleler",
+    "englishNote": "Bu makaleler İngilizce yazılmıştır.",
+    "rss": "RSS akışı",
+    "breadcrumb": "Gezinti yolu",
+    "home": "Ana sayfa",
+    "ctaTitle": "Kendi web siteniz hakkında bir görüş ister misiniz?",
+    "ctaDesc": "En önemli sayfanıza birlikte bakalım ve önce neyi değiştireceğimizi söyleyelim.",
+    "ctaButton": "Konuşalım",
+    "examplesTitle": "Önce/sonra örneklerine göz atın",
+    "examplesButton": "Örnekleri aç"
+  },
+  "examples": {
+    "kicker": "Tasarım örnekleri",
+    "title": "Önce ve sonra: farkı görün, ölçün, deneyin.",
+    "subtitle": "Üç etkileşimli örnek, “geleneksel” bir web sitesini aynı içeriğin bizim tasarladığımız şekliyle karşılaştırır. Uydurma rakam yok: ölçümler canlı olarak, tarayıcınızda alınır.",
+    "disclaimer": "Örnekler, en yaygın hataları göstermek için hazırladığımız taslaklardır: gerçek şirketlerin siteleri değildir ve hiçbir rakibi temsil etmez.",
+    "caseOf": "Örnek {n} / {total}",
+    "before": "Önce",
+    "after": "Sonra",
+    "traditional": "Geleneksel site",
+    "core829": "CORE829 tasarımı",
+    "modeLabel": "Karşılaştırma modu",
+    "modeSlider": "Kaydırıcı",
+    "modeSide": "Yan yana",
+    "deviceLabel": "Cihaz",
+    "desktop": "Masaüstü",
+    "mobile": "Telefon",
+    "sliderLabel": "Önce ve sonra karşılaştırması: tutamacı hareket ettirin",
+    "sliderHelp": "Tutamacı sürükleyin veya klavyedeki ok tuşlarını kullanın.",
+    "pinsTitle": "Neden böyle tasarlandı",
+    "pinsHelp": "Tasarım kararını okumak için “Sonra” tasarımındaki numaralara dokunun.",
+    "pinLabel": "Tasarım kararı {n}: {title}",
+    "auditTitle": "Canlı ölçüldü",
+    "auditHelp": "İki taslağın kodundan, doğrudan tarayıcınızda okunan değerler. Referanslar: WCAG 2.2 ve Apple yönergeleri (dokunma hedefi).",
+    "metric": "Ölçüt",
+    "threshold": "Referans",
+    "pass": "Karşılıyor",
+    "fail": "Karşılamıyor",
+    "mContrast": "En düşük metin kontrastı",
+    "mContrastRef": "≥ 4,5:1 (WCAG 1.4.3)",
+    "mTap": "En küçük dokunma hedefi",
+    "mTapRef": "≥ 44 px (Apple), en az 24 px (WCAG 2.5.8)",
+    "mFont": "En küçük metin",
+    "mFontRef": "≥ 14 px önerilir",
+    "mCta": "Ekranın üst bölümündeki rakip ana eylemler",
+    "mCtaRef": "1 (tek bir ana eylem)",
+    "mFields": "Doldurulacak alanlar",
+    "mFieldsRef": "Yalnızca gerekenler (≤ 4)",
+    "mCols": "Tablodaki veri sütunları",
+    "mColsRef": "Yalnızca temel olanlar (≤ 4)",
+    "testTitle": "Kendiniz deneyin: tıklama testi",
+    "testIntro": "İki sürümde (rastgele sırayla) yapmanız gereken tek bir görev var. Ne kadar sürdüğünü ve kaç yanlış tıklama yaptığınızı ölçeriz. Test cihazınızda kalır: hiçbir yere veri gönderilmez.",
+    "testTask": "Göreviniz",
+    "testStart": "Testi başlat",
+    "testAgain": "Testi tekrarla",
+    "testStep": "Sürüm {n} / 2: doğru düğmeye mümkün olduğunca hızlı tıklayın.",
+    "testGo": "Başla",
+    "testRunning": "Sayaç çalışıyor. Doğru düğmeye tıklayın.",
+    "testResultsTitle": "Sonucunuz",
+    "testTime": "Süre",
+    "testMisses": "Yanlış tıklamalar",
+    "seconds": "{s} sn",
+    "testVerdictFaster": "CORE829 tasarımıyla daha hızlıydınız ({a} sn, diğerinde {b} sn) ve hata sayınız aynıydı veya daha azdı.",
+    "testVerdictSlower": "Bu kez süreler farklı çıktı ({a} sn, diğerinde {b} sn): tek bir test istatistik sayılmaz ve görevi zaten biliyordunuz. Testi tekrarlayın veya yukarıdaki ölçümlere bakın.",
+    "testCaveat": "Tek bir test istatistik sayılmaz: sitenizde gerçek insanlarla, gerçek cihazlarda ölçüm yaparız.",
+    "textAlt": "Sözlü açıklama",
+    "ctaTitle": "Bu karşılaştırmayı kendi sitenizde görmek ister misiniz?",
+    "ctaDesc": "En önemli sayfanızı analiz eder, nelerin değişeceğini ölçümler ve önce/sonra karşılaştırmasıyla gösteririz.",
+    "ctaButton": "Analiz talep et",
+    "embedOpen": "Tüm örnekleri aç",
+    "cases": {
+      "home": {
+        "title": "Bir hizmet şirketinin ana sayfası",
+        "summary": "Aynı içerik, iki tasarım: solda en yaygın hataları taşıyan “geleneksel” bir ana sayfa, sağda aynı sayfanın yeniden tasarlanmış hali.",
+        "goal": "Teklif iste",
+        "task": "Teklif isteme düğmesini bulun ve tıklayın.",
+        "pins": [
+          {
+            "id": "nav",
+            "t": "Kısa bir menü",
+            "d": "Sekiz yerine dört öğe: daha az seçenek, daha hızlı karar. Teklif talebi her zaman elinizin altında."
+          },
+          {
+            "id": "headline",
+            "t": "Müşteriyi anlatan bir başlık",
+            "d": "Okuyucunun ne kazandığını ve ne kadar hızlı kazandığını söyler; şirketin kaç yıldır var olduğunu değil. Çok yüksek kontrast, büyük punto."
+          },
+          {
+            "id": "cta",
+            "t": "Tek bir ana eylem",
+            "d": "Tek bir dolu, büyük düğme; alternatif ise bir metin bağlantısı. İki seçenek olduğunda doğru olanı belli olur."
+          },
+          {
+            "id": "proof",
+            "t": "Slogan değil, kanıt",
+            "d": "Genel ifadeler yerine üç somut, doğrulanabilir söz. Her blokta geniş bir dokunma alanı vardır."
+          }
+        ],
+        "m": {
+          "brand": "Orizzonte Servizi",
+          "before": {
+            "top": "Tel. 0123 456789 · info@orizzonte.example",
+            "menu": [
+              "Ana sayfa",
+              "Hakkımızda",
+              "Tarihçe",
+              "Hizmetler",
+              "Sektörler",
+              "Müşteriler",
+              "Haberler",
+              "İletişim"
+            ],
+            "headline": "1998'den beri işletmelere hizmet veriyoruz",
+            "sub": "Her iş ihtiyacı için bütünleşik çözümler, profesyonellik ve tutkuyla",
+            "ctas": [
+              "Bizi arayın",
+              "Kataloğu indirin",
+              "Bültene abone olun",
+              "Teklif isteyin",
+              "Üye alanı"
+            ],
+            "news": "Son haberler",
+            "items": [
+              "Yeni operasyon merkezi!",
+              "2026 Fuarı'ndayız",
+              "Yeni yıl tebrikleri"
+            ],
+            "follow": "Bizi takip edin:",
+            "slide": "Slayt 1 / 5"
+          },
+          "after": {
+            "menu": [
+              "Hizmetler",
+              "Projeler",
+              "Yöntem",
+              "İletişim"
+            ],
+            "navCta": "Teklif al",
+            "kicker": "İşletmeler için dijital hizmetler",
+            "headline": "Net bir teklif, lafı dolandırmadan",
+            "sub": "Şirketinizin dijital hizmetlerini tasarlıyor ve yönetiyoruz. İhtiyacınızı anlatın, size yazılı olarak yanıt verelim.",
+            "cta": "Teklif iste",
+            "secondary": "Nasıl çalıştığımızı görün",
+            "proof": [
+              {
+                "t": "Yazılı teklif",
+                "d": "Başlamadan önce net kalemler, süreler ve maliyetler."
+              },
+              {
+                "t": "Tek muhatap",
+                "d": "Projenizi bilen bir kişi."
+              },
+              {
+                "t": "Gizli maliyet yok",
+                "d": "Okuduğunuz, ödediğinizdir."
+              }
+            ]
+          }
+        }
+      },
+      "booking": {
+        "title": "Danışmanlık görüşmesi randevusu",
+        "summary": "Taleplerin çoğu bir randevu formunda kaybolur. Solda geleneksel bir form, sağda aynı formun yeniden tasarlanmış hali.",
+        "goal": "Randevuyu onayla",
+        "task": "Randevu bilgilerini doldurun ve onaylamak için son düğmeye tıklayın.",
+        "pins": [
+          {
+            "id": "labels",
+            "t": "Her zaman görünen etiketler",
+            "d": "Alan adı, siz yazarken bile alanın üstünde kalır. Geleneksel formda yazmaya başlar başlamaz kaybolur (gri bir yer tutucuydu)."
+          },
+          {
+            "id": "chips",
+            "t": "Tek dokunuşla seçin",
+            "d": "Tarih ve saat, açılıp kaydırılması gereken listeler yerine büyük düğmelerdir. Telefonda başparmakla kullanılır."
+          },
+          {
+            "id": "button",
+            "t": "Görebileceğiniz bir düğme",
+            "d": "En az 48 px yükseklikte; “Gönder” yerine ne olacağını söyleyen bir metin (“Randevuyu onayla”) taşır."
+          },
+          {
+            "id": "reassure",
+            "t": "Sonra ne olacak",
+            "d": "Belirsizliği ortadan kaldıran tek bir satır: onay hemen gelir ve değiştirilebilir veya iptal edilebilir."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "RANDEVU TALEBİ",
+            "intro": "Lütfen tüm alanları dikkatle doldurun. * ile işaretli alanlar yasa gereği zorunludur.",
+            "fields": [
+              "Ad *",
+              "Soyad *",
+              "Adres *",
+              "Posta kodu *",
+              "Şehir *",
+              "İl *",
+              "Telefon *",
+              "E-posta *",
+              "E-postayı doğrula *",
+              "Şirket",
+              "Vergi numarası",
+              "Notlar"
+            ],
+            "privacy": "AB 2016/679 sayılı Tüzük kapsamındaki aydınlatma metnini okuduğumu beyan ederim",
+            "submit": "Gönder",
+            "legal": "Veriler yürürlükteki mevzuata uygun olarak işlenecektir."
+          },
+          "after": {
+            "title": "Danışmanlık görüşmesi ayarlayın",
+            "steps": [
+              "Seçin",
+              "Bilgileriniz",
+              "Onayla"
+            ],
+            "dayLabel": "Gün",
+            "days": [
+              "Pzt 8",
+              "Sal 9",
+              "Çar 10",
+              "Per 11"
+            ],
+            "timeLabel": "Saat",
+            "times": [
+              "09:30",
+              "11:00",
+              "15:00"
+            ],
+            "nameLabel": "Ad",
+            "emailLabel": "E-posta",
+            "consent": "Bu talep hakkında benimle iletişime geçilmesini kabul ediyorum",
+            "submit": "Randevuyu onayla",
+            "reassure": "Hemen bir onay e-postası alacaksınız; içinde değiştirmek veya iptal etmek için bir bağlantı bulunur."
+          }
+        }
+      },
+      "dash": {
+        "title": "Müşteri alanı: projelerinizi takip edin",
+        "summary": "Bir panel, “neredeyiz?” sorusunu birkaç saniyede yanıtlamak için vardır. Solda geleneksel bir tablo, sağda aynı bilgilerin yeniden tasarlanmış hali.",
+        "goal": "Teslimatı onayla",
+        "task": "Onay bekleyen projeyi bulun ve onaylamak için düğmeye tıklayın.",
+        "pins": [
+          {
+            "id": "summary",
+            "t": "Önce yanıt",
+            "d": "Üstteki üç rakam “neredeyiz?” sorusunu hemen yanıtlar. Ayrıntılar yanıtın yerini almak yerine aşağıda erişilebilir kalır."
+          },
+          {
+            "id": "status",
+            "t": "Okunabilir durumlar",
+            "d": "Çözülmesi gereken kodlar ve hücreler yerine metin ve renk içeren bir etiket (asla yalnızca renk değil)."
+          },
+          {
+            "id": "action",
+            "t": "Eylem tam ihtiyaç duyduğunuz yerde",
+            "d": "“Teslimatı onayla”, onu gerektiren projenin yanında, büyük ve açık bir metinle görünür."
+          },
+          {
+            "id": "density",
+            "t": "Daha az sütun, daha çok alan",
+            "d": "Dokuz sütun, gerçekten önemli olan üçe iner; gerisi istendiğinde açılır. Metin hiçbir zaman 14 px'in altına düşmez."
+          }
+        ],
+        "m": {
+          "before": {
+            "title": "Proje listesi",
+            "tabs": [
+              "Tümü",
+              "Aktif",
+              "Kapalı",
+              "Arşiv"
+            ],
+            "cols": [
+              "ID",
+              "Müşteri",
+              "Ref.",
+              "Durum",
+              "Başl.",
+              "Bitiş",
+              "Saat",
+              "Maliyet",
+              "İşl."
+            ],
+            "rows": [
+              [
+                "0231",
+                "Bianchi Ltd",
+                "A-12",
+                "DEVAM",
+                "03/11",
+                "20/12",
+                "42",
+                "€ 3.360",
+                "✎ ✖"
+              ],
+              [
+                "0232",
+                "Verdi Inc",
+                "B-07",
+                "REV.",
+                "10/11",
+                "15/12",
+                "18",
+                "€ 1.440",
+                "✎ ✖"
+              ],
+              [
+                "0233",
+                "Neri & Co.",
+                "A-14",
+                "TESLİM",
+                "01/10",
+                "30/11",
+                "66",
+                "€ 5.280",
+                "✎ ✖"
+              ],
+              [
+                "0234",
+                "Rossi Ltd",
+                "C-02",
+                "DEVAM",
+                "15/11",
+                "31/01",
+                "12",
+                "€ 960",
+                "✎ ✖"
+              ],
+              [
+                "0235",
+                "Gialli Ltd",
+                "A-15",
+                "BEKLEME",
+                "20/10",
+                "—",
+                "7",
+                "€ 560",
+                "✎ ✖"
+              ]
+            ],
+            "approve": "✔"
+          },
+          "after": {
+            "hello": "Merhaba Marco",
+            "sub": "Projelerinizin son durumu burada.",
+            "stats": [
+              {
+                "n": "3",
+                "l": "Aktif projeler"
+              },
+              {
+                "n": "1",
+                "l": "Sizi bekliyor"
+              },
+              {
+                "n": "15 Ara",
+                "l": "Sonraki teslim tarihi"
+              }
+            ],
+            "listTitle": "Projeleriniz",
+            "items": [
+              {
+                "t": "Tanıtım web sitesi",
+                "s": "Devam ediyor",
+                "k": "progress"
+              },
+              {
+                "t": "Randevu uygulaması",
+                "s": "Onay bekliyor",
+                "k": "review"
+              },
+              {
+                "t": "Bülten kampanyası",
+                "s": "Teslim edildi",
+                "k": "done"
+              }
+            ],
+            "approve": "Teslimatı onayla",
+            "details": "Ayrıntılar"
+          }
+        }
+      }
+    }
   }
 }

@@ -34,17 +34,33 @@ import "../globals.css";
 // l'intero sito ricadrebbe su Times New Roman (era il comportamento precedente).
 // Rispetto ad Andromedia (solo italiano) qui i subset sono ampliati: il sito ha 24 lingue e
 // latin-ext / cirillico / greco evitano caratteri mancanti. CJK ecc. ricadono sui font di sistema.
+// Prestazioni: il subset latino è precaricato (serve a quasi tutte le pagine); latin-ext, cirillico e greco stanno in
+// una seconda istanza SENZA precaricamento: il browser scarica ciascun file solo se la pagina usa davvero quei caratteri
+// (unicode-range). Nello stack font la seconda famiglia segue la prima (vedi globals.css).
 const inter = Inter({
   variable: "--font-inter",
-  subsets: ["latin", "latin-ext", "cyrillic", "greek"],
+  subsets: ["latin"],
   display: "swap",
+});
+const interExt = Inter({
+  variable: "--font-inter-ext",
+  subsets: ["latin-ext", "cyrillic", "greek"],
+  display: "swap",
+  preload: false,
 });
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
   weight: ["400", "500"],
   display: "swap",
+});
+const jetbrainsMonoExt = JetBrains_Mono({
+  variable: "--font-jetbrains-mono-ext",
+  subsets: ["cyrillic"],
+  weight: ["400", "500"],
+  display: "swap",
+  preload: false,
 });
 
 export function generateStaticParams() {
@@ -129,10 +145,16 @@ export default async function LocaleLayout({
   const { announcement } = await getPortalConfig();
 
   return (
-    <html lang={locale} className={`${inter.variable} ${jetbrainsMono.variable}`}>
+    <html lang={locale} className={`${inter.variable} ${interExt.variable} ${jetbrainsMono.variable} ${jetbrainsMonoExt.variable}`}>
       <head>
         {/* Google tag (gtag.js) — Consent Mode v2: negato finché l'utente non acconsente */}
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
+        {/* gtag.js si carica a pagina finita e a browser libero (~180 KB): non compete con il primo rendering. Gli eventi
+            in coda nel dataLayer partono appena il tag è pronto. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.addEventListener('load',function(){var l=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s)};'requestIdleCallback' in window?requestIdleCallback(l,{timeout:3000}):setTimeout(l,1500)})`,
+          }}
+        />
         <script
           dangerouslySetInnerHTML={{
             __html: googleTagBootstrap(CONSENT_STORAGE_KEY, CONSENT_VERSION),

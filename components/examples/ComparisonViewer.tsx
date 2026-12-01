@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { ChevronsLeftRight, Monitor, Smartphone } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -124,13 +124,22 @@ export default function ComparisonViewer({ caseId, embedded = false, index, tota
   const [pos, setPos] = useState(50);
   const [active, setActive] = useState<string | null>(null);
   const [scale, setScale] = useState(1);
+  const [stageW, setStageW] = useState(0);
   const [measures, setMeasures] = useState<{ before?: Measures; after?: Measures }>({});
   const [pinPos, setPinPos] = useState<PinPos>({});
   const beforeRef = useRef<HTMLDivElement>(null);
   const afterRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
-  const onScale = useCallback((s: number) => setScale(s), []);
+  const onScale = useCallback((s: number) => {
+    setScale(s);
+    setStageW(stageRef.current?.clientWidth ?? 0);
+  }, []);
   const pins = (t.raw(`cases.${caseId}.pins`) as Pin[]) ?? [];
+
+  // Su schermi stretti il mockup «computer» scalato diventerebbe illeggibile: parte direttamente la versione telefono.
+  useEffect(() => {
+    if (window.matchMedia("(max-width: 639px)").matches) setDevice("mobile");
+  }, []);
 
   // Misure e posizione dei numeri: dopo ogni cambio di dispositivo/modalità/lingua e quando i caratteri sono pronti.
   useLayoutEffect(() => {
@@ -174,6 +183,8 @@ export default function ComparisonViewer({ caseId, embedded = false, index, tota
         const left = Math.min(Math.max((at.x + at.w) * scale - 6, 16), (device === "mobile" ? 390 : 1080) * scale - 16);
         const top = Math.max(at.y * scale + 6, 16);
         const on = active === p.id;
+        // Nel cursore i numeri si riferiscono al «Dopo»: sopra la parte ancora coperta dal «Prima» restano visibili ma attenuati.
+        const covered = mode === "slider" && stageW > 0 && (left / stageW) * 100 < pos;
         return (
           <button
             key={p.id}
@@ -183,6 +194,7 @@ export default function ComparisonViewer({ caseId, embedded = false, index, tota
             onClick={() => setActive(on ? null : p.id)}
             style={{ left, top }}
             className={cn(
+              covered && !on && "opacity-40",
               "absolute z-20 flex h-8 w-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-white text-sm font-bold shadow-lg transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground",
               on ? "scale-125 bg-foreground text-background" : "bg-accent text-ink hover:scale-110"
             )}
@@ -195,7 +207,7 @@ export default function ComparisonViewer({ caseId, embedded = false, index, tota
   );
 
   const label = (text: string, side: "left" | "right") => (
-    <span className={cn("pointer-events-none absolute top-3 z-10 rounded-full bg-foreground/85 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-background", side === "left" ? "left-3" : "right-3")}>{text}</span>
+    <span className={cn("pointer-events-none absolute bottom-3 z-10 rounded-full bg-foreground/85 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.14em] text-background", side === "left" ? "left-3" : "right-3")}>{text}</span>
   );
 
   const Title = embedded ? "p" : "h2";
@@ -259,12 +271,16 @@ export default function ComparisonViewer({ caseId, embedded = false, index, tota
                     onPointerMove={(e) => {
                       if (e.buttons) setFromPointer(e);
                     }}
-                    style={{ left: `${pos}%`, touchAction: "none" }}
-                    className="absolute inset-y-0 z-10 flex w-11 -translate-x-1/2 cursor-ew-resize items-center justify-center focus-visible:outline-none"
+                    style={{ touchAction: "pan-y" }}
+                    className="group absolute inset-0 z-10 cursor-ew-resize focus-visible:outline-none"
                   >
-                    <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-white shadow-[0_0_0_1px_rgba(20,20,22,0.35)]" />
-                    <span className="relative flex h-11 w-11 items-center justify-center rounded-full border-2 border-white bg-foreground text-background shadow-lg group-focus-visible:ring-2">
-                      <ChevronsLeftRight aria-hidden className="h-5 w-5" />
+                    <span aria-hidden className="pointer-events-none absolute inset-y-0 w-0.5 -translate-x-1/2 bg-white shadow-[0_0_0_1px_rgba(20,20,22,0.35)]" style={{ left: `${pos}%` }} />
+                    <span
+                      aria-hidden
+                      className="pointer-events-none absolute top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-white bg-foreground text-background shadow-lg group-focus-visible:ring-4 group-focus-visible:ring-accent"
+                      style={{ left: `${pos}%` }}
+                    >
+                      <ChevronsLeftRight className="h-5 w-5" />
                     </span>
                   </div>
                 </>

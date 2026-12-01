@@ -26,6 +26,28 @@ type Texts = Record<string, unknown>;
 const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
 const str = (v: unknown): string => (typeof v === "string" ? v : "");
 
+const ACCENT = "#ff2743";
+
+/** Icona di spunta decorativa (SVG inline: nessuna immagine da caricare). */
+function Check({ size = 22, bg = ACCENT, fg = "#141416" }: { size?: number; bg?: string; fg?: string }) {
+  return (
+    <span aria-hidden style={{ width: size, height: size, borderRadius: 999, background: bg, display: "inline-flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+      <svg width={size * 0.55} height={size * 0.55} viewBox="0 0 12 12" fill="none" stroke={fg} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M2.5 6.5l2.3 2.3L9.5 3.7" />
+      </svg>
+    </span>
+  );
+}
+
+/** Mini grafico decorativo (andamento in crescita). */
+function Spark({ w = 88, h = 28, d = "M2 22 L18 17 L32 19 L48 11 L64 13 L86 4" }: { w?: number; h?: number; d?: string }) {
+  return (
+    <svg aria-hidden width={w} height={h} viewBox={`0 0 ${w} ${h}`} fill="none" style={{ display: "block" }}>
+      <path d={d} stroke={ACCENT} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 /* ═══════════════════════════ HOME ═══════════════════════════ */
 
 function HomeBefore({ m, x }: M & { x: Texts }) {
@@ -101,7 +123,15 @@ function HomeAfter({ m, x }: M & { x: Texts }) {
   const menu = arr<string>(after.menu);
   const proof = arr<{ t: string; d: string }>(after.proof);
   return (
-    <div style={{ fontFamily: "Inter, system-ui, sans-serif", background: "#f8f8f8", color: "#141416" }} className="h-full overflow-hidden">
+    <div
+      style={{ fontFamily: "Inter, system-ui, sans-serif", background: "radial-gradient(60% 55% at 88% 6%, rgba(255,39,67,0.13), rgba(248,248,248,0) 70%), #f8f8f8", color: "#141416", position: "relative" }}
+      className="h-full overflow-hidden"
+    >
+      {!m && (
+        <span aria-hidden style={{ position: "absolute", right: -70, top: 120, width: 420, height: 420, borderRadius: 999, border: "46px solid rgba(20,20,22,0.045)" }}>
+          <span style={{ position: "absolute", left: -150, top: 90, width: 300, height: 300, borderRadius: 999, border: "46px solid rgba(255,39,67,0.10)" }} />
+        </span>
+      )}
       <div data-pin="nav" className="flex items-center justify-between" style={{ padding: m ? "10px 16px" : "14px 40px", minHeight: 72 }}>
         <span data-text style={{ fontWeight: 600, fontSize: 18, letterSpacing: "-0.02em" }}>{str(x.brand)}</span>
         <div className="flex items-center" style={{ gap: m ? 0 : 8 }}>
@@ -117,14 +147,18 @@ function HomeAfter({ m, x }: M & { x: Texts }) {
         </div>
       </div>
       <div style={{ padding: m ? "28px 20px 24px" : "56px 40px 40px" }}>
-        <p data-text style={{ fontSize: 14, color: "#58585d", fontWeight: 500, letterSpacing: "0.02em" }}>{str(after.kicker)}</p>
+        <p data-text style={{ fontSize: 14, color: "#58585d", fontWeight: 500, letterSpacing: "0.02em", display: "flex", alignItems: "center", gap: 8 }}>
+          <span aria-hidden style={{ width: 8, height: 8, borderRadius: 999, background: ACCENT, display: "inline-block" }} />
+          {str(after.kicker)}
+        </p>
         <h3 data-pin="headline" data-text style={{ fontSize: m ? 32 : 52, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.03em", marginTop: 12, maxWidth: 760, display: "inline-block" }}>
           {str(after.headline)}
         </h3>
         <p data-text style={{ fontSize: m ? 16 : 19, lineHeight: 1.55, color: "#58585d", marginTop: 16, maxWidth: 620 }}>{str(after.sub)}</p>
         <div className="flex flex-wrap items-center" style={{ gap: 12, marginTop: 28 }}>
-          <span data-pin="cta" data-cta data-tap data-text data-goal className="inline-flex items-center justify-center" style={{ fontSize: 17, fontWeight: 600, minHeight: 56, padding: "0 32px", borderRadius: 999, background: "#ff2743", color: "#141416", cursor: "pointer" }}>
+          <span data-pin="cta" data-cta data-tap data-text data-goal className="inline-flex items-center justify-center" style={{ fontSize: 17, fontWeight: 600, minHeight: 56, padding: "0 32px", borderRadius: 999, background: ACCENT, color: "#141416", cursor: "pointer", gap: 10, boxShadow: "0 10px 24px -10px rgba(255,39,67,0.65)" }}>
             {str(after.cta)}
+            <svg aria-hidden width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#141416" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
           </span>
           <span data-tap data-text className="inline-flex items-center" style={{ fontSize: 16, minHeight: 44, padding: "0 8px", textDecoration: "underline", textUnderlineOffset: 4 }}>
             {str(after.secondary)}
@@ -133,9 +167,12 @@ function HomeAfter({ m, x }: M & { x: Texts }) {
       </div>
       <div data-pin="proof" className="grid" style={{ gridTemplateColumns: m ? "1fr" : "repeat(3, 1fr)", gap: 12, padding: m ? "0 20px" : "0 40px" }}>
         {proof.slice(0, m ? 2 : 3).map((p) => (
-          <div key={p.t} style={{ background: "#ffffff", border: "1px solid #e2e2e4", borderRadius: 20, padding: m ? "14px 16px" : "20px 22px" }}>
-            <div data-text style={{ fontSize: 17, fontWeight: 600 }}>{p.t}</div>
-            <div data-text style={{ fontSize: 15, color: "#58585d", marginTop: 4, lineHeight: 1.5 }}>{p.d}</div>
+          <div key={p.t} className="flex items-start" style={{ background: "#ffffff", border: "1px solid #e2e2e4", borderRadius: 20, padding: m ? "14px 16px" : "20px 22px", gap: 14, boxShadow: "0 18px 36px -26px rgba(20,20,22,0.35)", position: "relative" }}>
+            <Check />
+            <div>
+              <div data-text style={{ fontSize: 17, fontWeight: 600 }}>{p.t}</div>
+              <div data-text style={{ fontSize: 15, color: "#58585d", marginTop: 4, lineHeight: 1.5 }}>{p.d}</div>
+            </div>
           </div>
         ))}
       </div>
@@ -193,8 +230,13 @@ function BookingAfter({ m, x }: M & { x: Texts }) {
   const input: CSSProperties = { minHeight: 48, border: "1px solid #8a8a90", borderRadius: 14, background: "#fff", padding: "0 14px", fontSize: 16, color: "#58585d" };
   return (
     <div style={{ fontFamily: "Inter, system-ui, sans-serif", background: "#f8f8f8", color: "#141416" }} className="h-full overflow-hidden">
-      <div style={{ margin: m ? "14px 12px" : "20px auto", maxWidth: 640, background: "#fff", border: "1px solid #e2e2e4", borderRadius: 28, padding: m ? "20px 18px" : "28px 36px" }}>
+      <div style={{ margin: m ? "14px 12px" : "20px auto", maxWidth: 640, background: "#fff", border: "1px solid #e2e2e4", borderRadius: 28, padding: m ? "20px 18px" : "28px 36px", boxShadow: "0 30px 60px -40px rgba(20,20,22,0.45)" }}>
         <h3 data-text style={{ fontSize: m ? 24 : 28, fontWeight: 600, letterSpacing: "-0.02em" }}>{str(a.title)}</h3>
+        <div aria-hidden className="flex" style={{ gap: 6, marginTop: 14 }}>
+          {steps.map((s, i) => (
+            <span key={s} style={{ height: 6, flex: 1, borderRadius: 999, background: i === 0 ? ACCENT : "#e2e2e4" }} />
+          ))}
+        </div>
         <ol className="flex" style={{ gap: m ? 10 : 18, marginTop: 10 }}>
           {steps.map((s, i) => (
             <li key={s} data-text style={{ fontSize: 14, color: i === 0 ? "#141416" : "#58585d", fontWeight: i === 0 ? 600 : 400 }}>
@@ -206,13 +248,13 @@ function BookingAfter({ m, x }: M & { x: Texts }) {
           <div data-pin="labels" data-text style={{ fontSize: 14, fontWeight: 600, marginBottom: 6, display: "inline-block" }}>{str(a.dayLabel)}</div>
           <div data-pin="chips" className="flex flex-wrap" style={{ gap: 8 }}>
             {days.slice(0, m ? 3 : 4).map((d, i) => (
-              <span key={d} data-tap data-text className="inline-flex items-center" style={chip(i === 1)}>{d}</span>
+              <span key={d} data-tap data-text className="inline-flex items-center" style={{ ...chip(i === 1), gap: 8 }}>{i === 1 && <Check size={20} bg={ACCENT} />}{d}</span>
             ))}
           </div>
           <div data-text style={{ fontSize: 14, fontWeight: 600, margin: "12px 0 6px" }}>{str(a.timeLabel)}</div>
           <div className="flex flex-wrap" style={{ gap: 8 }}>
             {times.map((tm, i) => (
-              <span key={tm} data-tap data-text className="inline-flex items-center" style={chip(i === 0)}>{tm}</span>
+              <span key={tm} data-tap data-text className="inline-flex items-center" style={{ ...chip(i === 0), gap: 8 }}>{i === 0 && <Check size={20} bg={ACCENT} />}{tm}</span>
             ))}
           </div>
         </div>
@@ -229,7 +271,7 @@ function BookingAfter({ m, x }: M & { x: Texts }) {
           <span data-text style={{ fontSize: 14, color: "#58585d" }}>{str(a.consent)}</span>
         </label>
         <div style={{ marginTop: 16 }}>
-          <span data-pin="button" data-cta data-tap data-goal data-text className="flex items-center justify-center" style={{ minHeight: 56, borderRadius: 999, background: "#ff2743", color: "#141416", fontSize: 17, fontWeight: 600, cursor: "pointer", width: m ? "100%" : 320 }}>
+          <span data-pin="button" data-cta data-tap data-goal data-text className="flex items-center justify-center" style={{ minHeight: 56, borderRadius: 999, background: ACCENT, color: "#141416", fontSize: 17, fontWeight: 600, cursor: "pointer", width: m ? "100%" : 320, boxShadow: "0 10px 24px -10px rgba(255,39,67,0.65)" }}>
             {str(a.submit)}
           </span>
         </div>
@@ -320,7 +362,10 @@ function DashAfter({ m, x }: M & { x: Texts }) {
       <div data-pin="summary" className="grid" style={{ gridTemplateColumns: m ? "repeat(3, 1fr)" : "repeat(3, 1fr)", gap: m ? 8 : 14, padding: m ? "8px 16px" : "10px 40px" }}>
         {stats.map((s) => (
           <div key={s.l} style={{ background: "#fff", border: "1px solid #e2e2e4", borderRadius: 20, padding: m ? "12px 10px" : "18px 20px" }}>
-            <div data-text style={{ fontSize: m ? 22 : 34, fontWeight: 600, letterSpacing: "-0.02em" }}>{s.n}</div>
+            <div className="flex items-end justify-between" style={{ gap: 8 }}>
+              <div data-text style={{ fontSize: m ? 22 : 34, fontWeight: 600, letterSpacing: "-0.02em" }}>{s.n}</div>
+              {!m && <Spark />}
+            </div>
             <div data-text style={{ fontSize: m ? 14 : 15, color: "#58585d", marginTop: 2, lineHeight: 1.3 }}>{s.l}</div>
           </div>
         ))}
@@ -331,11 +376,12 @@ function DashAfter({ m, x }: M & { x: Texts }) {
           {items.map((it, idx) => (
             <div key={it.t} className="flex flex-wrap items-center justify-between" style={{ background: "#fff", border: "1px solid #e2e2e4", borderRadius: 20, padding: m ? "10px 14px" : "12px 20px", gap: 8 }}>
               <div className="flex items-center" style={{ gap: 12 }}>
+                <span aria-hidden style={{ width: 36, height: 36, borderRadius: 999, background: idx % 2 ? "#141416" : "#e7e7ea", color: idx % 2 ? "#f8f8f8" : "#141416", fontSize: 15, fontWeight: 600, display: "inline-flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{it.t.charAt(0)}</span>
                 <span {...(idx === 0 ? { "data-col": "" } : {})} data-text style={{ fontSize: 17, fontWeight: 600 }}>{it.t}</span>
                 <span {...(it.k === "review" ? { "data-pin": "status" } : {})} {...(idx === 0 ? { "data-col": "" } : {})} data-text style={{ fontSize: 14, fontWeight: 600, padding: "4px 12px", borderRadius: 999, ...chipStyle(it.k) }}>{it.s}</span>
               </div>
               {it.k === "review" ? (
-                <span data-pin="action" data-cta data-tap data-goal data-text className="inline-flex items-center justify-center" style={{ minHeight: 48, padding: "0 22px", borderRadius: 999, background: "#ff2743", color: "#141416", fontSize: 16, fontWeight: 600, cursor: "pointer" }}>
+                <span data-pin="action" data-cta data-tap data-goal data-text className="inline-flex items-center justify-center" style={{ minHeight: 48, padding: "0 22px", borderRadius: 999, background: ACCENT, color: "#141416", fontSize: 16, fontWeight: 600, cursor: "pointer", boxShadow: "0 10px 24px -10px rgba(255,39,67,0.65)" }}>
                   {str(a.approve)}
                 </span>
               ) : (

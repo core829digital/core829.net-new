@@ -29,7 +29,10 @@ export default function ScaledBox({
     const el = outer.current;
     if (!el) return;
     const update = () => {
-      const s = Math.min(1, Math.max(0.2, el.clientWidth / v.w));
+      // La scala riempie esattamente la larghezza dello stage (anche > 1): così il taglio del cursore, che è in %,
+      // coincide con la maniglia e non restano strisce vuote ai lati.
+      const w = el.getBoundingClientRect().width;
+      const s = Math.max(0.2, w / v.w);
       setScale(s);
       onScale?.(s);
     };

@@ -958,7 +958,10 @@
     "errorDesc": "Lütfen tekrar deneyin veya doğrudan hello@core829.net adresine yazın.",
     "errorMailCta": "Bize e-posta gönderin",
     "validationRequired": "Bu alan zorunludur",
-    "validationEmail": "Geçerli bir e-posta adresi girin"
+    "validationEmail": "Geçerli bir e-posta adresi girin",
+    "serviceAi": "İşletmeler için yapay zekâ",
+    "serviceEvents": "Etkinlikler için fotoğraf ve video",
+    "serviceCustom": "Kişiye özel analiz"
   },
   "errorPage": {
     "kicker": "Hata",

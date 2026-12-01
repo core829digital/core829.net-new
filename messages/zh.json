@@ -958,7 +958,10 @@
     "errorDesc": "请重试，或直接发邮件至 hello@core829.net。",
     "errorMailCta": "改用电子邮件联系",
     "validationRequired": "此字段为必填项",
-    "validationEmail": "请输入有效的电子邮箱地址"
+    "validationEmail": "请输入有效的电子邮箱地址",
+    "serviceAi": "企业AI",
+    "serviceEvents": "活动摄影与视频",
+    "serviceCustom": "定制分析"
   },
   "errorPage": {
     "kicker": "错误",

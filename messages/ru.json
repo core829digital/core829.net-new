@@ -958,7 +958,10 @@
     "errorDesc": "Попробуйте ещё раз или напишите нам напрямую на hello@core829.net.",
     "errorMailCta": "Написать на email",
     "validationRequired": "Это поле обязательно",
-    "validationEmail": "Введите корректный адрес электронной почты"
+    "validationEmail": "Введите корректный адрес электронной почты",
+    "serviceAi": "ИИ для бизнеса",
+    "serviceEvents": "Фото и видео для мероприятий",
+    "serviceCustom": "Индивидуальный анализ"
   },
   "errorPage": {
     "kicker": "Ошибка",

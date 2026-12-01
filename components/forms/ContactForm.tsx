@@ -157,6 +157,9 @@ export default function ContactForm() {
                 {tServices(`${s.index}.title`)}
               </option>
             ))}
+            <option value="ai">{t("serviceAi")}</option>
+            <option value="events">{t("serviceEvents")}</option>
+            <option value="custom">{t("serviceCustom")}</option>
           </select>
         </div>
         <div className="sm:col-span-2">

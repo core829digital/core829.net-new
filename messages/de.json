@@ -1235,7 +1235,10 @@
     "errorDesc": "Bitte versuchen Sie es erneut oder schreiben Sie uns direkt an hello@core829.net.",
     "errorMailCta": "Stattdessen per E-Mail schreiben",
     "validationRequired": "Dieses Feld ist erforderlich",
-    "validationEmail": "Geben Sie eine gültige E-Mail-Adresse ein"
+    "validationEmail": "Geben Sie eine gültige E-Mail-Adresse ein",
+    "serviceAi": "KI für Unternehmen",
+    "serviceEvents": "Foto & Video für Events",
+    "serviceCustom": "Individuelle Analyse"
   },
   "errorPage": {
     "kicker": "Fehler",

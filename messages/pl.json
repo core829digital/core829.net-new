@@ -1231,7 +1231,10 @@
     "errorDesc": "Spróbuj ponownie lub napisz bezpośrednio na hello@core829.net.",
     "errorMailCta": "Napisz do nas e-mail",
     "validationRequired": "To pole jest wymagane",
-    "validationEmail": "Podaj prawidłowy adres e-mail"
+    "validationEmail": "Podaj prawidłowy adres e-mail",
+    "serviceAi": "AI dla firm",
+    "serviceEvents": "Foto i wideo na wydarzenia",
+    "serviceCustom": "Analiza na zamówienie"
   },
   "errorPage": {
     "kicker": "Błąd",

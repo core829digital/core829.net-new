@@ -20,7 +20,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
   }
 
-  let body: { email?: unknown; consent?: unknown; website?: unknown; locale?: unknown };
+  let body: { email?: unknown; consent?: unknown; website?: unknown; locale?: unknown; source?: unknown };
   try {
     body = await request.json();
   } catch {
@@ -49,7 +49,8 @@ export async function POST(request: NextRequest) {
   }
 
   const locale = validLocale(body.locale, locales);
-  const token = createToken({ e: email, a: "confirm", l: locale, ttlSeconds: CONFIRM_TTL_SECONDS }, cfg.secret);
+  const source = typeof body.source === "string" && /^[a-z0-9:_-]{1,60}$/i.test(body.source) ? body.source : undefined;
+  const token = createToken({ e: email, a: "confirm", l: locale, ...(source ? { s: source } : {}), ttlSeconds: CONFIRM_TTL_SECONDS }, cfg.secret);
   const { subject, html, text } = buildConfirmEmail(locale, confirmUrl(locale, token));
 
   try {

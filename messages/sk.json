@@ -958,7 +958,10 @@
     "errorDesc": "Skúste to prosím znova, alebo nám napíšte priamo na hello@core829.net.",
     "errorMailCta": "Napíšte nám e-mail",
     "validationRequired": "Toto pole je povinné",
-    "validationEmail": "Zadajte platnú e-mailovú adresu"
+    "validationEmail": "Zadajte platnú e-mailovú adresu",
+    "serviceAi": "AI pre firmy",
+    "serviceEvents": "Foto a video pre podujatia",
+    "serviceCustom": "Individuálna analýza"
   },
   "errorPage": {
     "kicker": "Chyba",

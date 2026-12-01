@@ -1246,7 +1246,10 @@
     "errorDesc": "Riprova, oppure scrivici direttamente a hello@core829.net.",
     "errorMailCta": "Scrivici via email",
     "validationRequired": "Campo obbligatorio",
-    "validationEmail": "Inserisci un indirizzo email valido"
+    "validationEmail": "Inserisci un indirizzo email valido",
+    "serviceAi": "AI per aziende",
+    "serviceEvents": "Foto e video per eventi",
+    "serviceCustom": "Analisi personalizzata"
   },
   "errorPage": {
     "kicker": "Errore",

@@ -1238,7 +1238,10 @@
     "errorDesc": "Te rugăm să încerci din nou sau să ne scrii direct la hello@core829.net.",
     "errorMailCta": "Scrie-ne prin e-mail",
     "validationRequired": "Acest câmp este obligatoriu",
-    "validationEmail": "Introdu o adresă de email validă"
+    "validationEmail": "Introdu o adresă de email validă",
+    "serviceAi": "AI pentru companii",
+    "serviceEvents": "Foto și video pentru evenimente",
+    "serviceCustom": "Analiză personalizată"
   },
   "errorPage": {
     "kicker": "Eroare",

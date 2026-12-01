@@ -958,7 +958,10 @@
     "errorDesc": "Δοκιμάστε ξανά ή γράψτε μας απευθείας στο hello@core829.net.",
     "errorMailCta": "Στείλτε μας email",
     "validationRequired": "Αυτό το πεδίο είναι υποχρεωτικό",
-    "validationEmail": "Εισαγάγετε έγκυρη διεύθυνση email"
+    "validationEmail": "Εισαγάγετε έγκυρη διεύθυνση email",
+    "serviceAi": "AI για επιχειρήσεις",
+    "serviceEvents": "Φωτογραφία και βίντεο για εκδηλώσεις",
+    "serviceCustom": "Εξατομικευμένη ανάλυση"
   },
   "errorPage": {
     "kicker": "Σφάλμα",

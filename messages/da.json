@@ -958,7 +958,10 @@
     "errorDesc": "Prøv igen, eller skriv direkte til hello@core829.net.",
     "errorMailCta": "Send os en e-mail",
     "validationRequired": "Dette felt er påkrævet",
-    "validationEmail": "Indtast en gyldig e-mailadresse"
+    "validationEmail": "Indtast en gyldig e-mailadresse",
+    "serviceAi": "AI til virksomheder",
+    "serviceEvents": "Foto og video til events",
+    "serviceCustom": "Skræddersyet analyse"
   },
   "errorPage": {
     "kicker": "Fejl",

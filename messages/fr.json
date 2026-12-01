@@ -1231,7 +1231,10 @@
     "errorDesc": "Veuillez réessayer, ou écrivez-nous directement à hello@core829.net.",
     "errorMailCta": "Écrivez-nous par e-mail",
     "validationRequired": "Ce champ est obligatoire",
-    "validationEmail": "Saisissez une adresse email valide"
+    "validationEmail": "Saisissez une adresse email valide",
+    "serviceAi": "IA pour les entreprises",
+    "serviceEvents": "Photo et vidéo pour événements",
+    "serviceCustom": "Analyse personnalisée"
   },
   "errorPage": {
     "kicker": "Erreur",

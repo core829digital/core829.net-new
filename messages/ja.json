@@ -958,7 +958,10 @@
     "errorDesc": "もう一度お試しいただくか、hello@core829.net まで直接ご連絡ください。",
     "errorMailCta": "メールで送信する",
     "validationRequired": "この項目は必須です",
-    "validationEmail": "有効なメールアドレスを入力してください"
+    "validationEmail": "有効なメールアドレスを入力してください",
+    "serviceAi": "企業向けAI",
+    "serviceEvents": "イベント向け写真・動画",
+    "serviceCustom": "カスタム分析"
   },
   "errorPage": {
     "kicker": "エラー",

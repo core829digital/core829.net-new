@@ -1,6 +1,7 @@
-import { NextRequest, NextResponse } from "next/server";
+import { after, NextRequest, NextResponse } from "next/server";
 import { getClientIp, isRateLimited } from "@/lib/rateLimit";
 import { verifyToken } from "@/lib/newsletter/token";
+import { postToPortal } from "@/lib/portalBridge";
 import { Resend, newsletterConfig, subscribeContact } from "@/lib/newsletter/server";
 
 export const runtime = "nodejs";
@@ -29,5 +30,7 @@ export async function POST(request: NextRequest) {
     console.error("[newsletter] conferma fallita", err);
     return NextResponse.json({ ok: false, error: "subscribe_failed" }, { status: 502 });
   }
+  // Copia nel portale (portal.core829.net → Sito → Iscritti). Non blocca né rompe la conferma se il portale non risponde.
+  after(() => postToPortal("/site/newsletter", { action: "subscribe", email: payload.e, locale: payload.l, source: payload.s }));
   return NextResponse.json({ ok: true });
 }

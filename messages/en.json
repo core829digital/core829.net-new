@@ -1246,7 +1246,10 @@
     "errorDesc": "Please try again, or write to us directly at hello@core829.net.",
     "errorMailCta": "Email us instead",
     "validationRequired": "This field is required",
-    "validationEmail": "Enter a valid email address"
+    "validationEmail": "Enter a valid email address",
+    "serviceAi": "AI for businesses",
+    "serviceEvents": "Photo & video for events",
+    "serviceCustom": "Custom analysis"
   },
   "errorPage": {
     "kicker": "Error",

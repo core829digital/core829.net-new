@@ -958,7 +958,10 @@
     "errorDesc": "Yritä uudelleen tai kirjoita suoraan osoitteeseen hello@core829.net.",
     "errorMailCta": "Lähetä meille sähköpostia",
     "validationRequired": "Tämä kenttä on pakollinen",
-    "validationEmail": "Anna kelvollinen sähköpostiosoite"
+    "validationEmail": "Anna kelvollinen sähköpostiosoite",
+    "serviceAi": "Tekoäly yrityksille",
+    "serviceEvents": "Valokuvaus ja video tapahtumiin",
+    "serviceCustom": "Räätälöity analyysi"
   },
   "errorPage": {
     "kicker": "Virhe",

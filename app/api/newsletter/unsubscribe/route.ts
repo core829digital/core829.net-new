@@ -1,6 +1,7 @@
-import { NextRequest, NextResponse } from "next/server";
+import { after, NextRequest, NextResponse } from "next/server";
 import { getClientIp, isRateLimited } from "@/lib/rateLimit";
 import { verifyToken } from "@/lib/newsletter/token";
+import { postToPortal } from "@/lib/portalBridge";
 import { Resend, newsletterConfig, unsubscribeContact } from "@/lib/newsletter/server";
 
 export const runtime = "nodejs";
@@ -34,5 +35,6 @@ export async function POST(request: NextRequest) {
     console.error("[newsletter] disiscrizione fallita", err);
     return NextResponse.json({ ok: false, error: "unsubscribe_failed" }, { status: 502 });
   }
+  after(() => postToPortal("/site/newsletter", { action: "unsubscribe", email: payload.e }));
   return NextResponse.json({ ok: true });
 }

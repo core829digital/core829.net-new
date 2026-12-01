@@ -958,7 +958,10 @@
     "errorDesc": "다시 시도하시거나 hello@core829.net으로 직접 문의해 주세요.",
     "errorMailCta": "이메일로 보내기",
     "validationRequired": "필수 입력 항목입니다",
-    "validationEmail": "유효한 이메일 주소를 입력하세요"
+    "validationEmail": "유효한 이메일 주소를 입력하세요",
+    "serviceAi": "기업용 AI",
+    "serviceEvents": "행사용 사진·영상",
+    "serviceCustom": "맞춤 분석"
   },
   "errorPage": {
     "kicker": "오류",

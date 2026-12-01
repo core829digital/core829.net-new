@@ -14,6 +14,8 @@ export interface NewsletterTokenPayload {
   a: NewsletterAction;
   /** Lingua della pagina da cui è partita la richiesta. */
   l: string;
+  /** Provenienza dell'iscrizione (pagina o blocco), solo lettere/numeri/:_-. Facoltativa. */
+  s?: string;
   /** Scadenza (secondi Unix); 0 = nessuna scadenza. */
   x: number;
 }

@@ -958,7 +958,10 @@
     "errorDesc": "Kérjük, próbálja újra, vagy írjon közvetlenül a hello@core829.net címre.",
     "errorMailCta": "Írjon nekünk e-mailt",
     "validationRequired": "Ez a mező kötelező",
-    "validationEmail": "Adjon meg egy érvényes e-mail-címet"
+    "validationEmail": "Adjon meg egy érvényes e-mail-címet",
+    "serviceAi": "MI vállalkozásoknak",
+    "serviceEvents": "Fotó és videó rendezvényekre",
+    "serviceCustom": "Egyedi elemzés"
   },
   "errorPage": {
     "kicker": "Hiba",

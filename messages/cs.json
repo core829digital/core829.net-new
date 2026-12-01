@@ -407,52 +407,60 @@
   },
   "privacy": {
     "title": "Zásady ochrany osobních údajů",
-    "updated": "Last updated: {date}",
-    "intro": "Tyto Zásady ochrany osobních údajů vysvětlují, jak společnost CORE829 SRL shromažďuje, používá a chrání osobní údaje, v plném souladu s GDPR (nařízení EU 2016/679) a rumunským zákonem č. 190/2018 o ochraně osobních údajů. Tyto zásady se vztahují na webové stránky core829.net a na všechny služby nabízené společností CORE829 SRL.",
+    "updated": "Poslední aktualizace: {date}",
+    "intro": "Tyto Zásady ochrany osobních údajů vysvětlují, jak společnost CORE829 SRL shromažďuje, používá a chrání osobní údaje při používání webových stránek core829.net, a to v plném souladu s nařízením GDPR (nařízení (EU) 2016/679) a rumunským zákonem č. 190/2018. Vztahují se rovněž na služby, na které stránky odkazují: rezervační systém na bookings.core829.net a klientský portál na portal.core829.net.",
     "sections": [
       {
         "title": "1. Správce údajů",
-        "body": "Společnost CORE829 SRL, se sídlem na adrese Str. Mihai Eminescu, 10, Roman, Rumunsko, zapsaná v obchodním rejstříku pod číslem J2026029428009, CUI/CIF 54616345, je správcem osobních údajů zpracovávaných prostřednictvím těchto webových stránek a svých služeb, v souladu s čl. 4 odst. 7 GDPR.\nSe správcem se můžete spojit e-mailem na adrese hello@core829.net nebo telefonicky na číslech +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, se sídlem na adrese Str. Mihai Eminescu, 10, Roman, Rumunsko, zapsaná v obchodním rejstříku pod č. J2026029428009, CUI/CIF 54616345, je správcem osobních údajů zpracovávaných prostřednictvím těchto webových stránek a souvisejících služeb ve smyslu čl. 4 bodu 7 GDPR.\nSprávce můžete kontaktovat e-mailem na adrese hello@core829.net nebo telefonicky na čísle +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Údaje, které shromažďujeme",
-        "body": "Shromažďujeme pouze údaje, které jsou nezbytně nutné pro účely popsané níže:\n- údaje, které nám dobrovolně poskytnete prostřednictvím kontaktních, poptávkových a konzultačních formulářů: jméno, e-mailová adresa, společnost, služba, o kterou máte zájem, odhadovaný rozpočet a obsah vaší zprávy;\n- údaje poskytované v rámci smluvního vztahu: fakturační údaje, fakturační adresa, daňové identifikační číslo, kontaktní údaje;\n- minimální technické údaje shromažďované automaticky: IP adresa, typ a verze prohlížeče, typ zařízení, navštívené stránky a časová razítka, používané výhradně pro zabezpečení a správný provoz webových stránek."
+        "body": "Shromažďujeme pouze údaje, které jsou nezbytně nutné pro níže popsané účely:\n- kontaktní, poptávkové a konzultační formuláře: jméno, e-mail, společnost, služba, o kterou máte zájem (včetně možnosti „analýza na míru“), orientační rozpočet, obsah vaší zprávy a jazyk stránky, kterou jste použili;\n- newsletter: e-mailová adresa, jazyk, stránka nebo blok, kde jste se přihlásili, a datum potvrzení;\n- rezervace provedené na bookings.core829.net: jméno, e-mail, zvolený termín, časové pásmo a případné poznámky, které doplníte;\n- smluvní vztah: fakturační údaje, fakturační adresa, DIČ, kontaktní údaje;\n- minimální technické údaje shromažďované automaticky naším poskytovatelem hostingu: IP adresa, typ a verze prohlížeče, typ zařízení, navštívené stránky a časové značky, používané pouze pro zabezpečení a řádné fungování stránek;\n- statistiky, pouze pokud přijmete analytické soubory cookie: údaje o používání shromažďované prostřednictvím Google Analytics a anonymní denní počítadla zobrazení stránek v našem back office, která neobsahují IP adresu ani identifikátor návštěvníka.\nInteraktivní designové ukázky na stránkách probíhají celé ve vašem prohlížeči: měření a test kliknutí nám nejsou odesílány."
       },
       {
         "title": "3. Účely zpracování",
-        "body": "Vaše osobní údaje jsou zpracovávány pro následující účely:\n- odpovídání na kontaktní a poptávkové žádosti a řízení předsmluvního vztahu;\n- poskytování a správa požadovaných služeb (Vlastní servery, Automatizace B2B, Webdesign, Webové aplikace, Spustitelný software, SEO indexace, Marketing 360° organický a placený);\n- fakturace, účetnictví a plnění zákonných povinností;\n- zabezpečení a zlepšování webových stránek a služeb;\n- zasílání obchodních sdělení pouze v případě, že jste udělili výslovný souhlas.\nVaše osobní údaje nikdy neprodáváme ani nepronajímáme třetím stranám."
+        "body": "Vaše osobní údaje jsou zpracovávány pro následující účely:\n- odpovídání na kontaktní a cenové poptávky a vedení předsmluvního vztahu;\n- poskytování a správa služeb, které požadujete (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, foto a video pro události);\n- zasílání newsletteru, a to pouze osobám, které se přihlásily a svou adresu potvrdily;\n- správa rezervací a zasílání potvrzovacích a připomínkových e-mailů;\n- fakturace, účetnictví a plnění zákonných povinností;\n- zabezpečení stránek a, pouze s vaším souhlasem, jejich měření a zlepšování.\nVaše osobní údaje nikdy neprodáváme ani je nepředáváme třetím stranám pro jejich vlastní účely."
       },
       {
         "title": "4. Právní základ",
-        "body": "Zpracování osobních údajů je založeno na následujících právních základech:\n- souhlas, který udělíte při odeslání formuláře nebo přihlášení k odběru sdělení (čl. 6 odst. 1 písm. a) GDPR);\n- plnění smlouvy nebo předsmluvní opatření přijatá na vaši žádost (čl. 6 odst. 1 písm. b) GDPR);\n- splnění zákonné povinnosti, které správce podléhá (čl. 6 odst. 1 písm. c) GDPR), např. účetních a daňových povinností;\n- oprávněný zájem správce na odpovídání na obchodní žádosti a zajištění bezpečnosti webových stránek (čl. 6 odst. 1 písm. f) GDPR)."
+        "body": "Zpracování se opírá o tyto právní základy:\n- váš souhlas: při přihlášení k odběru newsletteru (dvojí potvrzení, double opt-in: vaši adresu zpracováváme až po jejím potvrzení prostřednictvím odkazu, který vám zašleme) a při přijetí analytických souborů cookie (čl. 6 odst. 1 písm. a) GDPR);\n- plnění smlouvy nebo provedení opatření přijatých před uzavřením smlouvy na vaši žádost, včetně odpovídání na vaše požadavky a správy rezervací (čl. 6 odst. 1 písm. b) GDPR);\n- splnění právní povinnosti, například účetních a daňových předpisů (čl. 6 odst. 1 písm. c) GDPR);\n- oprávněný zájem správce na vyřizování obchodních požadavků a na zabezpečení stránek (čl. 6 odst. 1 písm. f) GDPR)."
       },
       {
-        "title": "5. Příjemci a zpracovatelé údajů",
-        "body": "Vaše osobní údaje mohou být předány, pouze pokud je to nezbytné a v minimálním nezbytném rozsahu, následujícím subjektům:\n- poskytovatelům hostingových, e-mailových a komunikačních služeb;\n- poskytovatelům platebních a fakturačních služeb;\n- profesním poradcům (právním, účetním) vázaným profesním tajemstvím;\n- příslušným veřejným orgánům, pokud to vyžaduje zákon.\nVšichni zpracovatelé jsou vázáni smlouvami o zpracování údajů (DPA) a údaje mohou zpracovávat pouze na základě našich písemných pokynů."
+        "title": "5. Newsletter",
+        "body": "Newsletter obdržíte pouze tehdy, pokud zadáte svou adresu do přihlašovacího formuláře a potvrdíte ji kliknutím na tlačítko v e-mailu, který vám zašleme. Bez potvrzení nejste přihlášeni a adresa není uložena v seznamu odběratelů.\nKaždý newsletter obsahuje odkaz pro odhlášení jedním kliknutím; můžete také napsat na hello@core829.net. Po odhlášení uchováváme vaši adresu označenou jako odhlášenou, a to pouze proto, abychom vás znovu neoslovili.\nOdběratelé jsou spravováni prostřednictvím našeho poskytovatele e-mailových služeb Resend a kopie seznamu je uložena v našem back office."
       },
       {
-        "title": "6. Mezinárodní předávání údajů",
-        "body": "Nepředáváme vaše osobní údaje mimo Evropský hospodářský prostor (EHP). Pokud třetí strany zpracovávají údaje v našem zastoupení, jsou vázány vhodnými smlouvami o zpracování údajů, a pokud dojde k předání mimo EHP, odpovídajícími zárukami podle kapitoly V GDPR."
+        "title": "6. Soubory cookie a analytika",
+        "body": "Stránky používají Google Consent Mode: dokud neprovedete svou volbu, je ukládání pro analytické a marketingové účely zakázáno a není nastaven žádný analytický soubor cookie. Svou volbu můžete v cookie liště přijmout, odmítnout nebo upravit. Pouze s vaším souhlasem s analytikou měříme návštěvnost prostřednictvím Google Analytics a počítáme zobrazené stránky v našem back office.\nNěkteré stránky obsahují widget hodnocení Trustpilot, službu třetí strany, která může zpracovávat technické údaje, například vaši IP adresu, podle vlastních zásad ochrany osobních údajů. Podrobnosti o jednotlivých souborech cookie naleznete v našich Zásadách používání souborů cookie."
       },
       {
-        "title": "7. Doba uchovávání údajů",
-        "body": "Osobní údaje shromážděné prostřednictvím formulářů jsou uchovávány pouze po dobu nezbytnou k vyřízení žádostí a k řízení případného smluvního vztahu, v každém případě ne déle, než vyžaduje zákon.\nÚčetní a daňové údaje jsou uchovávány po doby stanovené platnými právními předpisy. Po uplynutí doby uchovávání jsou údaje bezpečně vymazány nebo anonymizovány."
+        "title": "7. Příjemci a zpracovatelé",
+        "body": "Vaše osobní údaje mohou být, pouze je-li to nezbytné a v minimálním požadovaném rozsahu, sdíleny s:\n- našimi poskytovateli infrastruktury a softwaru: Vercel (hosting stránek), Convex (databáze našeho back office a klientského portálu), Resend (transakční e-maily a newsletter), Google (analytika, pouze s vaším souhlasem) a Trustpilot (widget hodnocení);\n- našimi interními systémy pro oznamování a řízení vztahů se zákazníky, které slouží k vyřizování vašich požadavků;\n- poskytovateli platebních a fakturačních služeb;\n- profesními poradci (právními, účetními) vázanými profesním tajemstvím;\n- příslušnými orgány veřejné moci, pokud to vyžaduje právní předpis.\nVšichni zpracovatelé jsou vázáni smlouvami o zpracování osobních údajů (DPA) a smějí údaje zpracovávat pouze na základě našich zdokumentovaných pokynů."
       },
       {
-        "title": "8. Vaše práva",
-        "body": "Podle GDPR máte právo:\n- na přístup ke svým osobním údajům (čl. 15);\n- na opravu nepřesných údajů (čl. 16);\n- na výmaz svých údajů (čl. 17);\n- na omezení zpracování (čl. 18);\n- na přenositelnost údajů (čl. 20);\n- vznést námitku proti zpracování (čl. 21);\n- kdykoli odvolat svůj souhlas, aniž by tím byla dotčena zákonnost zpracování založeného na souhlasu uděleném před jeho odvoláním.\nTato práva můžete uplatnit písemně na adrese hello@core829.net. Odpovíme do 30 dnů."
+        "title": "8. Předávání do třetích zemí",
+        "body": "Někteří naši poskytovatelé sídlí mimo Evropský hospodářský prostor nebo využívají infrastrukturu mimo něj, zejména ve Spojených státech. V těchto případech k předání dochází pouze na základě rozhodnutí Evropské komise o odpovídající ochraně (například EU-US Data Privacy Framework) nebo standardních smluvních doložek podle kapitoly V GDPR, spolu s vhodnými doplňkovými zárukami, je-li to zapotřebí."
       },
       {
-        "title": "9. Zabezpečení údajů",
-        "body": "Zavádíme vhodná technická a organizační opatření k ochraně vašich osobních údajů před neoprávněným přístupem, změnou, zveřejněním nebo zničením, v souladu s čl. 32 GDPR. Tato opatření zahrnují zabezpečenou komunikaci (HTTPS), řízení přístupu a pravidelné přezkumy našich bezpečnostních postupů."
+        "title": "9. Doba uchovávání údajů",
+        "body": "Požadavky odeslané prostřednictvím formulářů jsou uchovávány po dobu nezbytnou k odpovědi a ke správě případné vzniklé smlouvy, a v každém případě nejdéle 24 měsíců od posledního kontaktu, pokud právní předpis nevyžaduje delší dobu nebo pokud to není nutné k obhajobě práva.\nÚdaje z newsletteru jsou uchovávány do okamžiku odhlášení; výše popsaná značka odhlášení je uchovávána, aby vám nebyly zasílány další zprávy. Údaje o rezervacích jsou uchovávány po dobu nezbytnou k uskutečnění schůzky a navazujících činností, které z ní vyplývají.\nÚčetní a daňové údaje jsou uchovávány po dobu stanovenou právními předpisy. Po uplynutí doby uchovávání jsou údaje bezpečně vymazány nebo anonymizovány."
       },
       {
-        "title": "10. Změny těchto zásad",
-        "body": "Tyto Zásady ochrany osobních údajů mohou být čas od času aktualizovány. Jakékoli změny budou zveřejněny na této stránce s datem aktualizace. Doporučujeme vám tuto stránku pravidelně kontrolovat."
+        "title": "10. Vaše práva",
+        "body": "Podle GDPR máte právo:\n- na přístup ke svým osobním údajům (čl. 15);\n- na opravu nepřesných údajů (čl. 16);\n- na výmaz svých údajů (čl. 17);\n- na omezení zpracování (čl. 18);\n- na přenositelnost údajů (čl. 20);\n- vznést námitku proti zpracování (čl. 21);\n- kdykoli odvolat svůj souhlas, aniž by tím byla dotčena zákonnost zpracování založeného na souhlasu před jeho odvoláním; své volby týkající se souborů cookie můžete změnit v cookie liště a z odběru newsletteru se odhlásit prostřednictvím odkazu v každém e-mailu.\nTato práva můžete uplatnit písemně na adrese hello@core829.net. Odpovíme do 30 dnů."
       },
       {
-        "title": "11. Stížnosti",
-        "body": "Pokud se domníváte, že zpracování vašich osobních údajů porušuje GDPR, máte právo podat stížnost rumunskému Národnímu orgánu pro dohled nad zpracováním osobních údajů (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukurešť, Rumunsko, nebo dozorovému úřadu vašeho místa bydliště."
+        "title": "11. Zabezpečení údajů",
+        "body": "Přijímáme vhodná technická a organizační opatření k ochraně vašich osobních údajů před neoprávněným přístupem, změnou, zpřístupněním nebo zničením podle čl. 32 GDPR. Tato opatření zahrnují šifrovanou komunikaci (HTTPS), digitálně podepsanou komunikaci mezi webovými stránkami a naším back office, kontroly přístupu vyhrazené oprávněným pracovníkům a pravidelné přezkumy našich bezpečnostních postupů."
+      },
+      {
+        "title": "12. Změny těchto zásad",
+        "body": "Tyto Zásady ochrany osobních údajů mohou být čas od času aktualizovány. Každá změna bude zveřejněna na této stránce s datem aktualizace. Doporučujeme vám tuto stránku pravidelně kontrolovat."
+      },
+      {
+        "title": "13. Stížnosti",
+        "body": "Domníváte-li se, že zpracování vašich osobních údajů porušuje GDPR, máte právo podat stížnost u rumunského Národního dozorového úřadu pro zpracování osobních údajů (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukurešť, Rumunsko, nebo u dozorového úřadu v místě svého bydliště."
       }
     ]
   },

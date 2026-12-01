@@ -677,53 +677,61 @@
     "back": "Wróć na stronę główną"
   },
   "privacy": {
-    "title": "Polityka Prywatności",
-    "updated": "Last updated: {date}",
-    "intro": "Niniejsza Polityka Prywatności wyjaśnia, w jaki sposób firma CORE829 SRL gromadzi, wykorzystuje i chroni dane osobowe, w pełnej zgodności z RODO (rozporządzenie UE 2016/679) oraz rumuńską ustawą nr 190/2018 o ochronie danych osobowych. Polityka ta ma zastosowanie do strony internetowej core829.net oraz do wszystkich usług świadczonych przez CORE829 SRL.",
+    "title": "Polityka prywatności",
+    "updated": "Ostatnia aktualizacja: {date}",
+    "intro": "Niniejsza Polityka prywatności wyjaśnia, w jaki sposób CORE829 SRL gromadzi, wykorzystuje i chroni dane osobowe podczas korzystania ze strony internetowej core829.net, w pełnej zgodności z RODO (rozporządzenie (UE) 2016/679) oraz rumuńską ustawą nr 190/2018. Obejmuje ona również usługi, do których odsyła strona: system rezerwacji pod adresem bookings.core829.net oraz portal klienta pod adresem portal.core829.net.",
     "sections": [
       {
         "title": "1. Administrator danych",
-        "body": "CORE829 SRL, z siedzibą pod adresem Str. Mihai Eminescu, 10, Roman, Rumunia, zarejestrowana w rejestrze handlowym pod numerem J2026029428009, CUI/CIF 54616345, jest administratorem danych osobowych przetwarzanych za pośrednictwem tej strony internetowej oraz jej usług, zgodnie z art. 4 pkt 7 RODO.\nZ administratorem można skontaktować się pocztą elektroniczną pod adresem hello@core829.net lub telefonicznie pod numerami +40 766 668 482 / +39 375 946 8881."
+        "body": "CORE829 SRL, z siedzibą pod adresem Str. Mihai Eminescu, 10, Roman, Rumunia, wpisana do rejestru handlowego pod nr J2026029428009, CUI/CIF 54616345, jest administratorem danych osobowych przetwarzanych za pośrednictwem tej strony internetowej i jej usług, w rozumieniu art. 4 pkt 7 RODO.\nZ administratorem można skontaktować się pocztą elektroniczną pod adresem hello@core829.net lub telefonicznie pod numerem +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Dane, które gromadzimy",
-        "body": "Gromadzimy wyłącznie dane ściśle niezbędne do celów opisanych poniżej:\n- dane przekazywane dobrowolnie za pośrednictwem formularzy kontaktowych, formularzy zapytania ofertowego i konsultacyjnych: imię i nazwisko, adres e-mail, firma, interesująca usługa, szacowany budżet oraz treść wiadomości;\n- dane przekazywane w ramach stosunku umownego: dane do fakturowania, adres rozliczeniowy, numer NIP, dane kontaktowe;\n- minimalne dane techniczne gromadzone automatycznie: adres IP, typ i wersja przeglądarki, typ urządzenia, odwiedzone strony i znaczniki czasu, wykorzystywane wyłącznie w celu zapewnienia bezpieczeństwa i prawidłowego działania strony internetowej."
+        "body": "Gromadzimy wyłącznie dane bezwzględnie niezbędne do celów opisanych poniżej:\n- formularze kontaktowe, wyceny i konsultacji: imię i nazwisko, adres e-mail, firma, usługa będąca przedmiotem zainteresowania (w tym opcja „analiza na zamówienie”), orientacyjny budżet, treść wiadomości oraz język strony, z której Państwo korzystali;\n- newsletter: adres e-mail, język, strona lub blok, w którym dokonano zapisu, oraz data potwierdzenia;\n- rezerwacje dokonane na bookings.core829.net: imię i nazwisko, adres e-mail, wybrany termin, strefa czasowa oraz ewentualne uwagi dodane przez Państwa;\n- relacja umowna: dane do faktury, adres rozliczeniowy, numer VAT, dane kontaktowe;\n- minimalne dane techniczne gromadzone automatycznie przez naszego dostawcę hostingu: adres IP, rodzaj i wersja przeglądarki, rodzaj urządzenia, odwiedzane strony i znaczniki czasu, wykorzystywane wyłącznie w celu zapewnienia bezpieczeństwa i prawidłowego działania strony;\n- statystyki, wyłącznie w przypadku zaakceptowania plików cookie analitycznych: dane o korzystaniu ze strony gromadzone za pośrednictwem Google Analytics oraz anonimowe dzienne liczniki odsłon w naszym panelu administracyjnym, które nie zawierają adresu IP ani identyfikatora odwiedzającego.\nInteraktywne przykłady projektowe na stronie działają w całości w Państwa przeglądarce: pomiary i test kliknięć nie są do nas przesyłane."
       },
       {
         "title": "3. Cele przetwarzania",
-        "body": "Pana(-i) dane osobowe są przetwarzane w następujących celach:\n- odpowiadanie na prośby kontaktowe i zapytania ofertowe oraz zarządzanie relacją przedumowną;\n- świadczenie i zarządzanie zamówionymi usługami (Serwery indywidualne, Automatyzacje B2B, Projektowanie stron WWW, Aplikacje internetowe, Oprogramowanie wykonywalne, Indeksacja SEO, Marketing 360° organiczny i płatny);\n- fakturowanie, księgowość i wypełnianie obowiązków prawnych;\n- bezpieczeństwo i doskonalenie strony internetowej oraz usług;\n- wysyłanie komunikatów handlowych wyłącznie w przypadku udzielenia wyraźnej zgody.\nNigdy nie sprzedajemy ani nie wynajmujemy Państwa danych osobowych podmiotom trzecim."
+        "body": "Państwa dane osobowe są przetwarzane w następujących celach:\n- udzielanie odpowiedzi na zapytania kontaktowe i prośby o wycenę oraz obsługa relacji przedumownej;\n- świadczenie usług, o które Państwo wnoszą, i zarządzanie nimi (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, fotografia i wideo na wydarzenia);\n- wysyłanie newslettera, wyłącznie osobom, które dokonały zapisu i potwierdziły swój adres;\n- zarządzanie rezerwacjami oraz wysyłanie wiadomości z potwierdzeniem i przypomnieniem;\n- fakturowanie, księgowość i wypełnianie obowiązków prawnych;\n- bezpieczeństwo strony oraz, wyłącznie za Państwa zgodą, jej pomiar i ulepszanie.\nNigdy nie sprzedajemy Państwa danych osobowych ani nie przekazujemy ich osobom trzecim do ich własnych celów."
       },
       {
         "title": "4. Podstawa prawna",
-        "body": "Przetwarzanie danych osobowych opiera się na następujących podstawach prawnych:\n- zgoda wyrażona przy wysyłaniu formularza lub subskrybowaniu komunikatów (art. 6 ust. 1 lit. a RODO);\n- wykonanie umowy lub środki przedumowne podejmowane na żądanie osoby, której dane dotyczą (art. 6 ust. 1 lit. b RODO);\n- wypełnienie obowiązku prawnego ciążącego na administratorze (art. 6 ust. 1 lit. c RODO), na przykład obowiązków księgowych i podatkowych;\n- uzasadniony interes administratora polegający na odpowiadaniu na zapytania biznesowe i zapewnieniu bezpieczeństwa strony internetowej (art. 6 ust. 1 lit. f RODO)."
+        "body": "Przetwarzanie opiera się na następujących podstawach prawnych:\n- Państwa zgoda: przy zapisie na newsletter (podwójna zgoda, double opt-in: przetwarzamy Państwa adres dopiero po jego potwierdzeniu za pomocą przesłanego przez nas linku) oraz przy akceptacji plików cookie analitycznych (art. 6 ust. 1 lit. a) RODO);\n- wykonanie umowy lub podjęcie działań przed zawarciem umowy na Państwa żądanie, w tym udzielanie odpowiedzi na Państwa zapytania i zarządzanie rezerwacjami (art. 6 ust. 1 lit. b) RODO);\n- wypełnienie obowiązku prawnego, takiego jak przepisy księgowe i podatkowe (art. 6 ust. 1 lit. c) RODO);\n- prawnie uzasadniony interes administratora polegający na udzielaniu odpowiedzi na zapytania biznesowe i zapewnianiu bezpieczeństwa strony (art. 6 ust. 1 lit. f) RODO)."
       },
       {
-        "title": "5. Odbiorcy i podmioty przetwarzające",
-        "body": "Pana(-i) dane osobowe mogą zostać przekazane, wyłącznie w razie potrzeby i w minimalnie wymaganym zakresie, następującym podmiotom:\n- dostawcom usług hostingowych, poczty elektronicznej i komunikacyjnych;\n- dostawcom usług płatniczych i fakturowania;\n- profesjonalnym doradcom (prawnym, księgowym) zobowiązanym do zachowania tajemnicy zawodowej;\n- właściwym organom publicznym, gdy wymaga tego prawo.\nWszyscy podmioty przetwarzające są związane umowami powierzenia przetwarzania danych (DPA) i mogą przetwarzać dane wyłącznie zgodnie z naszymi udokumentowanymi instrukcjami."
+        "title": "5. Newsletter",
+        "body": "Newsletter otrzymują Państwo wyłącznie wtedy, gdy wpiszą Państwo swój adres w formularzu zapisu i potwierdzą go, klikając przycisk w wiadomości e-mail, którą do Państwa wyślemy. Bez potwierdzenia nie są Państwo zapisani, a adres nie jest przechowywany na liście subskrybentów.\nKażdy newsletter zawiera link umożliwiający wypisanie się jednym kliknięciem; można także napisać na adres hello@core829.net. Po wypisaniu się przechowujemy Państwa adres z oznaczeniem „wypisany”, wyłącznie po to, aby mieć pewność, że nie napiszemy do Państwa ponownie.\nSubskrybenci są zarządzani za pośrednictwem naszego dostawcy poczty elektronicznej Resend, a kopia listy jest przechowywana w naszym panelu administracyjnym."
       },
       {
-        "title": "6. Międzynarodowe przekazywanie danych",
-        "body": "Nie przekazujemy Państwa danych osobowych poza Europejski Obszar Gospodarczy (EOG). Jeżeli zewnętrzni dostawcy usług przetwarzają dane w naszym imieniu, są związani odpowiednimi umowami powierzenia przetwarzania danych, a w przypadku przekazania poza EOG — odpowiednimi zabezpieczeniami zgodnie z rozdziałem V RODO."
+        "title": "6. Pliki cookie i analityka",
+        "body": "Strona korzysta z Google Consent Mode: do czasu dokonania przez Państwa wyboru przechowywanie danych analitycznych i marketingowych jest zablokowane, a pliki cookie analityczne nie są ustawiane. Mogą Państwo zaakceptować, odrzucić lub dostosować swój wybór w banerze cookie. Wyłącznie za Państwa zgodą na analitykę mierzymy odwiedziny za pomocą Google Analytics oraz zliczamy wyświetlone strony w naszym panelu administracyjnym.\nNiektóre strony zawierają widżet opinii Trustpilot, usługę podmiotu trzeciego, która może przetwarzać dane techniczne, takie jak adres IP, zgodnie z własną polityką prywatności. Szczegóły dotyczące poszczególnych plików cookie znajdują się w naszej Polityce cookies."
       },
       {
-        "title": "7. Okres przechowywania danych",
-        "body": "Dane osobowe gromadzone za pośrednictwem formularzy są przechowywane wyłącznie przez czas niezbędny do udzielenia odpowiedzi na zapytania i zarządzania ewentualną relacją umowną, w każdym razie nie dłużej niż wymaga tego prawo.\nDane księgowe i podatkowe są przechowywane przez okresy wymagane obowiązującymi przepisami prawa. Po upływie okresu przechowywania dane są bezpiecznie usuwane lub anonimizowane."
+        "title": "7. Odbiorcy i podmioty przetwarzające",
+        "body": "Państwa dane osobowe mogą być udostępniane, wyłącznie w razie potrzeby i w minimalnym wymaganym zakresie:\n- naszym dostawcom infrastruktury i oprogramowania: Vercel (hosting strony), Convex (baza danych naszego panelu administracyjnego i portalu klienta), Resend (poczta transakcyjna i newsletter), Google (analityka, wyłącznie za Państwa zgodą) oraz Trustpilot (widżet opinii);\n- naszym wewnętrznym systemom powiadomień i zarządzania relacjami z klientami, wykorzystywanym do obsługi Państwa zapytań;\n- dostawcom usług płatniczych i fakturowania;\n- doradcom zawodowym (prawnym, księgowym) związanym tajemnicą zawodową;\n- właściwym organom publicznym, jeżeli wymaga tego prawo.\nWszystkie podmioty przetwarzające są związane umowami powierzenia przetwarzania danych i mogą przetwarzać dane wyłącznie na nasze udokumentowane polecenie."
       },
       {
-        "title": "8. Państwa prawa",
-        "body": "Zgodnie z RODO przysługuje Państwu prawo do:\n- dostępu do swoich danych osobowych (art. 15);\n- sprostowania nieprawidłowych danych (art. 16);\n- usunięcia swoich danych (art. 17);\n- ograniczenia przetwarzania (art. 18);\n- przenoszenia danych (art. 20);\n- wniesienia sprzeciwu wobec przetwarzania (art. 21);\n- wycofania zgody w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania, którego dokonano na podstawie zgody przed jej wycofaniem.\nPrawa te można wykonać, pisząc na adres hello@core829.net. Odpowiemy w ciągu 30 dni."
+        "title": "8. Transfery międzynarodowe",
+        "body": "Niektórzy z naszych dostawców mają siedzibę poza Europejskim Obszarem Gospodarczym lub korzystają z infrastruktury znajdującej się poza nim, w szczególności w Stanach Zjednoczonych. W takich przypadkach transfer odbywa się wyłącznie na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (takiej jak EU-US Data Privacy Framework) lub standardowych klauzul umownych zgodnie z rozdziałem V RODO, wraz z odpowiednimi dodatkowymi zabezpieczeniami, w razie potrzeby."
       },
       {
-        "title": "9. Bezpieczeństwo danych",
-        "body": "Wdrażamy odpowiednie środki techniczne i organizacyjne w celu ochrony Państwa danych osobowych przed nieuprawnionym dostępem, zmianą, ujawnieniem lub zniszczeniem, zgodnie z art. 32 RODO. Środki te obejmują bezpieczną komunikację (HTTPS), kontrolę dostępu oraz okresowe przeglądy naszych praktyk bezpieczeństwa."
+        "title": "9. Okres przechowywania danych",
+        "body": "Zapytania przesłane za pośrednictwem formularzy są przechowywane tak długo, jak jest to potrzebne do udzielenia odpowiedzi i zarządzania ewentualną wynikającą z nich umową, a w każdym razie nie dłużej niż 24 miesiące od ostatniego kontaktu, chyba że dłuższy okres jest wymagany przez prawo lub konieczny do obrony praw.\nDane z newslettera są przechowywane do momentu wypisania się; opisane powyżej oznaczenie wypisania jest przechowywane, aby uniknąć wysyłania Państwu kolejnych wiadomości. Dane rezerwacyjne są przechowywane przez czas niezbędny do przeprowadzenia spotkania oraz dla działań następczych, które z niego wynikają.\nDane księgowe i podatkowe są przechowywane przez okresy wymagane przepisami prawa. Po upływie okresu przechowywania dane są bezpiecznie usuwane lub anonimizowane."
       },
       {
-        "title": "10. Zmiany niniejszej polityki",
-        "body": "Niniejsza Polityka Prywatności może być od czasu do czasu aktualizowana. Wszelkie zmiany zostaną opublikowane na tej stronie wraz z datą aktualizacji. Zachęcamy do okresowego przeglądania tej strony."
+        "title": "10. Państwa prawa",
+        "body": "Zgodnie z RODO przysługuje Państwu prawo do:\n- dostępu do swoich danych osobowych (art. 15);\n- sprostowania nieprawidłowych danych (art. 16);\n- usunięcia swoich danych (art. 17);\n- ograniczenia przetwarzania (art. 18);\n- przenoszenia danych (art. 20);\n- sprzeciwu wobec przetwarzania (art. 21);\n- cofnięcia zgody w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania, którego dokonano na podstawie zgody przed jej cofnięciem; swoje wybory dotyczące plików cookie mogą Państwo zmienić w banerze cookie, a z newslettera wypisać się za pomocą linku zamieszczonego w każdej wiadomości.\nPrawa te mogą Państwo wykonywać, pisząc na adres hello@core829.net. Odpowiemy w terminie 30 dni."
       },
       {
-        "title": "11. Skargi",
-        "body": "Jeżeli uważają Państwo, że przetwarzanie danych osobowych narusza RODO, przysługuje Państwu prawo wniesienia skargi do rumuńskiego Krajowego Organu Nadzorczego ds. Przetwarzania Danych Osobowych (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukareszt, Rumunia, lub do organu nadzorczego właściwego dla miejsca Państwa zamieszkania."
+        "title": "11. Bezpieczeństwo danych",
+        "body": "Stosujemy odpowiednie środki techniczne i organizacyjne w celu ochrony Państwa danych osobowych przed nieuprawnionym dostępem, zmianą, ujawnieniem lub zniszczeniem, zgodnie z art. 32 RODO. Środki te obejmują szyfrowaną komunikację (HTTPS), podpisaną cyfrowo komunikację między stroną internetową a naszym panelem administracyjnym, kontrolę dostępu zastrzeżoną dla upoważnionego personelu oraz okresowe przeglądy naszych praktyk w zakresie bezpieczeństwa."
+      },
+      {
+        "title": "12. Zmiany niniejszej polityki",
+        "body": "Niniejsza Polityka prywatności może być od czasu do czasu aktualizowana. Każda zmiana zostanie opublikowana na tej stronie wraz z datą aktualizacji. Zachęcamy do okresowego sprawdzania tej strony."
+      },
+      {
+        "title": "13. Skargi",
+        "body": "Jeżeli uważają Państwo, że przetwarzanie Państwa danych osobowych narusza RODO, mają Państwo prawo wnieść skargę do rumuńskiego Krajowego Organu Nadzorczego ds. Przetwarzania Danych Osobowych (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bukareszt, Rumunia, lub do organu nadzorczego właściwego ze względu na miejsce Państwa zamieszkania."
       }
     ]
   },

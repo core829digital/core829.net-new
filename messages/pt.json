@@ -403,51 +403,59 @@
   "privacy": {
     "title": "Política de Privacidade",
     "updated": "Última atualização: {date}",
-    "intro": "Esta Política de Privacidade explica como a CORE829 SRL recolhe, utiliza e protege os dados pessoais, em plena conformidade com o RGPD (Regulamento UE 2016/679) e com a Lei romena n.º 190/2018 sobre a proteção de dados pessoais. Esta política aplica-se ao website core829.net e a todos os serviços oferecidos pela CORE829 SRL.",
+    "intro": "A presente Política de Privacidade explica de que forma a CORE829 SRL recolhe, utiliza e protege os dados pessoais quando utiliza o sítio Web core829.net, em plena conformidade com o RGPD (Regulamento (UE) 2016/679) e com a Lei romena n.º 190/2018. Abrange igualmente os serviços associados ao sítio: o sistema de reservas em bookings.core829.net e o portal do cliente em portal.core829.net.",
     "sections": [
       {
         "title": "1. Responsável pelo tratamento",
-        "body": "A CORE829 SRL, com sede em Str. Mihai Eminescu, 10, Roman, Roménia, registada no Registo do Comércio sob o n.º J2026029428009, CUI/CIF 54616345, é o responsável pelo tratamento dos dados pessoais processados através deste website e dos seus serviços, nos termos do art. 4.º, n.º 7, do RGPD.\nPode contactar o responsável por email em hello@core829.net ou por telefone em +40 766 668 482 / +39 375 946 8881."
+        "body": "A CORE829 SRL, com sede social na Str. Mihai Eminescu, 10, Roman, Roménia, registada no Registo Comercial sob o n.º J2026029428009, CUI/CIF 54616345, é a responsável pelo tratamento dos dados pessoais tratados através deste sítio Web e dos respetivos serviços, nos termos do artigo 4.º, n.º 7, do RGPD.\nPode contactar a responsável pelo tratamento por correio eletrónico para hello@core829.net ou por telefone para +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Dados que recolhemos",
-        "body": "Recolhemos apenas os dados estritamente necessários para as finalidades descritas abaixo:\n- dados que fornece voluntariamente através dos formulários de contacto, de pedido de orçamento e de consulta: nome, endereço de email, empresa, serviço de interesse, orçamento estimado e o conteúdo da sua mensagem;\n- dados que fornece no âmbito de uma relação contratual: dados de faturação, morada de faturação, número de contribuinte, dados de contacto;\n- dados técnicos mínimos recolhidos automaticamente: endereço IP, tipo e versão do navegador, tipo de dispositivo, páginas visitadas e carimbos de data/hora, utilizados exclusivamente para a segurança e o correto funcionamento do website."
+        "body": "Recolhemos apenas os dados estritamente necessários para as finalidades descritas abaixo:\n- formulários de contacto, orçamento e consulta: nome, correio eletrónico, empresa, serviço de interesse (incluindo a opção «análise personalizada»), orçamento indicativo, o conteúdo da sua mensagem e o idioma da página que utilizou;\n- newsletter: endereço de correio eletrónico, idioma, a página ou o bloco em que se inscreveu e a data em que confirmou;\n- reservas efetuadas em bookings.core829.net: nome, correio eletrónico, horário escolhido, fuso horário e eventuais notas que adicione;\n- relação contratual: dados de faturação, morada de faturação, número de IVA, dados de contacto;\n- dados técnicos mínimos recolhidos automaticamente pelo nosso fornecedor de alojamento: endereço IP, tipo e versão do navegador, tipo de dispositivo, páginas visitadas e registos de data e hora, utilizados apenas para a segurança e o correto funcionamento do sítio;\n- estatísticas, apenas se aceitar os cookies de análise: dados de utilização recolhidos através do Google Analytics e contadores anónimos diários de visualizações de página no nosso back-office, que não contêm endereço IP nem qualquer identificador do visitante.\nOs exemplos de design interativos do sítio funcionam inteiramente no seu navegador: as medições e o teste de cliques não nos são enviados."
       },
       {
         "title": "3. Finalidades do tratamento",
-        "body": "Os seus dados pessoais são tratados para as seguintes finalidades:\n- responder aos pedidos de contacto e de orçamento e gerir a relação pré-contratual;\n- prestar e gerir os serviços solicitados (Servidores Personalizados, Automações B2B, Web Design, Aplicações Web, Software Executável, Indexação SEO, Marketing 360° Orgânico e Pago);\n- faturação, contabilidade e cumprimento das obrigações legais;\n- segurança e melhoria do website e dos serviços;\n- envio de comunicações comerciais apenas quando deu o seu consentimento explícito.\nNunca vendemos nem alugamos os seus dados pessoais a terceiros."
+        "body": "Os seus dados pessoais são tratados para as seguintes finalidades:\n- responder a pedidos de contacto e de orçamento e gerir a relação pré-contratual;\n- prestar e gerir os serviços que solicita (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, fotografia e vídeo para eventos);\n- enviar a newsletter, apenas às pessoas que se inscreveram e confirmaram o seu endereço;\n- gerir reservas e enviar mensagens de confirmação e de lembrete;\n- faturação, contabilidade e cumprimento de obrigações legais;\n- segurança do sítio e, apenas com o seu consentimento, medição e melhoria do mesmo.\nNunca vendemos os seus dados pessoais nem os transmitimos a terceiros para fins próprios destes."
       },
       {
-        "title": "4. Base jurídica",
-        "body": "O tratamento de dados pessoais baseia-se nas seguintes bases jurídicas:\n- o consentimento que presta ao enviar um formulário ou ao subscrever comunicações (art. 6.º, n.º 1, alínea a), do RGPD);\n- a execução de um contrato ou diligências pré-contratuais a seu pedido (art. 6.º, n.º 1, alínea b), do RGPD);\n- o cumprimento de uma obrigação legal a que o responsável está sujeito (art. 6.º, n.º 1, alínea c), do RGPD), por exemplo, obrigações contabilísticas e fiscais;\n- o interesse legítimo do responsável em responder a pedidos comerciais e em garantir a segurança do website (art. 6.º, n.º 1, alínea f), do RGPD)."
+        "title": "4. Fundamento jurídico",
+        "body": "O tratamento baseia-se nos seguintes fundamentos jurídicos:\n- o seu consentimento: quando subscreve a newsletter (dupla confirmação, double opt-in: só tratamos o seu endereço depois de o confirmar através da ligação que lhe enviamos) e quando aceita os cookies de análise (artigo 6.º, n.º 1, alínea a), do RGPD);\n- execução de um contrato ou diligências pré-contratuais a seu pedido, incluindo responder aos seus pedidos e gerir reservas (artigo 6.º, n.º 1, alínea b), do RGPD);\n- cumprimento de uma obrigação jurídica, como as normas contabilísticas e fiscais (artigo 6.º, n.º 1, alínea c), do RGPD);\n- o interesse legítimo do responsável pelo tratamento em responder a pedidos comerciais e em manter o sítio seguro (artigo 6.º, n.º 1, alínea f), do RGPD)."
       },
       {
-        "title": "5. Destinatários e subcontratantes",
-        "body": "Os seus dados pessoais podem ser comunicados, apenas quando necessário e na medida mínima exigida, a:\n- fornecedores de serviços de alojamento, email e comunicação;\n- fornecedores de pagamento e de faturação;\n- consultores profissionais (jurídicos, contabilísticos) vinculados ao sigilo profissional;\n- autoridades públicas competentes, quando exigido por lei.\nTodos os subcontratantes estão vinculados por acordos de tratamento de dados (DPA) e só podem tratar os dados de acordo com as nossas instruções documentadas."
+        "title": "5. Newsletter",
+        "body": "Só recebe a newsletter se introduzir o seu endereço no formulário de inscrição e o confirmar clicando no botão do correio eletrónico que lhe enviamos. Sem confirmação, não está inscrito e o endereço não é guardado na lista de subscritores.\nTodas as newsletters contêm uma ligação para cancelar a subscrição com um clique; pode também escrever para hello@core829.net. Depois de cancelar a subscrição, mantemos o seu endereço assinalado como cancelado, apenas para garantir que não voltamos a contactá-lo.\nOs subscritores são geridos através do nosso fornecedor de correio eletrónico Resend e uma cópia da lista é mantida no nosso back-office."
       },
       {
-        "title": "6. Transferências internacionais",
-        "body": "Não transferimos os seus dados pessoais para fora do Espaço Económico Europeu (EEE). Quando fornecedores de serviços terceiros tratam dados em nosso nome, estão vinculados por acordos de tratamento de dados adequados e, quando ocorre uma transferência para fora do EEE, por garantias apropriadas nos termos do Capítulo V do RGPD."
+        "title": "6. Cookies e análise",
+        "body": "O sítio utiliza o Google Consent Mode: até que faça a sua escolha, o armazenamento para fins de análise e de marketing é negado e nenhum cookie de análise é instalado. Pode aceitar, recusar ou personalizar a sua escolha no banner de cookies. Apenas com o seu consentimento para a análise medimos as visitas através do Google Analytics e contabilizamos as páginas visualizadas no nosso back-office.\nAlgumas páginas incluem o widget de avaliações do Trustpilot, um serviço de terceiros que pode tratar dados técnicos, como o seu endereço IP, de acordo com a sua própria política de privacidade. Os pormenores sobre cada cookie constam da nossa Política de Cookies."
       },
       {
-        "title": "7. Conservação dos dados",
-        "body": "Os dados pessoais recolhidos através dos formulários são conservados apenas pelo tempo necessário para responder aos pedidos e gerir qualquer relação contratual e, em qualquer caso, não mais do que o exigido por lei.\nOs dados contabilísticos e fiscais são conservados pelos prazos exigidos pela legislação aplicável. No final do prazo de conservação, os dados são eliminados de forma segura ou anonimizados."
+        "title": "7. Destinatários e subcontratantes",
+        "body": "Os seus dados pessoais podem ser partilhados, apenas quando necessário e na medida mínima exigida, com:\n- os nossos fornecedores de infraestrutura e de software: Vercel (alojamento do sítio), Convex (base de dados do nosso back-office e do portal do cliente), Resend (correio eletrónico transacional e newsletter), Google (análise, apenas com o seu consentimento) e Trustpilot (widget de avaliações);\n- os nossos sistemas internos de notificação e de gestão da relação com os clientes, utilizados para tratar os seus pedidos;\n- prestadores de serviços de pagamento e de faturação;\n- consultores profissionais (jurídicos, contabilísticos) vinculados por sigilo profissional;\n- autoridades públicas competentes, sempre que a lei o exija.\nTodos os subcontratantes estão vinculados por acordos de tratamento de dados (DPA) e só podem tratar dados mediante as nossas instruções documentadas."
       },
       {
-        "title": "8. Os seus direitos",
-        "body": "Nos termos do RGPD, tem o direito a:\n- aceder aos seus dados pessoais (art. 15.º);\n- retificar dados inexatos (art. 16.º);\n- apagar os seus dados (art. 17.º);\n- limitar o tratamento (art. 18.º);\n- portabilidade dos dados (art. 20.º);\n- opor-se ao tratamento (art. 21.º);\n- retirar o seu consentimento em qualquer momento, sem afetar a licitude do tratamento baseado no consentimento prestado antes da sua retirada.\nPode exercer estes direitos escrevendo para hello@core829.net. Responderemos no prazo de 30 dias."
+        "title": "8. Transferências internacionais",
+        "body": "Alguns dos nossos fornecedores estão estabelecidos fora do Espaço Económico Europeu ou utilizam infraestruturas fora do mesmo, em particular nos Estados Unidos. Nestes casos, a transferência apenas se realiza com base numa decisão de adequação da Comissão Europeia (como o EU-US Data Privacy Framework) ou nas cláusulas contratuais-tipo ao abrigo do capítulo V do RGPD, acompanhadas de garantias adicionais adequadas sempre que necessário."
       },
       {
-        "title": "9. Segurança dos dados",
-        "body": "Implementamos medidas técnicas e organizativas adequadas para proteger os seus dados pessoais contra acessos, alterações, divulgações ou destruições não autorizados, em conformidade com o art. 32.º do RGPD. Estas medidas incluem comunicações seguras (HTTPS), controlos de acesso e revisões periódicas das nossas práticas de segurança."
+        "title": "9. Conservação dos dados",
+        "body": "Os pedidos enviados através dos formulários são conservados durante o tempo necessário para responder e gerir qualquer contrato daí resultante e, em qualquer caso, por um período não superior a 24 meses após o último contacto, salvo se a lei exigir um período mais longo ou se tal for necessário para a defesa de um direito.\nOs dados da newsletter são conservados até cancelar a subscrição; a marca de subscrição cancelada acima descrita é conservada para evitar o envio de novas mensagens. Os dados das reservas são conservados durante o tempo necessário para a realização do compromisso e para o seguimento que este gera.\nOs dados contabilísticos e fiscais são conservados pelos prazos exigidos por lei. No termo do prazo de conservação, os dados são eliminados de forma segura ou anonimizados."
       },
       {
-        "title": "10. Alterações a esta política",
-        "body": "Esta Política de Privacidade pode ser atualizada periodicamente. Qualquer alteração será publicada nesta página com a data de atualização. Convidamo-lo a rever esta página periodicamente."
+        "title": "10. Os seus direitos",
+        "body": "Nos termos do RGPD, tem o direito de:\n- aceder aos seus dados pessoais (artigo 15.º);\n- retificar dados inexatos (artigo 16.º);\n- obter o apagamento dos seus dados (artigo 17.º);\n- limitar o tratamento (artigo 18.º);\n- portabilidade dos dados (artigo 20.º);\n- opor-se ao tratamento (artigo 21.º);\n- retirar o seu consentimento a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado; pode alterar as suas escolhas de cookies no banner de cookies e cancelar a subscrição da newsletter através da ligação presente em cada mensagem.\nPode exercer estes direitos escrevendo para hello@core829.net. Responderemos no prazo de 30 dias."
       },
       {
-        "title": "11. Reclamações",
-        "body": "Se considerar que o tratamento dos seus dados pessoais viola o RGPD, tem o direito de apresentar uma reclamação à Autoridade Nacional de Supervisão do Tratamento de Dados Pessoais da Roménia (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bucareste, Roménia, ou à autoridade de controlo do seu local de residência."
+        "title": "11. Segurança dos dados",
+        "body": "Adotamos medidas técnicas e organizativas adequadas para proteger os seus dados pessoais contra o acesso não autorizado, a alteração, a divulgação ou a destruição, nos termos do artigo 32.º do RGPD. Estas medidas incluem comunicações cifradas (HTTPS), comunicação assinada digitalmente entre o sítio Web e o nosso back-office, controlos de acesso reservados ao pessoal autorizado e revisões periódicas das nossas práticas de segurança."
+      },
+      {
+        "title": "12. Alterações a esta política",
+        "body": "A presente Política de Privacidade pode ser atualizada periodicamente. Qualquer alteração será publicada nesta página com a data da atualização. Convidamo-lo a consultar esta página periodicamente."
+      },
+      {
+        "title": "13. Reclamações",
+        "body": "Se considerar que o tratamento dos seus dados pessoais viola o RGPD, tem o direito de apresentar reclamação junto da Autoridade Nacional romena de Supervisão do Tratamento de Dados Pessoais (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bucareste, Roménia, ou junto da autoridade de controlo do seu local de residência."
       }
     ]
   },

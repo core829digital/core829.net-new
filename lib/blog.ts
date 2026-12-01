@@ -7,7 +7,7 @@ import { cache } from "react";
  * `id` collega le traduzioni dello stesso articolo; `slug` è l'indirizzo nella lingua dell'articolo.
  * Lingue con articoli propri: vedi BLOG_LOCALES. Le altre lingue del sito mostrano gli articoli inglesi.
  */
-export const BLOG_LOCALES = ["it", "en"] as const;
+export const BLOG_LOCALES = ["it", "en", "ro", "fr", "de", "es", "nl", "pl"] as const;
 export type BlogLocale = (typeof BLOG_LOCALES)[number];
 
 export interface PostMeta {
@@ -37,9 +37,13 @@ export interface Post extends PostMeta {
 
 const DIR = path.join(process.cwd(), "content", "blog");
 
-/** Lingua dei contenuti per una lingua del sito: it → it, tutte le altre → en. */
+export function isBlogLocale(siteLocale: string): siteLocale is BlogLocale {
+  return (BLOG_LOCALES as readonly string[]).includes(siteLocale);
+}
+
+/** Lingua dei contenuti per una lingua del sito: se ha articoli propri quella, altrimenti l'inglese. */
 export function contentLocale(siteLocale: string): BlogLocale {
-  return siteLocale === "it" ? "it" : "en";
+  return isBlogLocale(siteLocale) ? siteLocale : "en";
 }
 
 export function slugify(text: string): string {
@@ -105,7 +109,7 @@ function parseFile(file: string, source: string): Post {
 const loadAll = cache(async (): Promise<Post[]> => {
   let files: string[] = [];
   try {
-    files = (await fs.readdir(DIR)).filter((f) => /^[a-z0-9-]+\.(it|en)\.md$/.test(f));
+    files = (await fs.readdir(DIR)).filter((f) => new RegExp(`^[a-z0-9-]+\\.(${BLOG_LOCALES.join("|")})\\.md$`).test(f));
   } catch {
     return [];
   }
@@ -116,7 +120,13 @@ const loadAll = cache(async (): Promise<Post[]> => {
 /** Articoli visibili in una lingua del sito, dal più recente. */
 export async function getPosts(siteLocale: string): Promise<Post[]> {
   const loc = contentLocale(siteLocale);
-  return (await loadAll()).filter((p) => p.locale === loc);
+  const all = await loadAll();
+  const own = all.filter((p) => p.locale === loc);
+  if (loc === "en") return own;
+  // Un articolo non ancora tradotto in questa lingua resta raggiungibile nella versione inglese (mai un 404 né un buco nell'elenco).
+  const have = new Set(own.map((p) => p.id));
+  const fallback = all.filter((p) => p.locale === "en" && !have.has(p.id));
+  return [...own, ...fallback].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug.localeCompare(b.slug)));
 }
 
 export async function getPost(siteLocale: string, slug: string): Promise<Post | null> {

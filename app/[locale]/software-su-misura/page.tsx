@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import LandingPage from "@/components/landing/LandingPage";
 import { withSeoOverride } from "@/lib/seoOverride";
-import { buildAlternates, LANDING_LOCALES, LANDING_PUBLISHED } from "@/lib/seo";
+import { buildAlternates, LANDING_LOCALES, LANDING_PUBLISHED, ogDefaults } from "@/lib/seo";
 
 const PATH = "/software-su-misura";
 
@@ -20,7 +20,7 @@ async function baseMetadata({
     title: { absolute: title },
     description,
     alternates: buildAlternates(locale, PATH, LANDING_LOCALES),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
     // Bozza (LANDING_PUBLISHED) e lingue senza testi dedicati: non indicizzare.
     robots: indexable ? undefined : { index: false, follow: true },

@@ -3,8 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { GlassScene } from "@/components/ui/LiquidGlass";
 import BlogIndex from "@/components/blog/BlogIndex";
 import NewsletterForm from "@/components/newsletter/NewsletterForm";
-import { getPosts } from "@/lib/blog";
-import { SITE_URL, buildAlternates } from "@/lib/seo";
+import { contentLocale, getPosts, isBlogLocale } from "@/lib/blog";
+import { SITE_URL, buildAlternates, ogDefaults } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -15,10 +15,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { absolute: title },
     description,
     alternates: {
-      ...buildAlternates(locale, "/blog", ["it", "en"]),
-      types: { "application/rss+xml": `${SITE_URL}/${locale === "it" ? "it" : "en"}/blog/rss.xml` },
+      ...buildAlternates(locale, "/blog"),
+      types: { "application/rss+xml": `${SITE_URL}/${contentLocale(locale)}/blog/rss.xml` },
     },
-    openGraph: { title, description },
+    openGraph: { ...ogDefaults(locale, { title, description }), url: `${SITE_URL}/${locale}/blog` },
     twitter: { title, description },
   };
 }
@@ -36,7 +36,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
       <p className="kicker">{t("kicker")}</p>
       <h1 className="mt-4 text-section-title">{t("title")}</h1>
       <p className="mt-6 max-w-2xl text-lg text-foreground-muted">{t("subtitle")}</p>
-      {locale !== "it" && locale !== "en" && <p className="mt-3 text-sm text-foreground-muted">{t("englishNote")}</p>}
+      {!isBlogLocale(locale) && <p className="mt-3 text-sm text-foreground-muted">{t("englishNote")}</p>}
 
       <div className="mt-14">
         <BlogIndex
@@ -55,7 +55,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
         <div>
           <h2 className="text-xl font-semibold tracking-tight">{tn("postCtaTitle")}</h2>
           <p className="mt-2 text-foreground-muted">{tn("postCtaDesc")}</p>
-          <a href={`/${locale === "it" ? "it" : "en"}/blog/rss.xml`} className="mt-4 inline-flex min-h-11 items-center text-sm underline underline-offset-4 hover:text-accent">
+          <a href={`/${contentLocale(locale)}/blog/rss.xml`} className="mt-4 inline-flex min-h-11 items-center text-sm underline underline-offset-4 hover:text-accent">
             {t("rss")}
           </a>
         </div>

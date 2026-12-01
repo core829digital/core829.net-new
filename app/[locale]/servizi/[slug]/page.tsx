@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { Link } from "@/i18n/navigation";
 import { SERVICES_META, VISIBLE_SERVICES_META } from "@/lib/constants";
 import ServerServicePage from "@/components/services/ServerServicePage";
-import { buildAlternates, clampDescription } from "@/lib/seo";
+import { buildAlternates, clampDescription, ogDefaults } from "@/lib/seo";
 import { getServiceKeywords } from "@/lib/seoKeywords";
 import { bookingUrl } from "@/lib/booking";
 
@@ -45,7 +45,7 @@ export async function generateMetadata({
     description,
     keywords: getServiceKeywords(locale, slug, serviceTitle),
     alternates: buildAlternates(locale, `/servizi/${slug}`),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

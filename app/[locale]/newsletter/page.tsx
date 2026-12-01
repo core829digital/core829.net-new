@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { GlassScene } from "@/components/ui/LiquidGlass";
 import NewsletterForm from "@/components/newsletter/NewsletterForm";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, ogDefaults } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { absolute: title },
     description,
     alternates: buildAlternates(locale, "/newsletter"),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

@@ -66,3 +66,16 @@ export const LANDING_LOCALES: readonly string[] = ["it", "en"];
  * noindex e fuori dalla sitemap. Impostare a true dopo la revisione dei testi.
  */
 export const LANDING_PUBLISHED = true;
+
+/**
+ * Valori Open Graph comuni a tutte le pagine. Next.js non eredita `openGraph` dal layout quando una pagina ne
+ * definisce uno proprio, quindi senza questo le pagine interne restano senza immagine di anteprima e senza nome del sito.
+ */
+export function ogDefaults(locale: string, base: { title: string; description: string }) {
+  return {
+    ...base,
+    siteName: "CORE829",
+    type: "website" as const,
+    images: [{ url: `${SITE_URL}/${locale}/opengraph-image`, width: 1200, height: 630, alt: "CORE829" }],
+  };
+}

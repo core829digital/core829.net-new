@@ -31,8 +31,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   for (const [l, p] of Object.entries(translations)) langs[l] = `${SITE_URL}/${l}/blog/${p!.slug}`;
   if (translations.en) langs["x-default"] = langs.en;
   // Le lingue senza articoli propri mostrano la versione inglese: il canonico è quello dell'articolo originale.
-  const canonical = locale === "it" || locale === "en" ? `${SITE_URL}/${locale}/blog/${post.slug}` : `${SITE_URL}/en/blog/${post.slug}`;
-  const title = `${post.title} — CORE829`;
+  const canonical = `${SITE_URL}/${post.locale}/blog/${post.slug}`;
+  // Sotto i ~60 caratteri il titolo non viene troncato nei risultati: il marchio si aggiunge solo se c'è spazio.
+  const title = post.title.length + 10 <= 60 ? `${post.title} — CORE829` : post.title;
   return {
     title: { absolute: title },
     description: post.description,
@@ -42,6 +43,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       title,
       description: post.description,
       type: "article",
+      url: canonical,
+      siteName: "CORE829",
+      locale: post.locale,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       authors: [post.author],
@@ -61,7 +65,7 @@ export default async function PostPage({ params }: { params: Promise<{ locale: s
   const tn = await getTranslations({ locale, namespace: "newsletter" });
   const related = await getRelated(post);
   const fmt = new Intl.DateTimeFormat(locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-  const url = `${SITE_URL}/${locale === "it" ? "it" : "en"}/blog/${post.slug}`;
+  const url = `${SITE_URL}/${post.locale}/blog/${post.slug}`;
 
   const jsonLd = [
     {
@@ -99,7 +103,7 @@ export default async function PostPage({ params }: { params: Promise<{ locale: s
         {t("backToBlog")}
       </Link>
 
-      <header className="mt-6 max-w-3xl">
+      <header lang={post.locale} className="mt-6 max-w-3xl">
         <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">{post.tags.join(" · ")}</p>
         <h1 className="mt-4 text-section-title">{post.title}</h1>
         <p className="mt-6 text-lg leading-relaxed text-foreground-muted">{post.description}</p>
@@ -107,11 +111,11 @@ export default async function PostPage({ params }: { params: Promise<{ locale: s
           {t("by", { author: post.author })} · <time dateTime={post.date}>{t("published", { date: fmt.format(new Date(post.date)) })}</time> ·{" "}
           {t("readMinutes", { min: post.readingMinutes })}
         </p>
-        {locale !== "it" && locale !== "en" && <p className="mt-2 text-sm text-foreground-muted">{t("englishNote")}</p>}
+        {post.locale !== locale && <p className="mt-2 text-sm text-foreground-muted">{t("englishNote")}</p>}
       </header>
 
       <div className="mt-14 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-20">
-        <article className="min-w-0 max-w-3xl">
+        <article lang={post.locale} className="min-w-0 max-w-3xl">
           <PostMarkdown source={post.body} />
 
           <div className="mt-14 border-t border-border pt-8">

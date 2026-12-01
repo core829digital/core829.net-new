@@ -4,7 +4,7 @@ import { GlassScene } from "@/components/ui/LiquidGlass";
 import { Button } from "@/components/ui/Button";
 import ComparisonViewer from "@/components/examples/ComparisonViewer";
 import type { CaseId } from "@/components/examples/mockups";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, ogDefaults } from "@/lib/seo";
 
 const CASES: CaseId[] = ["home", "booking", "dash"];
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { absolute: title },
     description,
     alternates: buildAlternates(locale, "/esempi"),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

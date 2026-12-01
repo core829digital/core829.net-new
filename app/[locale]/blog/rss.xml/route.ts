@@ -8,6 +8,17 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
+const DESCRIPTIONS: Record<string, string> = {
+  it: "Design, software e crescita digitale.",
+  en: "Design, software and digital growth.",
+  ro: "Design, software și creștere digitală.",
+  fr: "Design, logiciel et croissance numérique.",
+  de: "Design, Software und digitales Wachstum.",
+  es: "Diseño, software y crecimiento digital.",
+  nl: "Design, software en digitale groei.",
+  pl: "Design, oprogramowanie i wzrost cyfrowy.",
+};
+
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 /** Feed RSS 2.0 degli articoli (italiano per /it, inglese per tutte le altre lingue). */
@@ -34,7 +45,7 @@ ${p.tags.map((t) => `      <category>${esc(t)}</category>`).join("\n")}
     <title>CORE829 Blog</title>
     <link>${base}/blog</link>
     <atom:link href="${base}/blog/rss.xml" rel="self" type="application/rss+xml" />
-    <description>${lang === "it" ? "Design, software e crescita digitale." : "Design, software and digital growth."}</description>
+    <description>${esc(DESCRIPTIONS[lang] ?? DESCRIPTIONS.en)}</description>
     <language>${lang}</language>
 ${items}
   </channel>

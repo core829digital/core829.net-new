@@ -5,7 +5,7 @@ import { getTranslations } from "next-intl/server";
 import { setRequestLocale } from "next-intl/server";
 import { Button } from "@/components/ui/Button";
 import { withSeoOverride } from "@/lib/seoOverride";
-import { buildAlternates, pageDescription } from "@/lib/seo";
+import { buildAlternates, pageDescription, ogDefaults } from "@/lib/seo";
 
 async function baseMetadata({
   params,
@@ -20,7 +20,7 @@ async function baseMetadata({
     title: { absolute: title },
     description,
     alternates: buildAlternates(locale, "/careers"),
-    openGraph: { title, description },
+    openGraph: ogDefaults(locale, { title, description }),
     twitter: { title, description },
   };
 }

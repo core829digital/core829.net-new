@@ -14,9 +14,12 @@ interface LegalNamespace {
 export default async function LegalDoc({
   locale,
   namespace,
+  updatedAt,
 }: {
   locale: string;
   namespace: "privacy" | "terms" | "gdpr" | "cookiePolicy";
+  /** Data di ultimo aggiornamento del testo (YYYY-MM-DD). Se manca si mostra la data odierna. */
+  updatedAt?: string;
 }) {
   const t = await getTranslations({ locale, namespace });
   const messages = await getMessages({ locale });
@@ -27,7 +30,7 @@ export default async function LegalDoc({
       year: "numeric",
       month: "long",
       day: "numeric",
-    }).format(new Date()),
+    }).format(updatedAt ? new Date(`${updatedAt}T12:00:00Z`) : new Date()),
   });
 
   return (

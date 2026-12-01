@@ -678,7 +678,7 @@
   "privacy": {
     "title": "Informativa sulla Privacy",
     "updated": "Ultimo aggiornamento: {date}",
-    "intro": "La presente Informativa sulla Privacy spiega come CORE829 SRL raccoglie, utilizza e protegge i dati personali, in piena conformità al GDPR (Regolamento UE 2016/679) e alla Legge rumena n. 190/2018 sulla protezione dei dati personali. La presente informativa si applica al sito core829.net e a tutti i servizi offerti da CORE829 SRL.",
+    "intro": "La presente Informativa sulla Privacy spiega come CORE829 SRL raccoglie, utilizza e protegge i dati personali quando usi il sito core829.net, in piena conformità al GDPR (Regolamento UE 2016/679) e alla Legge rumena n. 190/2018. Riguarda anche i servizi collegati al sito: il sistema di prenotazione su bookings.core829.net e il portale clienti su portal.core829.net.",
     "sections": [
       {
         "title": "1. Titolare del trattamento",
@@ -686,42 +686,50 @@
       },
       {
         "title": "2. Dati che raccogliamo",
-        "body": "Raccogliamo solo i dati strettamente necessari per le finalità descritte di seguito:\n- dati forniti volontariamente attraverso i moduli di contatto, richiesta preventivo e consulenza: nome, email, azienda, servizio di interesse, budget indicativo e contenuto del messaggio;\n- dati forniti nell'ambito di un rapporto contrattuale: dati di fatturazione, indirizzo di fatturazione, partita IVA, dati di contatto;\n- dati tecnici minimi raccolti automaticamente: indirizzo IP, tipo e versione del browser, tipo di dispositivo, pagine visitate e timestamp, utilizzati esclusivamente per la sicurezza e il corretto funzionamento del sito."
+        "body": "Raccogliamo solo i dati strettamente necessari per le finalità descritte di seguito:\n- moduli di contatto, richiesta preventivo e consulenza: nome, email, azienda, servizio di interesse (compresa l'opzione «analisi personalizzata»), budget indicativo, contenuto del messaggio e lingua della pagina usata;\n- newsletter: indirizzo email, lingua, pagina o blocco da cui ti sei iscritto e data di conferma;\n- prenotazioni su bookings.core829.net: nome, email, fascia oraria scelta, fuso orario ed eventuali note che aggiungi;\n- rapporto contrattuale: dati di fatturazione, indirizzo di fatturazione, partita IVA, dati di contatto;\n- dati tecnici minimi raccolti automaticamente dal nostro fornitore di hosting: indirizzo IP, tipo e versione del browser, tipo di dispositivo, pagine visitate e timestamp, usati esclusivamente per la sicurezza e il corretto funzionamento del sito;\n- statistiche, solo se accetti i cookie di analisi: dati di utilizzo raccolti tramite Google Analytics e contatori anonimi giornalieri delle pagine viste nel nostro backoffice, che non contengono indirizzo IP né identificativi del visitatore.\nGli esempi di design interattivi del sito funzionano interamente nel tuo browser: le misure e il test di clic non vengono inviati a noi."
       },
       {
         "title": "3. Finalità del trattamento",
-        "body": "I tuoi dati personali sono trattati per le seguenti finalità:\n- rispondere alle richieste di contatto e preventivo e gestire il rapporto pre-contrattuale;\n- fornire e gestire i servizi richiesti (Custom Servers, Automazioni B2B, Web Design, Web App, Software Eseguibile, SEO Indexing, Marketing 360° Organico & A Pagamento);\n- fatturazione, contabilità e adempimento degli obblighi legali;\n- sicurezza e miglioramento del sito e dei servizi;\n- invio di comunicazioni commerciali solo dove hai dato il tuo consenso esplicito.\nNon vendiamo né cediamo mai i tuoi dati personali a terzi."
+        "body": "I tuoi dati personali sono trattati per le seguenti finalità:\n- rispondere alle richieste di contatto e preventivo e gestire il rapporto precontrattuale;\n- fornire e gestire i servizi richiesti (Server Personalizzati, Automazioni B2B, Web Design, Web App, Software Eseguibile, Indicizzazione SEO, Marketing a 360° Organico e Paid, E-commerce, Cybersecurity, AI per aziende, foto e video per eventi);\n- inviare la newsletter, solo a chi si è iscritto e ha confermato il proprio indirizzo;\n- gestire le prenotazioni e inviare le email di conferma e promemoria;\n- fatturazione, contabilità e adempimento degli obblighi legali;\n- sicurezza del sito e, solo con il tuo consenso, misurazione e miglioramento dello stesso.\nNon vendiamo né cediamo mai i tuoi dati personali a terzi per finalità proprie."
       },
       {
         "title": "4. Base giuridica",
-        "body": "Il trattamento dei dati personali si basa sulle seguenti basi giuridiche:\n- il consenso che fornisci quando compili un modulo o ti iscrivi alle comunicazioni (Art. 6(1)(a) GDPR);\n- l'esecuzione di un contratto o misure precontrattuali adottate su tua richiesta (Art. 6(1)(b) GDPR);\n- l'adempimento di un obbligo legale (Art. 6(1)(c) GDPR), ad esempio obblighi contabili e fiscali;\n- il legittimo interesse del titolare a rispondere alle richieste di business e a garantire la sicurezza del sito (Art. 6(1)(f) GDPR)."
+        "body": "Il trattamento si basa sulle seguenti basi giuridiche:\n- il tuo consenso: quando ti iscrivi alla newsletter (doppio consenso: trattiamo il tuo indirizzo solo dopo che lo confermi dal link che ti inviamo) e quando accetti i cookie di analisi (Art. 6(1)(a) GDPR);\n- l'esecuzione di un contratto o misure precontrattuali adottate su tua richiesta, comprese la risposta alle tue richieste e la gestione delle prenotazioni (Art. 6(1)(b) GDPR);\n- l'adempimento di un obbligo legale, ad esempio obblighi contabili e fiscali (Art. 6(1)(c) GDPR);\n- il legittimo interesse del titolare a rispondere alle richieste di business e a garantire la sicurezza del sito (Art. 6(1)(f) GDPR)."
       },
       {
-        "title": "5. Destinatari e responsabili del trattamento",
-        "body": "I tuoi dati personali possono essere comunicati, solo ove necessario e nella misura minima richiesta, a:\n- fornitori di servizi di hosting, email e comunicazione;\n- fornitori di servizi di pagamento e fatturazione;\n- consulenti professionali (legali, contabili) vincolati dal segreto professionale;\n- autorità pubbliche competenti, ove previsto dalla legge.\nTutti i responsabili del trattamento sono vincolati da accordi di trattamento dati (DPA) e possono trattare i dati solo su nostre istruzioni documentate."
+        "title": "5. Newsletter",
+        "body": "Ricevi la newsletter solo se inserisci il tuo indirizzo nel modulo di iscrizione e lo confermi cliccando il pulsante nell'email che ti inviamo. Senza conferma non sei iscritto e l'indirizzo non viene salvato nell'elenco degli iscritti.\nOgni newsletter contiene un link per disiscriverti con un clic; puoi anche scrivere a hello@core829.net. Dopo la disiscrizione conserviamo il tuo indirizzo contrassegnato come disiscritto, al solo scopo di non scriverti più.\nGli iscritti sono gestiti tramite il nostro fornitore di email Resend e una copia dell'elenco è conservata nel nostro backoffice."
       },
       {
-        "title": "6. Trasferimenti internazionali",
-        "body": "Non trasferiamo i tuoi dati personali al di fuori dello Spazio Economico Europeo (SEE). Laddove fornitori terzi trattino dati per nostro conto, essi sono vincolati da adeguati accordi di trattamento dati e, in caso di trasferimento al di fuori del SEE, da garanzie adeguate ai sensi del Capitolo V GDPR."
+        "title": "6. Cookie e statistiche",
+        "body": "Il sito usa Google Consent Mode: finché non scegli, l'archiviazione per analisi e marketing è negata e non viene impostato alcun cookie di analisi. Puoi accettare, rifiutare o personalizzare la scelta dal banner dei cookie. Solo con il tuo consenso alle analisi misuriamo le visite tramite Google Analytics e contiamo le pagine viste nel nostro backoffice.\nAlcune pagine includono il widget di recensioni Trustpilot, un servizio di terze parti che può trattare dati tecnici come l'indirizzo IP secondo la propria informativa. I dettagli su ciascun cookie sono nella nostra Cookie Policy."
       },
       {
-        "title": "7. Conservazione dei dati",
-        "body": "I dati personali raccolti tramite i moduli sono conservati solo per il tempo necessario a rispondere alle richieste e a gestire eventuali rapporti contrattuali, e comunque non oltre quanto previsto dalla legge.\nI dati contabili e fiscali sono conservati per i periodi previsti dalla legge applicabile. Al termine del periodo di conservazione, i dati vengono cancellati o anonimizzati in modo sicuro."
+        "title": "7. Destinatari e responsabili del trattamento",
+        "body": "I tuoi dati personali possono essere comunicati, solo ove necessario e nella misura minima richiesta, a:\n- i nostri fornitori di infrastruttura e software: Vercel (hosting del sito), Convex (database del nostro backoffice e del portale clienti), Resend (email transazionali e newsletter), Google (analisi, solo con il tuo consenso) e Trustpilot (widget di recensioni);\n- i nostri sistemi interni di notifica e di gestione dei clienti, usati per gestire le tue richieste;\n- fornitori di servizi di pagamento e fatturazione;\n- consulenti professionali (legali, contabili) vincolati dal segreto professionale;\n- autorità pubbliche competenti, ove previsto dalla legge.\nTutti i responsabili del trattamento sono vincolati da accordi di trattamento dati (DPA) e possono trattare i dati solo su nostre istruzioni documentate."
       },
       {
-        "title": "8. I tuoi diritti",
-        "body": "Ai sensi del GDPR hai il diritto di:\n- accedere ai tuoi dati personali (Art. 15);\n- rettificare dati inesatti (Art. 16);\n- ottenere la cancellazione dei tuoi dati (Art. 17);\n- limitare il trattamento (Art. 18);\n- ottenere la portabilità dei dati (Art. 20);\n- opporti al trattamento (Art. 21);\n- revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento basato sul consenso prima della revoca.\nPuoi esercitare questi diritti scrivendo a hello@core829.net. Risponderemo entro 30 giorni."
+        "title": "8. Trasferimenti internazionali",
+        "body": "Alcuni nostri fornitori hanno sede o usano infrastrutture fuori dallo Spazio Economico Europeo, in particolare negli Stati Uniti. In questi casi il trasferimento avviene solo sulla base di una decisione di adeguatezza della Commissione europea (come l'EU-US Data Privacy Framework) oppure delle Clausole Contrattuali Standard ai sensi del Capitolo V GDPR, con ulteriori garanzie adeguate ove necessario."
       },
       {
-        "title": "9. Sicurezza dei dati",
-        "body": "Adottiamo misure tecniche e organizzative adeguate per proteggere i tuoi dati personali da accessi non autorizzati, alterazione, divulgazione o distruzione, ai sensi dell'Art. 32 GDPR. Queste misure includono comunicazioni sicure (HTTPS), controlli di accesso e revisioni periodiche delle nostre pratiche di sicurezza."
+        "title": "9. Conservazione dei dati",
+        "body": "Le richieste inviate tramite i moduli sono conservate per il tempo necessario a rispondere e a gestire l'eventuale contratto che ne deriva, e comunque non oltre 24 mesi dall'ultimo contatto, salvo che la legge richieda un periodo più lungo o serva per difendere un diritto.\nI dati della newsletter sono conservati fino alla disiscrizione; il contrassegno di disiscrizione descritto sopra è conservato per evitare di scriverti ancora. I dati delle prenotazioni sono conservati per il tempo necessario a svolgere l'appuntamento e il seguito che ne deriva.\nI dati contabili e fiscali sono conservati per i periodi previsti dalla legge. Al termine del periodo di conservazione i dati vengono cancellati o anonimizzati in modo sicuro."
       },
       {
-        "title": "10. Modifiche alla presente informativa",
+        "title": "10. I tuoi diritti",
+        "body": "Ai sensi del GDPR hai il diritto di:\n- accedere ai tuoi dati personali (Art. 15);\n- rettificare dati inesatti (Art. 16);\n- ottenere la cancellazione dei tuoi dati (Art. 17);\n- limitare il trattamento (Art. 18);\n- ottenere la portabilità dei dati (Art. 20);\n- opporti al trattamento (Art. 21);\n- revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento basato sul consenso prima della revoca; puoi modificare le scelte sui cookie dal banner e disiscriverti dalla newsletter con il link presente in ogni email.\nPuoi esercitare questi diritti scrivendo a hello@core829.net. Risponderemo entro 30 giorni."
+      },
+      {
+        "title": "11. Sicurezza dei dati",
+        "body": "Adottiamo misure tecniche e organizzative adeguate per proteggere i tuoi dati personali da accessi non autorizzati, alterazione, divulgazione o distruzione, ai sensi dell'Art. 32 GDPR. Queste misure includono comunicazioni cifrate (HTTPS), comunicazione firmata digitalmente tra il sito e il nostro backoffice, controlli di accesso riservati al personale autorizzato e revisioni periodiche delle nostre pratiche di sicurezza."
+      },
+      {
+        "title": "12. Modifiche alla presente informativa",
         "body": "La presente Informativa sulla Privacy può essere aggiornata periodicamente. Ogni modifica sarà pubblicata su questa pagina con la data di aggiornamento. Ti invitiamo a consultare periodicamente questa pagina."
       },
       {
-        "title": "11. Reclami",
+        "title": "13. Reclami",
         "body": "Se ritieni che il trattamento dei tuoi dati personali violi il GDPR, hai il diritto di presentare un reclamo all'Autorità Nazionale rumena per la Supervisione del Trattamento dei Dati Personali (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bucarest, Romania, o all'autorità di controllo del tuo luogo di residenza."
       }
     ]

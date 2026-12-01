@@ -678,50 +678,58 @@
   "privacy": {
     "title": "Privacy Policy",
     "updated": "Last updated: {date}",
-    "intro": "This Privacy Policy explains how CORE829 SRL collects, uses and protects personal data, in full compliance with the GDPR (EU Regulation 2016/679) and Romanian Law no. 190/2018 on personal data protection. This policy applies to the website core829.net and to all services offered by CORE829 SRL.",
+    "intro": "This Privacy Policy explains how CORE829 SRL collects, uses and protects personal data when you use the website core829.net, fully in line with the GDPR (Regulation (EU) 2016/679) and Romanian Law No. 190/2018. It also covers the services linked from the site: the booking system at bookings.core829.net and the client portal at portal.core829.net.",
     "sections": [
       {
-        "title": "1. Data Controller",
-        "body": "CORE829 SRL, with registered office at Str. Mihai Eminescu, 10, Roman, Romania, registered with the Trade Register under no. J2026029428009, CUI/CIF 54616345, is the data controller for the personal data processed through this website and through its services, in accordance with Art. 4(7) GDPR.\nYou can contact the controller by email at hello@core829.net or by telephone at +40 766 668 482 / +39 375 946 8881."
+        "title": "1. Data controller",
+        "body": "CORE829 SRL, registered office at Str. Mihai Eminescu, 10, Roman, Romania, registered with the Trade Register under no. J2026029428009, CUI/CIF 54616345, is the controller of the personal data processed through this website and its services, under Art. 4(7) GDPR.\nYou can contact the controller by email at hello@core829.net or by phone on +40 766 668 482 / +39 375 946 8881."
       },
       {
         "title": "2. Data we collect",
-        "body": "We collect only the data strictly necessary for the purposes described below:\n- data you provide voluntarily through the contact, quote request and consultation forms: name, email address, company, service of interest, estimated budget and the content of your message;\n- data you provide in the context of a contractual relationship: invoicing details, billing address, VAT number, contact data;\n- minimal technical data collected automatically: IP address, browser type and version, device type, pages visited and timestamps, used exclusively for the security and correct operation of the website."
+        "body": "We collect only the data strictly necessary for the purposes described below:\n- contact, quote and consultation forms: name, email, company, service of interest (including the \"custom analysis\" option), indicative budget, the content of your message and the language of the page you used;\n- newsletter: email address, language, the page or block where you signed up and the date you confirmed;\n- bookings made at bookings.core829.net: name, email, chosen time slot, time zone and any notes you add;\n- contractual relationship: billing details, billing address, VAT number, contact details;\n- minimal technical data collected automatically by our hosting provider: IP address, browser type and version, device type, pages visited and timestamps, used only for security and for the correct operation of the site;\n- statistics, only if you accept analytics cookies: usage data collected through Google Analytics and anonymous daily page-view counters in our back office, which contain no IP address and no identifier of the visitor.\nThe interactive design examples on the site run entirely in your browser: the measurements and the click test are not sent to us."
       },
       {
         "title": "3. Purposes of processing",
-        "body": "Your personal data is processed for the following purposes:\n- responding to contact and quote requests and managing the pre-contractual relationship;\n- providing and managing the requested services (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid);\n- invoicing, accounting and compliance with legal obligations;\n- security and improvement of the website and services;\n- sending commercial communications only where you have given your explicit consent.\nWe never sell or rent your personal data to third parties."
+        "body": "Your personal data is processed for the following purposes:\n- replying to contact and quote requests and handling the pre-contractual relationship;\n- providing and managing the services you request (Custom Servers, B2B Automations, Web Design, Web Apps, Executable Software, SEO Indexing, 360° Marketing Organic & Paid, E-commerce, Cybersecurity, AI for businesses, photo and video for events);\n- sending the newsletter, only to people who subscribed and confirmed their address;\n- managing bookings and sending confirmation and reminder emails;\n- billing, accounting and compliance with legal obligations;\n- security of the site and, only with your consent, measuring and improving it.\nWe never sell your personal data or pass it to third parties for their own purposes."
       },
       {
         "title": "4. Legal basis",
-        "body": "The processing of personal data is based on the following legal bases:\n- the consent you give when submitting a form or subscribing to communications (Art. 6(1)(a) GDPR);\n- the performance of a contract or pre-contractual measures taken at your request (Art. 6(1)(b) GDPR);\n- compliance with a legal obligation to which the controller is subject (Art. 6(1)(c) GDPR), for example accounting and tax obligations;\n- the legitimate interest of the controller in responding to business requests and ensuring the security of the website (Art. 6(1)(f) GDPR)."
+        "body": "Processing is based on the following legal grounds:\n- your consent: when you subscribe to the newsletter (double opt-in: we process your address only after you confirm it from the link we send you) and when you accept analytics cookies (Art. 6(1)(a) GDPR);\n- performance of a contract or pre-contractual measures taken at your request, including replying to your requests and managing bookings (Art. 6(1)(b) GDPR);\n- compliance with a legal obligation, such as accounting and tax rules (Art. 6(1)(c) GDPR);\n- the controller's legitimate interest in answering business requests and keeping the site secure (Art. 6(1)(f) GDPR)."
       },
       {
-        "title": "5. Recipients and data processors",
-        "body": "Your personal data may be communicated, only where necessary and to the minimum extent required, to:\n- providers of hosting, email and communication services;\n- payment and invoicing providers;\n- professional advisors (legal, accounting) bound by professional secrecy;\n- competent public authorities, where required by law.\nAll data processors are bound by data processing agreements (DPA) and may process the data only on our documented instructions."
+        "title": "5. Newsletter",
+        "body": "You receive the newsletter only if you enter your address in the sign-up form and confirm it by clicking the button in the email we send you. Without confirmation you are not subscribed and the address is not stored in the subscribers list.\nEvery newsletter contains a link to unsubscribe in one click; you can also write to hello@core829.net. After you unsubscribe we keep your address marked as unsubscribed, only to make sure we do not write to you again.\nSubscribers are managed through our email provider Resend and a copy of the list is kept in our back office."
       },
       {
-        "title": "6. International transfers",
-        "body": "We do not transfer your personal data outside the European Economic Area (EEA). Where third-party service providers process data on our behalf, they are bound by appropriate data processing agreements and, where a transfer outside the EEA occurs, by appropriate safeguards under Chapter V of the GDPR."
+        "title": "6. Cookies and analytics",
+        "body": "The site uses Google Consent Mode: until you choose, analytics and marketing storage is denied and no analytics cookie is set. You can accept, refuse or customise your choice in the cookie banner. Only with your consent for analytics do we measure visits through Google Analytics and count the pages viewed in our back office.\nSome pages include the Trustpilot review widget, a third-party service that may process technical data such as your IP address according to its own privacy policy. Details on each cookie are in our Cookie Policy."
       },
       {
-        "title": "7. Data retention",
-        "body": "Personal data collected through the forms is retained only for the time necessary to respond to requests and manage any contractual relationship, and in any case no longer than required by law.\nAccounting and fiscal data are retained for the periods required by applicable law. At the end of the retention period, the data is securely deleted or anonymised."
+        "title": "7. Recipients and processors",
+        "body": "Your personal data may be shared, only where necessary and to the minimum extent required, with:\n- our infrastructure and software providers: Vercel (hosting of the site), Convex (database of our back office and client portal), Resend (transactional and newsletter email), Google (analytics, only with your consent) and Trustpilot (reviews widget);\n- our internal notification and customer relationship management systems, used to handle your requests;\n- payment and invoicing providers;\n- professional advisers (legal, accounting) bound by professional secrecy;\n- competent public authorities, where required by law.\nAll processors are bound by data processing agreements (DPAs) and may process data only on our documented instructions."
       },
       {
-        "title": "8. Your rights",
-        "body": "Under the GDPR you have the right to:\n- access your personal data (Art. 15);\n- rectify inaccurate data (Art. 16);\n- erase your data (Art. 17);\n- restrict processing (Art. 18);\n- data portability (Art. 20);\n- object to processing (Art. 21);\n- withdraw your consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal.\nYou can exercise these rights by writing to hello@core829.net. We will respond within 30 days."
+        "title": "8. International transfers",
+        "body": "Some of our providers are established or use infrastructure outside the European Economic Area, in particular in the United States. In these cases the transfer takes place only on the basis of an adequacy decision of the European Commission (such as the EU-US Data Privacy Framework) or of the Standard Contractual Clauses under Chapter V GDPR, together with appropriate additional safeguards where needed."
       },
       {
-        "title": "9. Data security",
-        "body": "We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure or destruction, in accordance with Art. 32 GDPR. These measures include secure communications (HTTPS), access controls and periodic reviews of our security practices."
+        "title": "9. Data retention",
+        "body": "Requests sent through the forms are kept for as long as needed to reply and to manage any resulting contract, and in any case no longer than 24 months after the last contact, unless a longer period is required by law or to defend a right.\nNewsletter data is kept until you unsubscribe; the unsubscribed marker described above is kept to avoid sending you further messages. Booking data is kept for the time needed to carry out the appointment and for the follow-up it generates.\nAccounting and tax data are kept for the periods required by law. At the end of the retention period data is securely deleted or anonymised."
       },
       {
-        "title": "10. Changes to this policy",
-        "body": "This Privacy Policy may be updated from time to time. Any change will be published on this page with the updated date. We invite you to review this page periodically."
+        "title": "10. Your rights",
+        "body": "Under the GDPR you have the right to:\n- access your personal data (Art. 15);\n- rectify inaccurate data (Art. 16);\n- obtain erasure of your data (Art. 17);\n- restrict processing (Art. 18);\n- data portability (Art. 20);\n- object to processing (Art. 21);\n- withdraw your consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal; you can change your cookie choices from the cookie banner and unsubscribe from the newsletter with the link in every email.\nYou can exercise these rights by writing to hello@core829.net. We will reply within 30 days."
       },
       {
-        "title": "11. Complaints",
+        "title": "11. Data security",
+        "body": "We adopt appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure or destruction, under Art. 32 GDPR. These measures include encrypted communications (HTTPS), digitally signed communication between the website and our back office, access controls reserved to authorised staff and periodic reviews of our security practices."
+      },
+      {
+        "title": "12. Changes to this policy",
+        "body": "This Privacy Policy may be updated from time to time. Any change will be published on this page with the date of the update. We invite you to check this page periodically."
+      },
+      {
+        "title": "13. Complaints",
         "body": "If you believe that the processing of your personal data violates the GDPR, you have the right to lodge a complaint with the Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP), Str. G-ral Gheorghe Magheru 28-30, Bucharest, Romania, or with the supervisory authority of your place of residence."
       }
     ]

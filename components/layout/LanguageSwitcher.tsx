@@ -48,10 +48,11 @@ export default function LanguageSwitcher() {
         aria-label={`${tA("language")}: ${localeNames[currentLocale as Locale] ?? currentLocale}`}
         aria-haspopup="listbox"
         aria-expanded={open}
-        className="flex h-11 items-center gap-2 rounded-full px-4 font-mono text-[11px] uppercase tracking-[0.14em] text-foreground-muted transition-colors hover:bg-foreground/5 hover:text-accent active:bg-foreground/10"
+        className="flex h-11 items-center gap-2 rounded-full px-4 xl:px-3 min-[1680px]:px-4 font-mono text-[11px] uppercase tracking-[0.14em] text-foreground-muted transition-colors hover:bg-foreground/5 hover:text-accent active:bg-foreground/10"
       >
         <Globe className="h-4 w-4" aria-hidden />
-        <span className="hidden sm:inline">
+        {/* Tra 1280 e 1679 px solo il globo: la capsula desktop e' piena. Il nome della lingua resta nell'aria-label. */}
+        <span className="hidden sm:inline xl:hidden min-[1680px]:inline">
           {localeNames[currentLocale as Locale] ?? currentLocale}
         </span>
       </button>

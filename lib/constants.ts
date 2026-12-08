@@ -301,6 +301,21 @@ export const ECOMMERCE_URL = process.env.NEXT_PUBLIC_ECOMMERCE_URL ?? "https://e
  */
 export const CYBER_URL = process.env.NEXT_PUBLIC_CYBER_URL ?? "https://cyber.core829.net";
 
+/**
+ * Reparto design: landing dedicata su un proprio dominio (repository design.core829.net).
+ * Compare subito dopo la cybersecurity nell'header e nel footer.
+ */
+export const DESIGN_URL = process.env.NEXT_PUBLIC_DESIGN_URL ?? "https://design.core829.net";
+
+/**
+ * Indirizzo di design.core829.net nella lingua del visitatore: il sito esiste solo in italiano
+ * (sulla radice) e in inglese (con ?lang=en), quindi tutte le altre lingue ricevono l'inglese.
+ */
+export function designUrl(locale: string): string {
+  const root = DESIGN_URL.replace(/\/+$/, "");
+  return locale === "it" ? root : `${root}/?lang=en`;
+}
+
 /** Lingue disponibili sui siti dei reparti (ecommerce.core829.net, cyber.core829.net): italiano sulla radice, le altre con prefisso. */
 const SUBSITE_LOCALES = ["en", "ro", "de"] as const;
 

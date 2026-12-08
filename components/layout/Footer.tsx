@@ -8,7 +8,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCookieConsent } from "@/components/cookies/CookieConsentContext";
 import { useGoToSection } from "@/lib/useGoToSection";
-import { CYBER_URL, ECOMMERCE_URL, subsiteUrl, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, designUrl, subsiteUrl, SERVICES_META, clientAnchorIds, COMPANY, EMAILS, FOUNDERS } from "@/lib/constants";
 import { SocialLinks } from "@/components/SocialIcons";
 import { TrustpilotWidget } from "@/components/Trustpilot";
 import { SimpleVersionToggle } from "@/components/layout/SimpleVersionToggle";
@@ -99,6 +99,11 @@ export default function Footer() {
               <li>
                 <a href={subsiteUrl(CYBER_URL, locale)} className={linkCls}>
                   {tNav("cybersecurity")}
+                </a>
+              </li>
+              <li>
+                <a href={designUrl(locale)} className={linkCls}>
+                  {tNav("design")}
                 </a>
               </li>
               {SERVICES_META.map((s, i) =>

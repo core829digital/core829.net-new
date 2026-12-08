@@ -13,14 +13,14 @@ import { GLASS } from "@/lib/glass";
 import { tunnelNav } from "@/lib/tunnelNav";
 import { useGoToSection } from "@/lib/useGoToSection";
 import { Button } from "@/components/ui/Button";
-import { CYBER_URL, ECOMMERCE_URL, PORTAL_URL, SERVICES_META, subsiteUrl } from "@/lib/constants";
+import { CYBER_URL, ECOMMERCE_URL, PORTAL_URL, SERVICES_META, designUrl, subsiteUrl } from "@/lib/constants";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SocialLinks } from "@/components/SocialIcons";
 import { bookingUrl } from "@/lib/booking";
 
 /**
  * Navbar sticky con hide-on-scroll-down / show-on-scroll-up.
- * Desktop: link "E-commerce" (reparto con sito proprio, per primo) e "Custom Servers" a sé stanti (frame nero-platino, fuori dal
+ * Desktop: link "E-commerce" (reparto con sito proprio, per primo), "Cybersecurity", "Design" e "Custom Servers" a sé stanti (frame nero-platino, fuori dal
  * dropdown Servizi: è un dipartimento con brand proprio) + dropdown "Servizi"
  * per le altre pagine. Mobile: full-screen overlay con sottomenu espandibili.
  */
@@ -35,6 +35,18 @@ export default function Navbar() {
     label: tServices(`${i}.title`),
     href: `/servizi/${s.key}`,
   })).filter((s) => s.key !== "server");
+  // Desktop: tra 1280 e 1439 px la voce Server passa dentro «Servizi» (la capsula non ha spazio per tutte le voci in ogni lingua).
+  const desktopServices = serverMeta.hidden
+    ? dropdownServices
+    : [
+        {
+          key: serverMeta.key,
+          label: tServices(`${serverIndex}.title`),
+          href: `/servizi/${serverMeta.key}`,
+          className: "min-[1440px]:hidden",
+        },
+        ...dropdownServices,
+      ];
   const resourceItems = [
     { key: "blog", label: t("blog"), href: "/blog" },
     { key: "examples", label: t("examples"), href: "/esempi" },
@@ -138,8 +150,11 @@ export default function Navbar() {
             <NavLink href={subsiteUrl(CYBER_URL, locale)} marker>
               {t("cybersecurity")}
             </NavLink>
+            <NavLink href={designUrl(locale)} marker>
+              {t("design")}
+            </NavLink>
             {!serverMeta.hidden && (
-              <NavLink href={`/servizi/${serverMeta.key}`} marker>
+              <NavLink href={`/servizi/${serverMeta.key}`} marker className="hidden min-[1440px]:flex">
                 {tServices(`${serverIndex}.title`)}
               </NavLink>
             )}
@@ -147,7 +162,7 @@ export default function Navbar() {
             <DesktopDropdown
               label={t("services")}
               href="/servizi"
-              items={dropdownServices}
+              items={desktopServices}
             />
 
             <NavLink href="/prezzi">{t("pricing")}</NavLink>
@@ -240,6 +255,7 @@ export default function Navbar() {
               nav={[
                 { key: "ecommerce", label: t("ecommerce"), href: subsiteUrl(ECOMMERCE_URL, locale) },
                 { key: "cybersecurity", label: t("cybersecurity"), href: subsiteUrl(CYBER_URL, locale) },
+                { key: "design", label: t("design"), href: designUrl(locale) },
                 ...(serverMeta.hidden
                   ? []
                   : [
@@ -314,12 +330,14 @@ function NavLink({
   children,
   marker = false,
   wideOnly = false,
+  className,
 }: {
   href: string;
   children: React.ReactNode;
   marker?: boolean;
   /** Visibile solo da 1536px (2xl). */
   wideOnly?: boolean;
+  className?: string;
 }) {
   const goToSection = useGoToSection();
   const handleClick = (e: React.MouseEvent) => {
@@ -329,7 +347,7 @@ function NavLink({
     }
   };
   return (
-    <a href={href} onClick={handleClick} className={wideOnly ? `${navItemCls} hidden 2xl:flex` : navItemCls}>
+    <a href={href} onClick={handleClick} className={cn(navItemCls, wideOnly && "hidden 2xl:flex", className)}>
       {marker && (
         <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-foreground" />
       )}
@@ -344,7 +362,7 @@ function DesktopDropdown({
   href,
 }: {
   label: string;
-  items: { key: string; label: string; href: string }[];
+  items: { key: string; label: string; href: string; className?: string }[];
   href?: string;
 }) {
   const [open, setOpen] = useState(false);
@@ -415,7 +433,10 @@ function DesktopDropdown({
               <Link
                 key={item.key}
                 href={item.href}
-                className="flex min-h-11 items-center rounded-2xl px-4 text-sm text-foreground-muted transition-colors duration-300 hover:bg-foreground/5 hover:text-accent active:bg-foreground/10"
+                className={cn(
+                  "flex min-h-11 items-center rounded-2xl px-4 text-sm text-foreground-muted transition-colors duration-300 hover:bg-foreground/5 hover:text-accent active:bg-foreground/10",
+                  item.className,
+                )}
                 onClick={() => setOpen(false)}
               >
                 {item.label}

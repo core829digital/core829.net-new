@@ -95,8 +95,8 @@ export const CLIENTS_META: ClientMeta[] = [
   { key: "the-office-agency", anchorId: "cliente-the-office-agency", url: "https://theofficeagency.it/" },
   { key: "quartoatto", anchorId: "cliente-quartoatto", url: "https://quartoatto.com/" },
   { key: "cera-una-volta", anchorId: "cliente-cera-una-volta", url: "https://gelateriaceraunavolta.com/" },
-  // Prodotto proprio in sviluppo (non ancora in produzione): nessun link.
-  { key: "recon", anchorId: "cliente-recon", ownProduct: true },
+  // Prodotto proprio di CORE829 (Recon): il link porta alla versione online.
+  { key: "recon", anchorId: "cliente-recon", url: "https://api-goverment-customs-service-for-r.vercel.app/", ownProduct: true },
 ];
 
 /** Solo i clienti reali (esclude i prodotti propri): stats e "Con chi abbiamo lavorato". */
